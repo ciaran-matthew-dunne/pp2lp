@@ -14,3 +14,7 @@ require open
   pp2lp.typed.IntZ
   pp2lp.typed.BoolB
   pp2lp.typed.Res;
+
+// The rule library reasons classically (as B.lp does): expose Classic/PropExt
+// (`¬¬ₑ`, `em`, `propExt`, `=⇒`) at the import surface.
+require open Stdlib.Classic Stdlib.PropExt;

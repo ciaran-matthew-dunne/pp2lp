@@ -162,8 +162,27 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
 
 (Each: re-state over codes/HT, no `τ ι`. _verify per file:_ `lambdapi check`.)
 
+**Discovered 2026-06-18:** the old `rules/Res.lp` (627 lines, 51 symbols) is the
+shared foundation EVERY family's `_1` (Result-form) variants depend on — generic
+eq combinators + per-connective `_eq` lemmas + the Res-chain rules. ~85% is
+Prop-level (only 8 `τ ι` lines: pair_eq_decomp, leq_zero_eq, evr3_eq, opr1/2_eq,
+nrm22/23_eq — each defers to its family). So Phase 2 starts with **2.0** (port
+that foundation), broken into sub-slices, before the families.
+
+- [x] **2.0a** `lp/typed/rules/Res.lp`: generic eq combinators (eq_trans,
+  prop_eq_top, not_top_eq_bot, eq_comm_prop, not_not_eq, not_bot_imp_eq, conj_eq,
+  ∧_assoc, ante_cong, imp_cong_{r,r_under,l}, not_cong, conj_snoc_last_cong,
+  conj_swap_last2, conj_init_cong, imp_known_drop — 17). Added Classic/PropExt to
+  the Prelude (rules reason classically, as B.lp). _deps:_ 1.6. _verify:_ check.
+  _(2026-06-18: ported verbatim onto typed Prelude; checks clean. Deferred:
+  conj2_eq→2.1 (ConjList ⋀₂), pair_eq_decomp→2.2, leq_zero_eq→2.5.)_
+- [ ] **2.0b** Per-connective `_eq` lemmas (and1–4_eq, or1–4_eq, imp1–4_eq,
+  eqv*_eq, not1_eq) + ConjList surgery lemmas (⋀₂_*, conj_concat_eq, ⋀_push_front,
+  …) + conj2_eq. _deps:_ 2.0a.
+- [ ] **2.0c** Prop-level Res-chain rules (the non-τι part of old rules/Res.lp
+  424+). _deps:_ 2.0b.
 - [ ] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
-  mostly verbatim). _deps:_ 1.6.
+  mostly verbatim). _deps:_ 2.0.
 - [ ] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
@@ -259,3 +278,7 @@ _(none yet — the loop appends dated entries here)_
   unqualified via Prelude; verified coexistence + rule firing. **PHASE 1
   COMPLETE** — typed foundation self-contained, no ι, no B.lp dep. Next: Phase 2
   rule library (2.1 Conj/Disj/Impl/… Prop-level, mostly verbatim).
+- 2026-06-18 — Phase 2 structure discovered: old rules/Res.lp is the shared
+  foundation (eq combinators + per-connective _eq + Res-chain), ~85% Prop-level
+  ⟹ added Phase 2.0 (a/b/c) before the families. 2.0a done: `typed/rules/Res.lp`
+  (17 generic eq combinators) + Classic/PropExt in Prelude. Next: 2.0b.
