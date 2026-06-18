@@ -286,7 +286,7 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   `type_recon` env (per-var/binder codes) into a typed emit context. _deps:_ 0.2, 1.6.
   _(2026-06-18: `emit_typed.ml` + `pp2lp typed-emit REPLAY`; renders the goal in the
   typed encoding. Forked — old `emit`/goldens untouched, all green.)_
-- [~] **3.2** Typed goal rendering: HT binders (`τ`-typed slots, `HT s`), the
+- [x] **3.2** Typed goal rendering: HT binders (`τ`-typed slots, `HT s`), the
   per-goal `Gn : Set` given-set header (from `Type_recon.givens`), typed `ϵ`/pairs.
   _deps:_ 3.1, 2.3, 1.2.
   _(2026-06-18: goal renderer for the QUANTIFIER-FREE fragment — logical connectives,
@@ -302,6 +302,12 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   codes (records them as binders are entered; free+bound resolved together). The
   prerequisite for HT binder telescopes. +unit test; build/runtest/test_cli green.
   Next: the Bind→!!h rendering itself (telescope + body projections).)_
+  _(2026-06-18 cont.: **HT binders DONE** — Bind→!!h/♢h/♡h/??h over `HT(◇⊙…)`;
+  telescope in REVERSE binder order (so `code_at k` = k-th bound var's code, slot 0
+  rightmost), bound vars render `(hprj <natlit-k> v)` (Nat tower, not ℤ 0), givens
+  collected from free env + bound codes. **og now 24/30 ✓, 0 fail**, 6 dropped
+  (App/set-fragment = 4.C). Goal renderer essentially complete for the typeable
+  fragment. TODO: var-name sanitization (apero/claude `x$6`); then the PROOF side.)_
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
