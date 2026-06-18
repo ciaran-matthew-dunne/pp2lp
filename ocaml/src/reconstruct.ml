@@ -17,6 +17,11 @@ let goal_of_replay (fp : string) : Syntax_pp.prd =
   let tree = Proof_tree.build replay.rules in
   Syntax_pp.flatten_binds (goal_of_tree tree)
 
+let goal_and_tree_of_replay (fp : string) : Syntax_pp.prd * Proof_tree.pp_tree =
+  let replay = Parse_replay.parse_file fp in
+  let tree = Proof_tree.build replay.rules in
+  (Syntax_pp.flatten_binds (goal_of_tree tree), tree)
+
 let reconstruct_symbol (fp : string) : string * (int * Lp_tree.prov) list =
   let replay = Parse_replay.parse_file fp in
   let tree = Proof_tree.build replay.rules in

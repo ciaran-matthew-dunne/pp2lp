@@ -346,6 +346,13 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   record (`bk_prd`/`bk_exp`/`bk_tau`); default `pp_lp_backend` = the τ ι rendering,
   behavior identical (golden tests green). The hook the typed proof emit plugs into.
   Next: a typed backend (emit_typed's renderer adapted) + Tau_i→HT + evidence-drop.)_
+  _(2026-06-18 cont.: **3.5b done** — `Emit_typed.emit_symbol` (full typed proof:
+  typed goal + reused proof term via the typed backend) + `pp2lp typed-proof` CLI;
+  renderer unified on `Pp_lp.proj_env`. Found+fixed a real bug: PP conjunction is
+  the snoc-list `⋀`, not native `∧` (the AND rules need ⋀) — render via
+  conj_children_left. **og full typed proofs: 20/30** (= header-swap, but the real
+  interface). The 10 left (4 fail/6 drop) are non-propositional: Tau_i→HT (3.5c),
+  evidence-drop (3.5d), from_int→native/Tuple→HT (3.5e). Old path green.)_
 - [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
 - [ ] **3.7** Typed-emit coverage harness (emit + `lambdapi check` over the suites);
   fill a typed-green column. _deps:_ 3.2–3.6.
@@ -520,3 +527,8 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   them, prv/claude don't: their goals render τι/Tuple/!!). So the real proof side
   needs the FULL typed proof emit (typed goal + typed proof term), via parameter-
   izing Lp_tree.pp. Structure reused; term rendering is the work. Not a rewrite.
+- 2026-06-18 — 3.5a+b: parameterized Lp_tree.pp by a `backend` (default pp_lp,
+  golden green); built `Emit_typed.emit_symbol` + `typed-proof` CLI (typed goal +
+  reused proof term, typed backend). Fixed And→⋀ (snoc-list, not native ∧). **og
+  full typed proofs 20/30** via the proper interface. Next: 3.5c–e for the 10
+  non-propositional (Tau_i→HT, evidence-drop, from_int→native).
