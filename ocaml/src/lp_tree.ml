@@ -53,26 +53,43 @@ type t =
      Exactly one per proof-tree node (its primary tactic). *)
   | Commented of prov * t
 
-let pp_binder_ty buf = function
-  | Tau_i -> Buffer.add_string buf "\xcf\x84 \xce\xb9" (* τ ι *)
+(* Rendering backend: how the encoding-specific leaves (a PP predicate / expression
+   carried in [Pred]/[Exp], and the [Tau_i] binder type) are printed.  The default
+   [pp_lp_backend] is the uni-typed τ ι rendering (pp_lp); the typed-emit path
+   supplies its own.  Parameterising here keeps the proof-term STRUCTURE shared
+   while the term rendering varies by encoding (MIGRATION.md 3.5a). *)
+type backend = {
+  bk_prd : Buffer.t -> proj_env -> Syntax_pp.prd -> unit;
+  bk_exp : Buffer.t -> proj_env -> Syntax_pp.exp -> unit;
+  bk_tau : string;  (* the [Tau_i] binder type, e.g. "τ ι" *)
+}
+
+let pp_lp_backend = {
+  bk_prd = (fun buf env p -> Pp_lp.pp_prd ~env buf p);
+  bk_exp = (fun buf env e -> Pp_lp.pp_exp ~env buf e);
+  bk_tau = "\xcf\x84 \xce\xb9";  (* τ ι *)
+}
+
+let pp_binder_ty bk buf = function
+  | Tau_i -> Buffer.add_string buf bk.bk_tau
   | Pi_pred (env, p) ->
     Buffer.add_string buf "\xcf\x80 ("; (* π *)
-    Pp_lp.pp_prd ~env buf p;
+    bk.bk_prd buf env p;
     Buffer.add_char buf ')'
 
-let rec pp_term buf = function
+let rec pp_term bk buf = function
   | Hole -> Buffer.add_char buf '_'
   | Name name -> Buffer.add_string buf name
   | App (head, args) ->
     Buffer.add_char buf '(';
-    pp_term buf head;
+    pp_term bk buf head;
     List.iter (fun arg ->
       Buffer.add_char buf ' ';
-      pp_term buf arg) args;
+      pp_term bk buf arg) args;
     Buffer.add_char buf ')'
   | Expl t ->
     Buffer.add_char buf '@';
-    pp_term buf t
+    pp_term bk buf t
   | Lambda (name, ty, body) ->
     Buffer.add_string buf "(\xce\xbb "; (* λ *)
     Buffer.add_string buf name;
@@ -80,32 +97,32 @@ let rec pp_term buf = function
      | None -> ()
      | Some ty ->
        Buffer.add_string buf " : ";
-       pp_binder_ty buf ty);
+       pp_binder_ty bk buf ty);
     Buffer.add_string buf ", ";
-    pp_term buf body;
+    pp_term bk buf body;
     Buffer.add_char buf ')'
   | Eq (a, b) ->
     Buffer.add_char buf '(';
-    pp_term buf a;
+    pp_term bk buf a;
     Buffer.add_string buf " = ";
-    pp_term buf b;
+    pp_term bk buf b;
     Buffer.add_char buf ')'
   | Pred (env, p) ->
     Buffer.add_char buf '(';
-    Pp_lp.pp_prd ~env buf p;
+    bk.bk_prd buf env p;
     Buffer.add_char buf ')'
   | Exp (env, e) ->
     Buffer.add_char buf '(';
-    Pp_lp.pp_exp ~env buf e;
+    bk.bk_exp buf env e;
     Buffer.add_char buf ')'
 
-let pp_tactic buf = function
+let pp_tactic bk buf = function
   | Refine (head, args) ->
     Buffer.add_string buf "refine ";
-    pp_term buf head;
+    pp_term bk buf head;
     List.iter (fun arg ->
       Buffer.add_char buf ' ';
-      pp_term buf arg) args
+      pp_term bk buf arg) args
   | Rewrite { try_; rtl; name } ->
     if try_ then Buffer.add_string buf "try ";
     Buffer.add_string buf "rewrite ";
@@ -122,44 +139,44 @@ let count_nl s =
    flush against the brace.  `sink`, when given, collects `(emitted 1-based
    line, provenance)` for each [Commented] node so the CLI can build a
    side-channel line→rule map — NO comments are written into the output. *)
-let rec pp ?(pad = "") ?lead_pad ?sink buf t =
+let rec pp ?(backend = pp_lp_backend) ?(pad = "") ?lead_pad ?sink buf t =
   let lead_pad = match lead_pad with Some s -> s | None -> pad in
   match t with
   | Step tactic ->
     Buffer.add_string buf lead_pad;
-    pp_tactic buf tactic
+    pp_tactic backend buf tactic
   | Then (tactic, next) ->
     Buffer.add_string buf lead_pad;
-    pp_tactic buf tactic;
+    pp_tactic backend buf tactic;
     Buffer.add_string buf ";\n";
-    pp ~pad ?sink buf next
+    pp ~backend ~pad ?sink buf next
   | Assume (name, next) ->
     Buffer.add_string buf lead_pad;
     Buffer.add_string buf "assume ";
     Buffer.add_string buf name;
     Buffer.add_string buf ";\n";
-    pp ~pad ?sink buf next
+    pp ~backend ~pad ?sink buf next
   | Assume_then (tactic, name, next) ->
     Buffer.add_string buf lead_pad;
-    pp_tactic buf tactic;
+    pp_tactic backend buf tactic;
     Buffer.add_string buf ";\n";
     Buffer.add_string buf pad;
     Buffer.add_string buf "assume ";
     Buffer.add_string buf name;
     Buffer.add_string buf ";\n";
-    pp ~pad ?sink buf next
+    pp ~backend ~pad ?sink buf next
   | Branches (tactic, left, right) ->
     Buffer.add_string buf lead_pad;
-    pp_tactic buf tactic;
+    pp_tactic backend buf tactic;
     Buffer.add_char buf '\n';
     let inner = pad ^ "  " in
     Buffer.add_string buf pad;
     Buffer.add_string buf "{ ";
-    pp ~pad:inner ~lead_pad:"" ?sink buf left;
+    pp ~backend ~pad:inner ~lead_pad:"" ?sink buf left;
     Buffer.add_string buf " }\n";
     Buffer.add_string buf pad;
     Buffer.add_string buf "{ ";
-    pp ~pad:inner ~lead_pad:"" ?sink buf right;
+    pp ~backend ~pad:inner ~lead_pad:"" ?sink buf right;
     Buffer.add_string buf " }"
   | Commented (prov, inner) ->
     (* Record where this node's primary tactic lands (1-based line in `buf`),
@@ -167,4 +184,4 @@ let rec pp ?(pad = "") ?lead_pad ?sink buf t =
     (match sink with
      | Some s -> s := (1 + count_nl (Buffer.contents buf), prov) :: !s
      | None -> ());
-    pp ~pad ~lead_pad ?sink buf inner
+    pp ~backend ~pad ~lead_pad ?sink buf inner

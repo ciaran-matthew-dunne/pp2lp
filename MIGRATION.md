@@ -342,6 +342,10 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   term enrichment too. The structure (tree walk, rule names, refine sequencing)
   IS reused; the term-level rendering + evidence-drop + from_int→native + Tuple→HT
   is the real work. Substantial but bounded.)_
+  _(2026-06-18 cont.: **3.5a done** — parameterized `Lp_tree.pp` by a `backend`
+  record (`bk_prd`/`bk_exp`/`bk_tau`); default `pp_lp_backend` = the τ ι rendering,
+  behavior identical (golden tests green). The hook the typed proof emit plugs into.
+  Next: a typed backend (emit_typed's renderer adapted) + Tau_i→HT + evidence-drop.)_
 - [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
 - [ ] **3.7** Typed-emit coverage harness (emit + `lambdapi check` over the suites);
   fill a typed-green column. _deps:_ 3.2–3.6.

@@ -47,10 +47,23 @@ type t =
   | Branches of tactic * t * t
   | Commented of prov * t
 
-(* Render [t] into [buf].  [pad] indents every line; [lead_pad] overrides
-   the first line's indent (callers inside `{ … }` pass ""); [sink], when
-   given, collects (emitted 1-based line, provenance) for each [Commented]
-   node — no comment is written into the output. *)
+(* Rendering backend: how the encoding-specific leaves print — a PP predicate /
+   expression carried in [Pred]/[Exp], and the [Tau_i] binder type.  The default
+   [pp_lp_backend] is the uni-typed τ ι rendering (via [Pp_lp]); the typed-emit
+   path supplies its own.  The proof-term STRUCTURE is shared; only this varies. *)
+type backend = {
+  bk_prd : Buffer.t -> proj_env -> Syntax_pp.prd -> unit;
+  bk_exp : Buffer.t -> proj_env -> Syntax_pp.exp -> unit;
+  bk_tau : string;  (* the [Tau_i] binder type, e.g. "τ ι" *)
+}
+
+val pp_lp_backend : backend
+
+(* Render [t] into [buf].  [backend] selects the encoding (default: τ ι / pp_lp).
+   [pad] indents every line; [lead_pad] overrides the first line's indent (callers
+   inside `{ … }` pass ""); [sink], when given, collects (emitted 1-based line,
+   provenance) for each [Commented] node — no comment is written into the output. *)
 val pp :
+  ?backend:backend ->
   ?pad:string -> ?lead_pad:string -> ?sink:(int * prov) list ref ->
   Buffer.t -> t -> unit
