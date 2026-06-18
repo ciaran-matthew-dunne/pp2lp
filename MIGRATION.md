@@ -141,8 +141,16 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   (aliased for 2.6); `BTRUE`/`BFALSE`→`true`/`false`; membership lemmas vanish.
   `bool_of : Prop→τ bool` uninterpreted (= old bool_of). Confirms feasibility
   note: bool needs ~no scaffolding. checks clean.)_
-- [ ] **1.6** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 + `⋀`/`Res` (reused).
-  _deps:_ 1.1–1.5. _verify:_ check.
+- [x] **1.6a** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 (single `require open`
+  surface). _deps:_ 1.1–1.5. _verify:_ check.
+  _(2026-06-18: opens Codes/Mem/HT/IntZ/BoolB. checks clean.)_
+- [ ] **1.6b** Re-export `⋀`/`Res` UNQUALIFIED through the Prelude. _deps:_ 1.6a.
+  _Finding (2026-06-18):_ a qualified `require pp2lp.B` does NOT re-export `B.*`
+  to consumers (a module opening the Prelude can't see `B.Res`), and opening B
+  clashes on τ ι `prod`/`↦`/`ϵ`/`eapp`. Aliases lose the rewrite rules. ⟹ copy
+  the element-agnostic 𝕃*/⋀/Res section (B.lp ~325–410 + the ConjList surgery
+  lemmas) into a self-contained `pp2lp.typed.Res` (on Stdlib + Impred `o`,
+  `τ o↪Prop`), re-exported by the Prelude. Phase 5 then just deletes B's copy.
 
 ## Phase 2 — Rule library, fully typed (`lp/typed/rules/`)
 
@@ -238,3 +246,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 1.5 done: `lp/typed/BoolB.lp` (bool collapses to Stdlib.Bool;
   bool_distinct/bool_cases aliased, bool_of uninterpreted). Next: 1.6 Prelude
   (aggregate 1.1–1.5 + reuse ⋀/Res — the B.lp reconciliation point).
+- 2026-06-18 — 1.6a done: `lp/typed/Prelude.lp` aggregates the 5 typed modules.
+  Found qualified `require B` won't re-export to consumers ⟹ 1.6b copies the
+  Prop-level ⋀/Res into self-contained `typed/Res.lp`. Next: 1.6b.
