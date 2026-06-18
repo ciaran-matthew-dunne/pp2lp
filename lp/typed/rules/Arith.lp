@@ -160,3 +160,104 @@ begin
   have h1 : π ((1 + — a) ≤ 0) { rewrite heq; refine hb };
   refine Z_one_not_leq_zero (≤_trans 1 a 0 (Z_leq_of_sub 1 a h1) ha)
 end;
+
+// ---- AR3 forward-normalisation helpers + leq_zero_eq (native ℤ) ----
+
+// (E ≤ 0) congruence along E = F (AR9_1).
+opaque symbol leq_zero_eq [E F : ℤ] : π (E = F) → π ((E ≤ 0) = (F ≤ 0)) ≔
+begin assume E F h; rewrite h; reflexivity end;
+
+// (1 + —a) ≤ 0  ⊢  ¬(a ≤ 0)   (transports an INS witness back).
+opaque symbol not_leq_of_sub1 (a : ℤ) : π ((1 + — a) ≤ 0) → π (¬ (a ≤ 0)) ≔
+begin
+  assume a h ha;
+  refine Z_one_not_leq_zero (≤_trans 1 a 0 (Z_leq_of_sub 1 a h) ha)
+end;
+
+// ¬(a ≤ 0) = ((1 + —a) ≤ 0) along (1 + —a) = r (the AR3_F propositional bridge).
+opaque symbol ar3f_eq (a r : ℤ) : π ((1 + — a) = r) → π ((¬ (a ≤ 0)) = (r ≤ 0)) ≔
+begin
+  assume a r eq;
+  rewrite left eq;
+  refine propExt _ _ _ _
+  { assume hna; refine Z_sub_leq 1 a (Z_discrete a hna) }
+  { assume hsub; refine not_leq_of_sub1 a hsub }
+end;
+
+// (a ≤ b) = ((a + —b) ≤ 0).
+opaque symbol sub_leq_eq (a b : ℤ) : π ((a ≤ b) = ((a + — b) ≤ 0)) ≔
+begin assume a b; refine propExt _ _ (Z_sub_leq a b) (Z_leq_of_sub a b) end;
+
+// (1 + —(—x)) = (1 + x)  (bridge for AR3 over a negated argument).
+opaque symbol ar3_bridge_neg (x : ℤ) : π ((1 + — (— x)) = (1 + x)) ≔
+begin assume x; rewrite —_idem x; reflexivity end;
+
+// AR3': bridged AR3 for a neg-normalised sub-premise term r.
+opaque symbol AR3' (a r : ℤ) [R : Prop]
+  : π ((1 + — a) = r)
+  → π ((r ≤ 0) ⇒ R)
+  → π (¬ (a ≤ 0) ⇒ R) ≔
+begin
+  assume a r R eq h;
+  refine AR3 a _;
+  assume h0;
+  refine h _;
+  rewrite left eq;
+  refine h0
+end;
+
+// ---- `_1` (Result-form) variants ----
+
+symbol AR3_1 (a : ℤ) [R : Prop]
+  (r : Res (((1 + — a) ≤ 0) ⇒ R)) : Res (¬ (a ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r)
+       (eq_trans (imp_cong_l (ar3f_eq a (1 + — a) (eq_refl (1 + — a)))) (res_eq r));
+
+symbol AR3'_1 (a r : ℤ) [R : Prop]
+  (eq : π ((1 + — a) = r))
+  (cont : Res ((r ≤ 0) ⇒ R)) : Res (¬ (a ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm cont)
+       (eq_trans (imp_cong_l (ar3f_eq a r eq)) (res_eq cont));
+
+symbol AR4_1 [E : ℤ] [R : Prop] (F : ℤ)
+  (hf : π (F ≤ 0)) (hef : π ((E + F) > 0)) : Res ((E ≤ 0) ⇒ R)
+  ≔ mk_0 (prop_eq_top (@AR4 E R F hf hef));
+
+symbol AR5_1 [a : ℤ] [R : Prop] (h0 : π (a = 0))
+  (r : Res ((— a ≤ 0) ⇒ ((a = 0) ⇒ R))) : Res ((— a ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r)
+       (eq_trans (eq_sym (imp_cong_r (imp_known_drop h0))) (res_eq r));
+
+symbol AR6_1 [a : ℤ] [R : Prop] (h0 : π (a = 0))
+  (r : Res ((a ≤ 0) ⇒ ((a = 0) ⇒ R))) : Res ((a ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r)
+       (eq_trans (eq_sym (imp_cong_r (imp_known_drop h0))) (res_eq r));
+
+symbol AR7_1 [a b : ℤ] (c : ℤ) [R : Prop] (hab : π (a = b))
+  (r : Res ((a = b) ⇒ (((a + — b) ≤ 0) ⇒ R)))
+  : Res (((a + — b) ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (eq_sym (imp_known_drop hab)) (res_eq r));
+
+symbol AR8_1 (a : ℤ) [b c : ℤ] [R : Prop] (hab : π (a = b))
+  (r : Res ((a = b) ⇒ (((c + b) ≤ 0) ⇒ R)))
+  : Res (((c + b) ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (eq_sym (imp_known_drop hab)) (res_eq r));
+
+symbol AR9_1 [E : ℤ] (F : ℤ) [R : Prop]
+  (he : π (E = F))
+  (r : Res ((F ≤ 0) ⇒ R)) : Res ((E ≤ 0) ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_cong_l (leq_zero_eq he)) (res_eq r));
+
+symbol AR10_1 [P Q R : Prop]
+  (heq : π (P = Q)) (r : Res (Q ⇒ R)) : Res (P ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_cong_l heq) (res_eq r));
+
+symbol AR11_1 [E : ℤ] [P : Prop] : Res (¬ (E ≤ E) ⇒ P)
+  ≔ mk_0 (prop_eq_top (@AR11 E P));
+
+symbol AR12_1 [a b : ℤ] [P : Prop] (h : π (a ≤ b))
+  (r : Res P) : Res ((a ≤ b) ⇒ P)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_known_drop h) (res_eq r));
+
+symbol AR13_1 [a b : ℤ] (h : π (¬ (a ≤ 0))) : Res (¬ (a ≤ 0))
+  ≔ mk_0 (prop_eq_top h);

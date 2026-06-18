@@ -240,7 +240,7 @@ that foundation), broken into sub-slices, before the families.
   check clean. **NRM20–30 BLOCKED** (see ## Blockers): positional pinning needs HT
   telescope-splice machinery; eapp/membership is the 4.C crux. NRM1–19 + the splits
   NRM8/9 are the emittable bulk; pivoted to 2.5.)_
-- [~] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
+- [x] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
   _(2026-06-18: **AR8/AR9/AR12 DONE** — `lp/typed/rules/Arith.lp`, ported from the
   validated native_int.lp seed (renamed to plain names): leq/minus/plus/neg/𝟏/𝟎 →
   Stdlib.Z ≤/+/—/1/0, `ϵ INT` premises gone, arith lemmas from IntZ. checks clean.
@@ -415,3 +415,6 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 - 2026-06-18 — 2.5 (cont.): extended IntZ (Z_add_leq_zero/Z_one_not_leq_zero/
   Z_discrete/one_le_pos); ported AR2/3/4/5/6/7/13. **ALL base AR1–13 done.** Next:
   AR `_1` result-forms + AR3 forward-normalisation helpers, then 2.6 Bool.
+- 2026-06-18 — **2.5 COMPLETE**: AR3 helpers (leq_zero_eq/not_leq_of_sub1/ar3f_eq/
+  sub_leq_eq/ar3_bridge_neg/AR3') + all AR `_1` variants ported, check clean. The
+  whole Arith family is done (native ℤ). Next: 2.6 Bool (last Phase-2 family).
