@@ -1,0 +1,171 @@
+# MIGRATION — pp2lp to a fully typed (Set-coded) encoding
+
+Replace the mono-typed `τ ι` domain with a **fully typed, Set-coded** shallow
+encoding. Every B type becomes a Lambdapi `Set` code; every B object lives in
+`τ <code>`. **`ι` is deleted — there is no universal domain and no fallback.**
+A subterm the type reconstruction cannot type is **Unsupported** (the goal is
+dropped with a reason), never routed through a catch-all.
+
+Proven groundwork (both green, isolated): `lp/native_int.lp` (native-ℤ rule
+ports — the `ϵ INT` scaffolding vanishes) and `lp/HTuple.lp` (heterogeneous
+telescope tuples + ALL8/ALL7/ALL3/NRM8/NRM9 ported). The Lambdapi side is not
+the obstacle; the work is OCaml-side **type reconstruction** + the emitter.
+Context: memory `poly-encoding-feasibility-2026-06-18`.
+
+## Target encoding
+
+Set codes (the universe of B types):
+
+| B type            | code                | `τ code`                       |
+|-------------------|---------------------|--------------------------------|
+| ℤ                 | `int` (Stdlib.Z)    | `ℤ`                            |
+| BOOL              | `bool` (Stdlib)     | `𝔹`                            |
+| given/abstract G  | per-goal `G : Set`  | abstract                       |
+| T × U (pair)      | `prod a b`          | typed pair (`↦` typed)         |
+| ℙ(T) (set)        | `pow a`             | `τ a → Prop`  (set = predicate)|
+| A ↔ B (relation)  | `pow (prod a b)`    | `τ(prod a b) → Prop`           |
+
+- Membership: `x : τ a`, `S : τ (pow a)` ⟹ `x ϵ S ≔ S x`. Stratifies: `ℙ(ℙ(T))`
+  = `pow (pow a)`, etc.
+- Function application `f(x)`: typed `eapp [a b] : τ(pow(prod a b)) → τ a → τ b`
+  (a relation applied as a function). Reconstruction must supply `a`, `b`.
+- Compound binders: HT telescopes (`lp/HTuple.lp`). A set-valued binder is just a
+  slot whose code is `pow a`. No homogeneous `Tuple n`.
+- Native ℤ/𝔹: no `from_int`/`from_bool`/`INT`/`BOOL`/typing-evidence. The
+  `ϵ INT`-guarded arith lemmas become unconditional Stdlib.Z facts (see
+  `native_int.lp`).
+- `⋀` / `Res` are over `Prop` already — element-type-agnostic, reused as-is.
+
+The set-theoretic fragment (Phase 4.C — relations, `eapp`, sets-as-objects,
+power towers) is the **research crux**: it decides whether coverage can reach
+the current corpus. Goals that stay untypeable end up Unsupported, by design.
+
+## Invariants / guardrails
+
+- **Branch.** Work on `migration/typed-encoding` (worktree is detached — create
+  it first). Commit each green build-step; stage **explicit paths only**; plain
+  commit message, no Co-Authored-By; **don't push**.
+- **Per-commit gate = BUILD green**, not suite green:
+  `cd ocaml && dune build && dune runtest`, `lambdapi check` on touched `.lp`,
+  `python3 lp/bench/test_cli.py`.
+- **Suite pass-rate is a coverage metric**, tracked below, expected to dip then
+  climb. Reds on not-yet-migrated fragments are normal — do **not** chase them.
+- **No `ι` fallback.** Untypeable ⟹ Unsupported (drop + log reason).
+- Never `pp2lp gen` or `git clean`. Don't touch `tex/`, `notes.md`, `doc/`,
+  `vendor/`. Build the new encoding in `lp/typed/` and new OCaml modules
+  alongside the old; delete the old only in Phase 5.
+
+## Loop prompt
+
+> Continue the pp2lp typed-encoding migration (NO ι). One /loop iteration: do a
+> small verifiable slice and stop.
+> 1. Read `MIGRATION.md` (plan + status + blockers); recall memory
+>    `poly-encoding-feasibility-2026-06-18`. Reference probes: `lp/native_int.lp`,
+>    `lp/HTuple.lp`.
+> 2. If HEAD is detached or `main`, `git switch -c migration/typed-encoding` first.
+> 3. Pick the first unchecked task whose deps are done; do only that (or a small slice).
+> 4. Verify (build-green gate): `cd ocaml && dune build && dune runtest`,
+>    `lambdapi check --no-colors -v 0 -w --proof-state-on-error <touched.lp>`,
+>    `python3 lp/bench/test_cli.py`. Suites (`./pp2lp run og -q`, …) are a coverage
+>    metric — reds on unmigrated fragments are expected; don't gate on them.
+> 5. If green: tick the task with a one-line note (update the coverage table if you
+>    ran a suite); commit touched paths (explicit paths, plain msg, no push).
+> 6. If blocked: add a dated `## Blockers` entry (the wall + what'd unblock it),
+>    leave the task unchecked, move to the next independent task; else stop.
+> 7. NO ι FALLBACK: untypeable ⟹ Unsupported (drop + reason), never a universal domain.
+> 8. Never `pp2lp gen`/`git clean`; don't touch tex/notes/doc/vendor; explicit `git add`.
+> 9. Stop after one task/slice. Record durable lessons in memory.
+
+---
+
+## Phase 0 — Setup & type-reconstruction skeleton
+
+- [x] **0.1** Create `migration/typed-encoding`; keep `lp/HTuple.lp`,
+  `lp/native_int.lp` as foundation seeds. _verify:_ `lambdapi check` both.
+  _(2026-06-18: branch made off 51c286c; both seeds check clean; OCaml
+  build/runtest + test_cli green baseline.)_
+- [ ] **0.2** New `ocaml/src/type_recon.ml(+.mli)`: walk the `Syntax_pp` AST and
+  assign a Set code to every binder & free var from uses — `≤`/`+`/`-`/literals→`int`;
+  `bool(_)`/`btrue`/`bfalse`→`bool`; `x: S`→`x:τα, S:τ(pow α)`; maplets→`prod`;
+  set ops→`pow`; result is `Code of … | Unsupported of reason` (**no ι**).
+  _deps:_ —. _verify:_ `cd ocaml && dune build && dune runtest` (add a unit test).
+- [ ] **0.3** Coverage harness: run `type_recon` over og/prv/claude/apero replays;
+  fill the Coverage table (fully-typed / partial / Unsupported-by-reason).
+  _deps:_ 0.2. _verify:_ report written; numbers in the table below.
+
+## Phase 1 — Typed foundation (`lp/typed/`, no ι)
+
+- [ ] **1.1** `lp/typed/Codes.lp`: `int`,`bool`,`prod`,`pow`; `τ(pow a) ↪ (τ a→Prop)`;
+  typed maplet `↦`/product. _verify:_ `lambdapi check`.
+- [ ] **1.2** `lp/typed/Mem.lp`: typed `ϵ` (= application), pair inj/cong, typed
+  `set_ext`, typed `eapp`. _deps:_ 1.1. _verify:_ check.
+- [ ] **1.3** `lp/typed/HT.lp`: promote `HTuple.lp`; add `??h`/`♡h`, `_cong`,
+  `_eq`, `htake`/`hdrop` prj-commutes. _deps:_ 1.1. _verify:_ check.
+- [ ] **1.4** `lp/typed/IntZ.lp`: native-ℤ arith + AR lemmas (from `native_int.lp`),
+  no `INT`/`from_int`. _deps:_ 1.1. _verify:_ check.
+- [ ] **1.5** `lp/typed/BoolB.lp`: native-𝔹 bool rules, no `BOOL`/`from_bool`.
+  _deps:_ 1.1. _verify:_ check.
+- [ ] **1.6** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 + `⋀`/`Res` (reused).
+  _deps:_ 1.1–1.5. _verify:_ check.
+
+## Phase 2 — Rule library, fully typed (`lp/typed/rules/`)
+
+(Each: re-state over codes/HT, no `τ ι`. _verify per file:_ `lambdapi check`.)
+
+- [ ] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
+  mostly verbatim). _deps:_ 1.6.
+- [ ] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
+- [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
+- [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
+- [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
+- [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
+
+## Phase 3 — Emitter, typed-only (`ocaml/src/`)
+
+- [ ] **3.1** Thread the `type_recon` env into `emit_ctx`/`translate`. _deps:_ 0.2, 1.6.
+- [ ] **3.2** Emit typed HT binders; drop `Tuple n`-of-`τ ι`. _deps:_ 3.1, 2.3.
+- [ ] **3.3** Emit native ℤ/𝔹 literals/ops; delete `from_int`/`from_bool`/typing-evidence
+  emission (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
+- [ ] **3.4** Emit typed `ϵ`/pairs/sets/`eapp`. _deps:_ 3.1, 1.2.
+- [ ] **3.5** Dispatch typed rule variants in `rule_emit`. _deps:_ 3.1, 2.*.
+- [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
+- [ ] **3.7** Regenerate golden expected `.lp`; `dune runtest` + `test_cli` green.
+  _deps:_ 3.2–3.6.
+
+## Phase 4 — Coverage (migrate fragments to green)
+
+- [ ] **4.A** Arith / bool / equality goals fully green in the typed encoding. _deps:_ 3.7.
+- [ ] **4.B** Membership over given sets (`x: S`) green. _deps:_ 4.A.
+- [ ] **4.C** *(crux)* Relations / products / `eapp` / sets-as-objects / power towers.
+  Sub-tasks: relation typing, `eapp` domain/range recovery, function-as-set dual view,
+  `pow` stratification. _deps:_ 4.B.
+
+## Phase 5 — Cutover & cleanup
+
+- [ ] **5.1** Delete `ι`, `from_int`, `from_bool`, the `τ ι` operators, homogeneous
+  `Tuple n`, and all injection/evidence code paths. _deps:_ 4.* at target coverage.
+- [ ] **5.2** Fold `lp/typed/*` into `B.lp`/`Prelude`; fix require chains. _deps:_ 5.1.
+- [ ] **5.3** Update `CLAUDE.md` + `INTERNALS.md`. _deps:_ 5.2.
+- [ ] **5.4** Full regression; record final coverage vs the pre-migration baseline.
+
+---
+
+## Coverage (filled by 0.3; updated as fragments migrate)
+
+| suite  | goals | typed-green | Unsupported | top Unsupported reasons |
+|--------|-------|-------------|-------------|-------------------------|
+| og     | 30    | —           | —           | —                       |
+| prv    | ~70   | —           | —           | —                       |
+| claude | 1207  | —           | —           | —                       |
+| apero  | ~1098 | —           | —           | —                       |
+
+Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
+
+## Blockers
+
+_(none yet — the loop appends dated entries here)_
+
+## Progress log
+
+- 2026-06-18 — 0.1 done: branch `migration/typed-encoding` off 51c286c; seeds
+  `native_int.lp` + `HTuple.lp` check clean; build gate green.
