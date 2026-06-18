@@ -354,3 +354,52 @@ begin
     { assume h1 hp; refine h1 (λ hnp, hnp hp) }
     { assume h1 hnnp; refine h1 (¬¬ₑ P hnnp) }
 end;
+
+// ============================================================
+// Deferred bridges, now typed (were τ ι in old rules/Res.lp)
+// ============================================================
+
+// EVR3: (E=E)⇒P = P  (polymorphic over the element code a).
+opaque symbol evr3_eq [a] [E : τ a] [P : Prop]
+  : π (((E = E) ⇒ P) = P) ≔
+begin
+  assume a E P;
+  refine propExt _ _ _ _
+    { assume h1; refine h1 (eq_refl E) }
+    { assume h1 h2; refine h1 }
+end;
+
+// OPR1 bridge: (x=E ⇒ P x) = (x=E ⇒ P E).
+opaque symbol opr1_eq [a] [E : τ a] (P : τ a → Prop) (x : τ a)
+  : π ((x = E ⇒ P x) = (x = E ⇒ P E)) ≔
+begin
+  assume a E P x;
+  refine propExt _ _ _ _
+    { assume hyp hxe; have px : π (P x) { refine hyp hxe };
+      rewrite left hxe; refine px }
+    { assume hyp hxe; have pe : π (P E) { refine hyp hxe };
+      rewrite hxe; refine pe }
+end;
+
+// OPR2 bridge: (E=x ⇒ P x) = (E=x ⇒ P E).
+opaque symbol opr2_eq [a] [E : τ a] (P : τ a → Prop) (x : τ a)
+  : π ((E = x ⇒ P x) = (E = x ⇒ P E)) ≔
+begin
+  assume a E P x;
+  refine propExt _ _ _ _
+    { assume hyp hex; have px : π (P x) { refine hyp hex };
+      rewrite hex; refine px }
+    { assume hyp hex; have pe : π (P E) { refine hyp hex };
+      rewrite left hex; refine pe }
+end;
+
+// (a↦b)=(c↦d) = (a=c ∧ b=d) — typed pair injectivity (EQC1/2_1).  Typed
+// pair_inj/pair_cong take args component-grouped, so the calls reorder to a c b d.
+opaque symbol pair_eq_decomp [α β] [a : τ α] [b : τ β] [c : τ α] [d : τ β]
+  : π (((a ↦ b) = (c ↦ d)) = ((a = c) ∧ (b = d))) ≔
+begin
+  assume α β a b c d;
+  refine propExt _ _
+    (λ h, pair_inj a c b d h)
+    (λ h, pair_cong a c b d (∧ₑ₁ h) (∧ₑ₂ h))
+end;

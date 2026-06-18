@@ -197,7 +197,7 @@ that foundation), broken into sub-slices, before the families.
   Tuple-using rules, HT-translated (Tuple n→HT s, `!!`→`!!h`, `!!_to_pi`→`!!h_to_pi`),
   body otherwise identical. Each checks clean. The HT-translation recipe is now
   proven on a real rule.)_
-- [~] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
+- [x] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
   _(2026-06-18: **base rules DONE** — `lp/typed/rules/Eq.lp`: EVR1–4, EVR11,
   EAXM1/2/31/32, EIMP51/52 polymorphic over codes (`[E:τι]`→`[a][E:τ a]`, bodies
   unchanged — Stdlib `=`/eq_refl/eq_sym/=_idem are code-polymorphic); EAXM91/92
@@ -212,6 +212,10 @@ that foundation), broken into sub-slices, before the families.
   `set_ext`+`ϵ`, eql_set_intro Tuple→HT (`hprj _0`, NOT bare 0 = ℤ). ALL Eq BASE
   rules done; exercises the 1.2 pair/set foundation in real rules. STILL TODO: the
   `_1` result-forms + deferred evr3_eq/opr1_eq/opr2_eq/pair_eq_decomp.)_
+  _(2026-06-18 cont.: **2.2 COMPLETE.** The 4 deferred bridges (evr3_eq/opr1_eq/
+  opr2_eq/pair_eq_decomp) added typed to rules/Res.lp; all ~25 Eq `_1` variants
+  added (=_idem/¬=_idem take code explicitly, pair_eq_decomp/eql_set_eq/conj2_eq
+  bridges). Whole Eq family — the biggest, τι/pair/set-heavy — checks clean.)_
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
@@ -333,3 +337,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.2 (cont.): EQC1/2 (typed pairs) + EQS1/2 + eql_set* (typed
   set_ext, eql_set_intro via HT) added, check clean. All Eq BASE rules done.
   Next: the Eq `_1` result-forms + deferred evr3/opr/pair_eq lemmas.
+- 2026-06-18 — **2.2 COMPLETE**: 4 deferred bridges (typed) → rules/Res.lp; all
+  ~25 Eq `_1` variants → Eq.lp; checks clean. The biggest/hardest family done.
+  Next: 2.3 All+Xst→HT (the quantifier families, using the proven HT recipe).

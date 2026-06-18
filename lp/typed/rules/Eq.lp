@@ -241,3 +241,107 @@ begin
     assume hne;
     refine !!h_to_pi _ h2 (hcons hunit x) (⋀₂_intro hf hne) }
 end;
+
+// ---- `_1` (Result-form) variants — §8.13 ----
+// Codes thread through exactly as in the base rules; =_idem/¬=_idem take the
+// code explicitly (a, was ι).
+
+symbol EVR1_1 [a] [E : τ a] [P : Prop] : Res (¬ (E = E) ⇒ P)
+  ≔ mk_0 (prop_eq_top EVR1);
+
+symbol EVR2_1 [a] [E : τ a]
+  (r : Res ⊥) : Res (¬ (E = E))
+  ≔ mk_1 (res_tm r) (eq_trans (¬=_idem a E) (res_eq r));
+
+symbol EVR3_1 [a] [E : τ a] [P : Prop]
+  (r : Res P) : Res ((E = E) ⇒ P)
+  ≔ mk_1 (res_tm r) (eq_trans evr3_eq (res_eq r));
+
+symbol EVR4_1 [a] [E : τ a] : Res (E = E) ≔ mk_0 (=_idem a E);
+
+symbol EVR11_1 [a] [n m : τ a] [P : Prop] (h : π (¬ (n = m)))
+  : Res ((n = m) ⇒ P) ≔ mk_0 (prop_eq_top (λ heq, ⊥ₑ (h heq)));
+
+symbol EAXM1_1 [a] [E F : τ a] [P : Prop] (h : π (¬ (F = E)))
+  : Res ((E = F) ⇒ P) ≔ mk_0 (prop_eq_top (EAXM1 h));
+symbol EAXM2_1 [a] [E F : τ a] [P : Prop] (h : π (F = E))
+  : Res (¬ (E = F) ⇒ P) ≔ mk_0 (prop_eq_top (EAXM2 h));
+
+symbol EAXM31_1 [a] [E F : τ a]
+  (r : Res (F = E)) : Res (E = F)
+  ≔ mk_1 (res_tm r) (eq_trans (eq_comm_prop E F) (res_eq r));
+
+symbol EAXM32_1 [a] [E F : τ a]
+  (r : Res (¬ (F = E))) : Res (¬ (E = F))
+  ≔ mk_1 (res_tm r) (eq_trans (not_cong (eq_comm_prop E F)) (res_eq r));
+
+symbol EIMP51_1 [a] [E F : τ a] [P : Prop] (h : π (¬ (E = F)))
+  (r : Res P) : Res (¬ (E = F) ⇒ P)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_known_drop h) (res_eq r));
+
+symbol EIMP52_1 [a] [E F : τ a] [P : Prop] (h : π (E = F))
+  (r : Res P) : Res ((E = F) ⇒ P)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_known_drop h) (res_eq r));
+
+symbol EAXM91_1 [s] [a] [p q : HT s → τ a] (v : HT s) [Q : Prop]
+  (h : π (q v = p v)) (r : Res Q) : Res ((q v = p v) ⇒ Q)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_known_drop h) (res_eq r));
+
+symbol EAXM92_1 [s] [a] [p q : HT s → τ a] (v : HT s) [Q : Prop]
+  (h : π (¬ (q v = p v))) (r : Res Q) : Res (¬ (q v = p v) ⇒ Q)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_known_drop h) (res_eq r));
+
+symbol OPR1_1 [a] [E : τ a] (P : τ a → Prop) [x : τ a]
+  (r : Res (x = E ⇒ P E)) : Res (x = E ⇒ P x)
+  ≔ mk_1 (res_tm r) (eq_trans (opr1_eq P x) (res_eq r));
+
+symbol OPR2_1 [a] [E : τ a] (P : τ a → Prop) [x : τ a]
+  (r : Res (E = x ⇒ P E)) : Res (E = x ⇒ P x)
+  ≔ mk_1 (res_tm r) (eq_trans (opr2_eq P x) (res_eq r));
+
+symbol EQC1_1 [α β] [a : τ α] [b : τ β] [c : τ α] [d : τ β] [P : Prop]
+  (r : Res ((¬ (a = c) ∨ ¬ (b = d)) ⇒ P))
+  : Res (¬ ((a ↦ b) = (c ↦ d)) ⇒ P)
+  ≔ mk_1 (res_tm r)
+       (eq_trans (imp_cong_l (eq_trans (not_cong pair_eq_decomp)
+                                       (deMorgan_∧ (a = c) (b = d))))
+                 (res_eq r));
+
+symbol EQC2_1 [α β] [a : τ α] [b : τ β] [c : τ α] [d : τ β] [P : Prop]
+  (r : Res (⋀ (∎ ∷ (a = c) ∷ (b = d)) ⇒ P))
+  : Res (((a ↦ b) = (c ↦ d)) ⇒ P)
+  ≔ mk_1 (res_tm r)
+       (eq_trans (imp_cong_l (eq_trans pair_eq_decomp (eq_sym conj2_eq)))
+                 (res_eq r));
+
+symbol EQS1_1 [c] [E F : τ (pow c)] [R : Prop]
+  (r : Res ((E = F) ⇒ R)) : Res (eql_set E F ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_cong_l eql_set_eq) (res_eq r));
+
+symbol EQS2_1 [c] [E F : τ (pow c)] [R : Prop]
+  (r : Res (¬ (E = F) ⇒ R)) : Res (¬ eql_set E F ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (imp_cong_l (not_cong eql_set_eq)) (res_eq r));
+
+symbol ECTR1_1 [a] [E F : τ a] (Q : τ a → Prop) [P : Prop]
+  (h1 : π (¬ (Q E))) (h2 : π (Q F)) : Res ((E = F) ⇒ P)
+  ≔ mk_0 (prop_eq_top (ECTR1 Q h1 h2));
+
+symbol ECTR2_1 [a] [E F : τ a] (Q : τ a → Prop) [P : Prop]
+  (h1 : π (¬ (Q E))) (h2 : π (Q F)) : Res ((F = E) ⇒ P)
+  ≔ mk_0 (prop_eq_top (ECTR2 Q h1 h2));
+
+symbol ECTR3_1 [a] [E F : τ a] (P : τ a → Prop) [Q : Prop]
+  (h1 : π (E = F)) (h2 : π (P F)) : Res (¬ (P E) ⇒ Q)
+  ≔ mk_0 (prop_eq_top (ECTR3 P h1 h2));
+
+symbol ECTR4_1 [a] [E F : τ a] (P : τ a → Prop) [Q : Prop]
+  (h1 : π (F = E)) (h2 : π (P F)) : Res (¬ (P E) ⇒ Q)
+  ≔ mk_0 (prop_eq_top (ECTR4 P h1 h2));
+
+symbol ECTR5_1 [a] [E F : τ a] (P : τ a → Prop) [Q : Prop]
+  (h1 : π (E = F)) (h2 : π (¬ (P F))) : Res ((P E) ⇒ Q)
+  ≔ mk_0 (prop_eq_top (ECTR5 P h1 h2));
+
+symbol ECTR6_1 [a] [E F : τ a] (P : τ a → Prop) [Q : Prop]
+  (h1 : π (F = E)) (h2 : π (¬ (P F))) : Res ((P E) ⇒ Q)
+  ≔ mk_0 (prop_eq_top (ECTR6 P h1 h2));
