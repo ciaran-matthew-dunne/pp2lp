@@ -176,14 +176,14 @@ that foundation), broken into sub-slices, before the families.
   the Prelude (rules reason classically, as B.lp). _deps:_ 1.6. _verify:_ check.
   _(2026-06-18: ported verbatim onto typed Prelude; checks clean. Deferred:
   conj2_eq→2.1 (ConjList ⋀₂), pair_eq_decomp→2.2, leq_zero_eq→2.5.)_
-- [~] **2.0b** Per-connective `_eq` lemmas (and1–4_eq, or1–4_eq, imp1–4_eq,
+- [x] **2.0b** Per-connective `_eq` lemmas (and1–4_eq, or1–4_eq, imp1–4_eq,
   eqv*_eq, not1_eq) + ConjList surgery lemmas (⋀₂_*, conj_concat_eq, ⋀_push_front,
   …) + conj2_eq. _deps:_ 2.0a.
-  _(2026-06-18: ConjList part DONE — `lp/typed/lemmas/ConjList.lp` (8 lemmas:
-  ⋀_push_front, ⋀_pop_intro, conj_cons, conj_snoc, conj_concat_eq, ⋀₂_intro/hd/snd),
-  verbatim on typed.Res + Stdlib, re-exported via Prelude. NB `∧_assoc` here is
-  Stdlib's right-nesting (as the old proof); the rules' left-nesting one stays in
-  rules/Res. STILL TODO: the per-connective `_eq` lemmas + conj2_eq → 2.0b-ii.)_
+  _(2026-06-18: ConjList → `lp/typed/lemmas/ConjList.lp` (8 lemmas), re-exported
+  via Prelude (NB `∧_assoc` here is Stdlib's right-nesting, as the old proof; the
+  rules' left-nesting one stays in rules/Res). Then conj2_eq + and1–4/or1–4/imp1–3/
+  eqv1–4/not1_eq appended to `typed/rules/Res.lp` — verbatim, check clean. Only
+  evr3_eq (τι, `E=E`) deferred → 2.2 Eq.)_
 - [ ] **2.0c** Prop-level Res-chain rules (the non-τι part of old rules/Res.lp
   424+). _deps:_ 2.0b.
 - [ ] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
@@ -291,3 +291,6 @@ _(none yet — the loop appends dated entries here)_
   ported verbatim, re-exported via Prelude. Found two `∧_assoc` (Stdlib right-nest
   vs old rules/Res left-nest); kept them separate. Next: 2.0b-ii per-connective
   `_eq` lemmas + conj2_eq.
+- 2026-06-18 — 2.0b DONE: conj2_eq + 16 per-connective `_eq` lemmas (and/or/imp/
+  eqv/not1) appended to `typed/rules/Res.lp`, verbatim, check clean. Only evr3_eq
+  (τι) deferred → 2.2. Next: 2.0c Prop-level Res-chain rules.

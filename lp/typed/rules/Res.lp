@@ -130,3 +130,227 @@ begin
   { assume hpq; refine hpq hp }
   { assume hq hp2; refine hq }
 end;
+
+// ⋀(∎ ∷ X ∷ Y) = (X ∧ Y) — the 2-element snoc conjunction is binary ∧ (EQC2_1).
+// (⋀₂_* come from lemmas/ConjList, re-exported by the Prelude.)
+opaque symbol conj2_eq [X Y : Prop] : π ((⋀ (∎ ∷ X ∷ Y)) = (X ∧ Y)) ≔
+begin
+  assume X Y;
+  refine propExt _ _
+    (λ h, ∧ᵢ (⋀₂_hd h) (⋀₂_snd h))
+    (λ h, ⋀₂_intro (∧ₑ₁ h) (∧ₑ₂ h))
+end;
+
+// ============================================================
+// Per-connective equality lemmas (§A.1–A.5, A.13)
+// ============================================================
+
+// AND1: (¬⋀(ps∷P)⇒R) = ((¬P⇒R) ∧ (¬⋀ps⇒R))   [last-first]
+opaque symbol and1_eq [ps : 𝕃* o] [P R : Prop]
+  : π ((¬ ⋀ (ps ∷ P) ⇒ R) = ((¬ P ⇒ R) ∧ (¬ ⋀ ps ⇒ R))) ≔
+begin
+  assume ps P R;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ
+        (λ hnp, h (λ hand, hnp (⋀_last hand)))
+        (λ hni, h (λ hand, hni (⋀_init hand))) }
+    { assume h hnand;
+      have hnand2 : π (¬ (⋀ ps ∧ P))
+        { assume hand; refine hnand (⋀_intro (∧ₑ₁ hand) (∧ₑ₂ hand)) };
+      have hor : π (¬ ⋀ ps ∨ ¬ P)
+        { refine =⇒ (deMorgan_∧ (⋀ ps) P) hnand2 };
+      refine ∨ₑ hor _ _
+        { assume hni; refine ∧ₑ₂ h hni }
+        { assume hnp; refine ∧ₑ₁ h hnp } }
+end;
+
+// AND2: ¬⋀(ps∷P) = (⋀ps ⇒ ¬P)
+opaque symbol and2_eq [ps : 𝕃* o] [P : Prop]
+  : π (¬ ⋀ (ps ∷ P) = (⋀ ps ⇒ ¬ P)) ≔
+begin
+  assume ps P;
+  refine propExt _ _ _ _
+    { assume h hps hp; refine h (⋀_intro hps hp) }
+    { assume h hand; refine h (⋀_init hand) (⋀_last hand) }
+end;
+
+// AND3: (⋀(ps∷P)⇒R) = (⋀ps ⇒ (P⇒R))
+opaque symbol and3_eq [ps : 𝕃* o] [P R : Prop]
+  : π ((⋀ (ps ∷ P) ⇒ R) = (⋀ ps ⇒ (P ⇒ R))) ≔
+begin
+  assume ps P R;
+  refine propExt _ _ _ _
+    { assume h hps hp; refine h (⋀_intro hps hp) }
+    { assume h hand; refine h (⋀_init hand) (⋀_last hand) }
+end;
+
+// AND4: ⋀(ps∷P) = (P ∧ ⋀ps)   [last-first reordering for AND4_1]
+opaque symbol and4_eq [ps : 𝕃* o] [P : Prop]
+  : π (⋀ (ps ∷ P) = (P ∧ ⋀ ps)) ≔
+begin
+  assume ps P;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ (⋀_last h) (⋀_init h) }
+    { assume h; refine ⋀_intro (∧ₑ₂ h) (∧ₑ₁ h) }
+end;
+
+// OR1: ¬(P∨Q)⇒R = (¬P⇒¬Q⇒R)
+opaque symbol or1_eq [P Q R : Prop]
+  : π ((¬ (P ∨ Q) ⇒ R) = (¬ P ⇒ (¬ Q ⇒ R))) ≔
+begin
+  assume P Q R;
+  refine propExt _ _ _ _
+    { assume h1 hnp hnq;
+      have hnpq : π (¬ (P ∨ Q))
+        { assume hpq; refine ∨ₑ hpq _ _
+          { assume hp; refine hnp hp }
+          { assume hq; refine hnq hq } };
+      refine h1 hnpq }
+    { assume h1 hnpq;
+      have hnpnq : π (¬ P ∧ ¬ Q) { refine =⇒ (deMorgan_∨ P Q) hnpq };
+      refine h1 (∧ₑ₁ hnpnq) (∧ₑ₂ hnpnq) }
+end;
+
+// OR2: ¬(P∨Q) = (¬Q ∧ ¬P)
+opaque symbol or2_eq [P Q : Prop]
+  : π (¬ (P ∨ Q) = (¬ Q ∧ ¬ P)) ≔
+begin assume P Q; rewrite deMorgan_∨; rewrite ∧_com; reflexivity end;
+
+// OR3: (P∨Q)⇒R = (Q⇒R) ∧ (P⇒R)
+opaque symbol or3_eq [P Q R : Prop]
+  : π (((P ∨ Q) ⇒ R) = ((Q ⇒ R) ∧ (P ⇒ R))) ≔
+begin
+  assume P Q R;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ (λ hq, h (∨ᵢ₂ hq)) (λ hp, h (∨ᵢ₁ hp)) }
+    { assume h hpq; refine ∨ₑ hpq _ _
+      { assume hp; refine ∧ₑ₂ h hp }
+      { assume hq; refine ∧ₑ₁ h hq } }
+end;
+
+// OR4: P∨Q = (¬P⇒Q). P, Q explicit to avoid HO-unification issues.
+opaque symbol or4_eq (P Q : Prop)
+  : π ((P ∨ Q) = (¬ P ⇒ Q)) ≔
+begin
+  assume P Q;
+  refine propExt _ _ _ _
+    { assume hpq hnp; refine ∨ₑ hpq _ _
+      { assume hp; refine ⊥ₑ (hnp hp) }
+      { assume hq; refine hq } }
+    { assume h1; refine ∨ₑ (em P) _ _
+      { assume hp; refine ∨ᵢ₁ hp }
+      { assume hnp; refine ∨ᵢ₂ (h1 hnp) } }
+end;
+
+// IMP1: ¬(P⇒Q)⇒R = (P⇒¬Q⇒R)
+opaque symbol imp1_eq [P Q R : Prop]
+  : π ((¬ (P ⇒ Q) ⇒ R) = (P ⇒ (¬ Q ⇒ R))) ≔
+begin
+  assume P Q R;
+  rewrite ¬⇒=∧¬;
+  refine propExt _ _ _ _
+    { assume h1 hp hnq; refine h1 (∧ᵢ hp hnq) }
+    { assume h1 h2; refine h1 (∧ₑ₁ h2) (∧ₑ₂ h2) }
+end;
+
+// IMP2: ¬(P⇒Q) = (¬Q ∧ P)
+opaque symbol imp2_eq [P Q : Prop]
+  : π (¬ (P ⇒ Q) = (¬ Q ∧ P)) ≔
+begin assume P Q; rewrite ¬⇒=∧¬; rewrite ∧_com; reflexivity end;
+
+// IMP3: (P⇒Q)⇒R = (Q⇒R) ∧ (¬P⇒R)
+opaque symbol imp3_eq [P Q R : Prop]
+  : π (((P ⇒ Q) ⇒ R) = ((Q ⇒ R) ∧ (¬ P ⇒ R))) ≔
+begin
+  assume P Q R;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ
+      (λ hq, h (λ h0, hq))
+      (λ hnp, h (λ hp, ⊥ₑ (hnp hp))) }
+    { assume h hpq; refine ∨ₑ (em P) _ _
+      { assume hp; refine ∧ₑ₁ h (hpq hp) }
+      { assume hnp; refine ∧ₑ₂ h hnp } }
+end;
+
+// EQV1: ¬(P⇔Q)⇒R = (P⇒¬Q⇒R) ∧ (¬P⇒Q⇒R)
+opaque symbol eqv1_eq [P Q R : Prop]
+  : π ((¬ (P ⇔ Q) ⇒ R) = ((P ⇒ (¬ Q ⇒ R)) ∧ (¬ P ⇒ (Q ⇒ R)))) ≔
+begin
+  assume P Q R;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ
+      (λ hp hnq, h (λ heqv, hnq (∧ₑ₁ heqv hp)))
+      (λ hnp hq, h (λ heqv, hnp (∧ₑ₂ heqv hq))) }
+    { assume h hneqv;
+      refine ∨ₑ (em P) _ _
+      { assume hp; refine ∨ₑ (em Q) _ _
+        { assume hq;
+          have heqv : π (P ⇔ Q) { refine ∧ᵢ (λ h0, hq) (λ h0, hp) };
+          refine ⊥ₑ (hneqv heqv) }
+        { assume hnq; refine ∧ₑ₁ h hp hnq } }
+      { assume hnp; refine ∨ₑ (em Q) _ _
+        { assume hq; refine ∧ₑ₂ h hnp hq }
+        { assume hnq;
+          have heqv : π (P ⇔ Q)
+            { refine ∧ᵢ (λ hp, ⊥ₑ (hnp hp)) (λ hq, ⊥ₑ (hnq hq)) };
+          refine ⊥ₑ (hneqv heqv) } } }
+end;
+
+// EQV2: ¬(P⇔Q) = (P⇒¬Q) ∧ (¬Q⇒P)
+opaque symbol eqv2_eq [P Q : Prop]
+  : π (¬ (P ⇔ Q) = ((P ⇒ ¬ Q) ∧ (¬ Q ⇒ P))) ≔
+begin
+  assume P Q;
+  refine propExt _ _ _ _
+    { assume hneqv;
+      refine ∧ᵢ
+        (λ hp hq, hneqv (∧ᵢ (λ h0, hq) (λ h0, hp)))
+        (λ hnq, ¬¬ₑ P (λ hnp,
+          hneqv (∧ᵢ (λ hp, ⊥ₑ (hnp hp)) (λ hq, ⊥ₑ (hnq hq))))) }
+    { assume hand heqv;
+      refine ∨ₑ (em Q) _ _
+        { assume hq; refine ∧ₑ₁ hand (∧ₑ₂ heqv hq) hq }
+        { assume hnq;
+          have hp : π P { refine ∧ₑ₂ hand hnq };
+          have hq : π Q { refine ∧ₑ₁ heqv hp };
+          refine hnq hq } }
+end;
+
+// EQV3: (P⇔Q)⇒R = (P⇒Q⇒R) ∧ (¬P⇒¬Q⇒R)
+opaque symbol eqv3_eq [P Q R : Prop]
+  : π (((P ⇔ Q) ⇒ R) = ((P ⇒ (Q ⇒ R)) ∧ (¬ P ⇒ (¬ Q ⇒ R)))) ≔
+begin
+  assume P Q R;
+  refine propExt _ _ _ _
+    { assume h; refine ∧ᵢ
+      (λ hp hq, h (∧ᵢ (λ h0, hq) (λ h0, hp)))
+      (λ hnp hnq, h (∧ᵢ
+        (λ hp, ⊥ₑ (hnp hp))
+        (λ hq, ⊥ₑ (hnq hq)))) }
+    { assume h heqv;
+      refine ∨ₑ (em P) _ _
+      { assume hp;
+        have hq : π Q { refine ∧ₑ₁ heqv hp };
+        refine ∧ₑ₁ h hp hq }
+      { assume hnp;
+        refine ∨ₑ (em Q) _ _
+        { assume hq;
+          have hp : π P { refine ∧ₑ₂ heqv hq };
+          refine ⊥ₑ (hnp hp) }
+        { assume hnq; refine ∧ₑ₂ h hnp hnq } } }
+end;
+
+// EQV4: (P⇔Q) = (P⇒Q) ∧ (Q⇒P). Definitional in stdlib (⇔ ≔ λp q, …).
+opaque symbol eqv4_eq [P Q : Prop]
+  : π ((P ⇔ Q) = ((P ⇒ Q) ∧ (Q ⇒ P))) ≔
+begin assume P Q; reflexivity end;
+
+// NOT1: ¬¬P⇒R = (P⇒R)
+opaque symbol not1_eq [P R : Prop]
+  : π ((¬ ¬ P ⇒ R) = (P ⇒ R)) ≔
+begin
+  assume P R;
+  refine propExt _ _ _ _
+    { assume h1 hp; refine h1 (λ hnp, hnp hp) }
+    { assume h1 hnnp; refine h1 (¬¬ₑ P hnnp) }
+end;
