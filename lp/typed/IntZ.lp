@@ -56,3 +56,34 @@ begin assume x; refine z0r x end;
 
 opaque symbol leq_antisym_Z (x y : ℤ) : π (x ≤ y) → π (y ≤ x) → π (x = y) ≔
 begin assume x y hxy hyx; refine ≤_antisym x y hxy hyx end;
+
+// ---- extensions for the AR family (2.5): discreteness, sum, refutation -------
+
+// Sum of two non-positives is non-positive.
+opaque symbol Z_add_leq_zero (x y : ℤ) : π (x ≤ 0) → π (y ≤ 0) → π (x + y ≤ 0) ≔
+begin
+  assume x y hx hy;
+  have h0y : π ((0 + y) ≤ 0) { rewrite z0l y; refine hy };
+  refine ≤_trans (x + y) (0 + y) 0 (≤_compat_add x 0 y hx) h0y
+end;
+
+// ¬(1 ≤ 0): `≤` is ¬(istrue(isGt …)), so 1 ≤ 0 reduces to ⊤ → ⊥.
+opaque symbol Z_one_not_leq_zero : π (¬ (1 ≤ 0)) ≔
+begin assume h; refine h ⊤ᵢ end;
+
+// Discreteness: nothing strictly between 0 and 1 (compare H p is never Gt).
+opaque symbol one_le_pos (p : ℙ) : π ((Zpos H) ≤ (Zpos p)) ≔
+begin
+  induction
+  { assume q ih k; refine k }
+  { assume q ih k; refine k }
+  { assume k; refine k }
+end;
+
+opaque symbol Z_discrete (z : ℤ) : π (¬ (z ≤ 0)) → π (1 ≤ z) ≔
+begin
+  induction
+  { assume h; refine ⊥ₑ (h _); assume k; refine k }
+  { assume p h; refine one_le_pos p }
+  { assume p h; refine ⊥ₑ (h _); assume k; refine k }
+end;

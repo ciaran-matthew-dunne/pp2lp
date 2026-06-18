@@ -251,6 +251,12 @@ that foundation), broken into sub-slices, before the families.
   need native-ℤ lemmas not yet in IntZ: `discrete`/Z_discrete (Pos `1≤p`),
   `add_leq_zero`, `sub_leq`, `one_not_leq_zero`, and the `>`/`≪` (gt) semantics.
   Next slice: extend IntZ with those, then finish the AR family.)_
+  _(2026-06-18 cont.: **ALL base AR1–13 DONE.** Extended IntZ with Z_add_leq_zero,
+  Z_one_not_leq_zero (Stdlib.Z `≤`=`¬istrue(isGt…)`, so `1≤0`≡`⊤→⊥`), Z_discrete +
+  one_le_pos (ported from lemmas/Int.lp). Then AR2 (`>`=`¬≤`, absurd), AR3
+  (discreteness), AR4 (Z_add_leq_zero), AR5/6 (leq_antisym_Z), AR7 (mirror of AR8),
+  AR13 (Z_one_not_leq_zero). checks clean. TODO: the AR `_1` result-forms + the
+  AR3 forward-normalisation helpers (AR3'/ar3_bridge_neg/not_leq_of_sub1/ar3f_eq).)_
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
 
 ## Phase 3 — Emitter, typed-only (`ocaml/src/`)
@@ -406,3 +412,6 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 - 2026-06-18 — 2.5 (cont.): AR1/AR10/AR11 + ar1_eq/AR1_1 (Stdlib-only), check
   clean. AR1/8/9/10/11/12 done. AR2–7/13 need IntZ extensions (discrete/
   add_leq_zero/one_not_leq_zero/gt) — next slice.
+- 2026-06-18 — 2.5 (cont.): extended IntZ (Z_add_leq_zero/Z_one_not_leq_zero/
+  Z_discrete/one_le_pos); ported AR2/3/4/5/6/7/13. **ALL base AR1–13 done.** Next:
+  AR `_1` result-forms + AR3 forward-normalisation helpers, then 2.6 Bool.
