@@ -257,7 +257,12 @@ that foundation), broken into sub-slices, before the families.
   (discreteness), AR4 (Z_add_leq_zero), AR5/6 (leq_antisym_Z), AR7 (mirror of AR8),
   AR13 (Z_one_not_leq_zero). checks clean. TODO: the AR `_1` result-forms + the
   AR3 forward-normalisation helpers (AR3'/ar3_bridge_neg/not_leq_of_sub1/ar3f_eq).)_
-- [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
+- [x] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
+  _(2026-06-18: `lp/typed/rules/Bool.lp` — BOOL11/12/21/22/31/32/41/42/51/52 +
+  bool_not_*_eq_* + all `_1`. BTRUE/BFALSE→true/false, V:τι→V:τ bool, the `ϵ BOOL`
+  side-conditions DROPPED (bool_cases now total over 𝔹), btrue/bfalse_in_bool gone.
+  bool_distinct/bool_cases from BoolB. checks clean. **Phase 2 rule library done**
+  except the deferred NRM20–30 (blocked) + split-binder ALL1/2/4/XST1–4.)_
 
 ## Phase 3 — Emitter, typed-only (`ocaml/src/`)
 
@@ -418,3 +423,7 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 - 2026-06-18 — **2.5 COMPLETE**: AR3 helpers (leq_zero_eq/not_leq_of_sub1/ar3f_eq/
   sub_leq_eq/ar3_bridge_neg/AR3') + all AR `_1` variants ported, check clean. The
   whole Arith family is done (native ℤ). Next: 2.6 Bool (last Phase-2 family).
+- 2026-06-18 — **2.6 COMPLETE → PHASE 2 rule library DONE.** `typed/rules/Bool.lp`
+  (all BOOL rules + _1; ϵ BOOL dropped, native 𝔹), checks clean. Typed rule library
+  complete except deferred NRM20–30 (blocked) + split-binder ALL1/2/4/XST1–4. Next:
+  **Phase 3 — emitter rewire** (thread type_recon, emit typed HT/ℤ/𝔹/ϵ/pairs).
