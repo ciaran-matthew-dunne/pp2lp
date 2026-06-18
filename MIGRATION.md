@@ -84,11 +84,17 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   `lp/native_int.lp` as foundation seeds. _verify:_ `lambdapi check` both.
   _(2026-06-18: branch made off 51c286c; both seeds check clean; OCaml
   build/runtest + test_cli green baseline.)_
-- [ ] **0.2** New `ocaml/src/type_recon.ml(+.mli)`: walk the `Syntax_pp` AST and
+- [x] **0.2** New `ocaml/src/type_recon.ml(+.mli)`: walk the `Syntax_pp` AST and
   assign a Set code to every binder & free var from uses — `≤`/`+`/`-`/literals→`int`;
   `bool(_)`/`btrue`/`bfalse`→`bool`; `x: S`→`x:τα, S:τ(pow α)`; maplets→`prod`;
   set ops→`pow`; result is `Code of … | Unsupported of reason` (**no ι**).
   _deps:_ —. _verify:_ `cd ocaml && dune build && dune runtest` (add a unit test).
+  _(2026-06-18: HM unification over `Int|Bool|Given|Prod|Pow`. Typed today:
+  arith (`+`/`-`/neg/lits/`≤`/strict-`<`), `bool(_)`/bool-lits, `x:S`, maplets,
+  `=`, `{…}`, `a..b`, `∪`/`∩`, `⊆`. Unconstrained vars → fresh per-goal `Given`
+  (rigid, NOT ι). Deferred to 4.C crux, each surfaced as a named `Unsupported`
+  reason: `App`/`EApp`, `SetOp <name>`, directional relations (image/inverse/
+  dom-/ran-restrict), `Compr`, unknown `Rel`. 13-case unit test green.)_
 - [ ] **0.3** Coverage harness: run `type_recon` over og/prv/claude/apero replays;
   fill the Coverage table (fully-typed / partial / Unsupported-by-reason).
   _deps:_ 0.2. _verify:_ report written; numbers in the table below.
@@ -169,3 +175,6 @@ _(none yet — the loop appends dated entries here)_
 
 - 2026-06-18 — 0.1 done: branch `migration/typed-encoding` off 51c286c; seeds
   `native_int.lp` + `HTuple.lp` check clean; build gate green.
+- 2026-06-18 — 0.2 done: `type_recon.ml(+.mli)` HM Set-code reconstruction over
+  the core fragment; crux constructs surfaced as named `Unsupported` reasons (no
+  ι); 13-case unit test wired into `dune runtest`. Next: 0.3 coverage harness.
