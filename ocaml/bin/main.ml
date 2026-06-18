@@ -35,10 +35,21 @@ let recon_replay fp =
     let goal = Pp2lp.Reconstruct.goal_of_replay fp in
     print_endline (Pp2lp.Type_recon.string_of_result (Pp2lp.Type_recon.reconstruct goal)))
 
+(* Forked typed-emit path (MIGRATION.md Phase 3): render the goal in the typed
+   Set-coded encoding (a declaration, goal-side walking skeleton) for checking
+   against pp2lp.typed.Prelude.  The old `emit` path is untouched. *)
+let typed_emit_replay fp =
+  with_replay_open fp (fun fp ->
+    let goal = Pp2lp.Reconstruct.goal_of_replay fp in
+    match Pp2lp.Emit_typed.emit_goal_decl "goal" goal with
+    | Some s -> print_string s
+    | None -> die "%s: typed emit dropped the goal (Unsupported)" fp)
+
 let usage () =
   prerr_endline "Usage:";
   prerr_endline "  pp2lp emit [--map F] REPLAY  clean Lambdapi to stdout (+ provenance TSV to F)";
   prerr_endline "  pp2lp recon REPLAY    type-reconstruction result for the goal (0.3 probe)";
+  prerr_endline "  pp2lp typed-emit REPLAY  typed goal declaration to stdout (Phase 3 skeleton)";
   prerr_endline "  pp2lp REPLAY          alias for: pp2lp emit REPLAY";
   prerr_endline "  pp2lp -h | --help     this help"
 
@@ -48,5 +59,6 @@ let () =
   | [_; "emit"; "--map"; path; fp]        -> emit_replay ~map_file:path fp
   | [_; "emit"; fp]                       -> emit_replay fp
   | [_; "recon"; fp]                      -> recon_replay fp
+  | [_; "typed-emit"; fp]                 -> typed_emit_replay fp
   | [_; fp] when fp <> "" && fp.[0] <> '-' -> emit_replay fp
   | _ -> usage (); exit 1

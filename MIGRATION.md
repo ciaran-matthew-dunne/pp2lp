@@ -282,11 +282,19 @@ end through the typed path (e.g. `claude/z4_ar13_squeeze`, which the seed alread
 reconstructed natively): extract goal → `type_recon` → render typed goal + typed
 proof for the rules it uses → `lambdapi check`.  Then widen family by family.
 
-- [ ] **3.1** New `emit_typed.ml(+.mli)` (+ a `typed-emit` CLI mode): thread the
+- [x] **3.1** New `emit_typed.ml(+.mli)` (+ a `typed-emit` CLI mode): thread the
   `type_recon` env (per-var/binder codes) into a typed emit context. _deps:_ 0.2, 1.6.
-- [ ] **3.2** Typed goal rendering: HT binders (`τ`-typed slots, `HT s`), the
+  _(2026-06-18: `emit_typed.ml` + `pp2lp typed-emit REPLAY`; renders the goal in the
+  typed encoding. Forked — old `emit`/goldens untouched, all green.)_
+- [~] **3.2** Typed goal rendering: HT binders (`τ`-typed slots, `HT s`), the
   per-goal `Gn : Set` given-set header (from `Type_recon.givens`), typed `ϵ`/pairs.
   _deps:_ 3.1, 2.3, 1.2.
+  _(2026-06-18: goal renderer for the QUANTIFIER-FREE fragment — logical connectives,
+  ≤/=/+/−/lits/ϵ/↦/bool_of; prop vars bind `(p:Prop)`, exp vars `(v:τ code)`, givens
+  `Gn:Set`. Emits the goal as a DECLARATION (`symbol …;`) so it type-checks the goal
+  term without the proof (goal-side walking skeleton). **og: 17/30 typed goals check
+  ✓**, 3 render-but-fail-check (renderer bug to chase), 10 dropped (binders/App).
+  TODO: HT binders (Bind→!!h), fix the 3 failures, then the PROOF side.)_
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
@@ -451,3 +459,7 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   emit + lambdapi check; walking-skeleton on z4_ar13_squeeze first). Refined the 3.x
   plan. Landed `Type_recon.givens` (per-goal Gn:Set indices for the goal header) +
   4 unit tests; build/runtest/test_cli green. Next: 3.1 emit_typed skeleton.
+- 2026-06-18 — 3.1 done + 3.2 (goal side): `emit_typed.ml` + `typed-emit` CLI;
+  quantifier-free goal renderer emits the typed goal DECLARATION; **17/30 og typed
+  goals lambdapi-check** (3 fail, 10 dropped binders/App). Old paths green. Next:
+  HT binders + chase the 3 failures, then the proof side.

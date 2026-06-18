@@ -11,6 +11,6 @@
    pp_lp emit_pp free_vars type_recon
    rule_db proof_tree
    lp_tree arith_proofs emit_ctx rule_emit translate
-   emit_lp reconstruct
+   emit_lp reconstruct emit_typed
  )
 )
