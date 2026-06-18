@@ -61,6 +61,11 @@ let rec unify a b =
 
 let globals : (string, ic) Hashtbl.t = Hashtbl.create 16
 
+(* Bound-variable codes recorded as binders are entered, for the typed emitter's
+   HT telescopes (reconstruct_full).  Keyed by name — PP binder names are unique
+   in practice; a later same-named binder overwrites (Hashtbl.replace). *)
+let bound_codes : (string, ic) Hashtbl.t = Hashtbl.create 16
+
 let lookup bound name =
   match List.assoc_opt name bound with
   | Some c -> c
@@ -115,8 +120,9 @@ and gen_prd bound = function
   | Unary (_, p) -> gen_prd bound p
   | Binary (_, p, q) -> gen_prd bound p; gen_prd bound q
   | Bind (_, xs, body) ->
-    let bound' = List.map (fun x -> (x, fresh ())) xs @ bound in
-    gen_prd bound' body
+    let bs = List.map (fun x -> (x, fresh ())) xs in
+    List.iter (fun (x, c) -> Hashtbl.replace bound_codes x c) bs;
+    gen_prd (bs @ bound) body
   | Eq (a, b) -> unify (gen_exp bound a) (gen_exp bound b)
   | Leq (a, b) -> unify (gen_exp bound a) IInt; unify (gen_exp bound b) IInt
   | Mem (es, e) ->
@@ -148,17 +154,26 @@ let rec ground ic =
 
 (* --- entry points ---------------------------------------------------------- *)
 
-let reconstruct p =
+let resolve_tbl tbl =
+  let binding name ic acc = (name, ground ic) :: acc in
+  List.sort (fun (a, _) (b, _) -> compare a b) (Hashtbl.fold binding tbl [])
+
+(* Reconstruct both the free-variable result AND the bound-variable codes (the
+   latter for the typed emitter's HT binder telescopes).  Free and bound are
+   resolved with the same [given_of], so a tvar shared between a binder and a
+   free var grounds to the same [Given]. *)
+let reconstruct_full p : result * (string * code) list =
   counter := 0;
   given_seq := 0;
   Hashtbl.clear globals;
   Hashtbl.clear given_of;
+  Hashtbl.clear bound_codes;
   try
     gen_prd [] p;
-    let binding name ic acc = (name, ground ic) :: acc in
-    let env = Hashtbl.fold binding globals [] in
-    Typed (List.sort (fun (a, _) (b, _) -> compare a b) env)
-  with Untypeable reason -> Unsupported reason
+    (Typed (resolve_tbl globals), resolve_tbl bound_codes)
+  with Untypeable reason -> (Unsupported reason, [])
+
+let reconstruct p = fst (reconstruct_full p)
 
 let rec string_of_code = function
   | Int -> "int"

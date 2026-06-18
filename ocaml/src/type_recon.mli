@@ -33,6 +33,12 @@ type result =
 (** Reconstruct Set codes for the free variables of a goal predicate. *)
 val reconstruct : Syntax_pp.prd -> result
 
+(** Like [reconstruct], but also returns the inferred codes of every BOUND
+    variable (sorted by name) — for the typed emitter's HT binder telescopes.
+    Free and bound codes are resolved together (a shared unification variable
+    grounds to the same given set).  The bound list is [[]] when [Unsupported]. *)
+val reconstruct_full : Syntax_pp.prd -> result * (string * code) list
+
 (** Render a code as its Lambdapi Set-code term:
     [Int]→["int"], [Bool]→["bool"], [Given n]→["Gn"],
     [Prod a b]→["(prod a b)"], [Pow a]→["(pow a)"]. *)

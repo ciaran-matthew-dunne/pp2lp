@@ -76,6 +76,11 @@ let () =
   let env = typed_env "binder" (Bind (Bang, ["x"], Leq (Var "x", Var "x"))) in
   check "binder: bound x not free" (env = []);
 
+  (* 8b. reconstruct_full exposes the bound variable's inferred code *)
+  let (res, bound) = T.reconstruct_full (Bind (Bang, ["x"], Leq (Var "x", Var "x"))) in
+  check "reconstruct_full: free env empty" (res = T.Typed []);
+  check "reconstruct_full: bound x : int" (List.assoc_opt "x" bound = Some T.Int);
+
   (* 9. strict < types its operands as integers *)
   let env = typed_env "lt" (Rel ("lt", [Var "x"; Var "y"])) in
   check "lt: x,y : int"

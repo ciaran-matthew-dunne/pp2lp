@@ -298,6 +298,10 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   _(2026-06-18 cont.: fixed the 3 failures — VRAI/TRUE / FAUX/FALSE in PROP position
   render ⊤/⊥ (not the raw name); cf. pp_lp. **og now 20/30 ✓, 0 fail**, 10 dropped
   (all binders/App). Next: HT binders.)_
+  _(2026-06-18 cont.: extended `Type_recon.reconstruct_full` to expose BOUND-var
+  codes (records them as binders are entered; free+bound resolved together). The
+  prerequisite for HT binder telescopes. +unit test; build/runtest/test_cli green.
+  Next: the Bind→!!h rendering itself (telescope + body projections).)_
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
