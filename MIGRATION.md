@@ -318,6 +318,13 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
 - [~] **3.5** Dispatch typed rule variants (the typed `lp/typed/rules/*` names). _deps:_ 3.1, 2.*.
+  _(**VALIDATION 2026-06-18:** the typed emit (goal + reused proof term) PROVES
+  end-to-end — og 24/30 (=render coverage, 0 fail), **claude 38/50 sample (76%)**,
+  prv 9/40 sample (23%). claude (arith/bool/logic) largely works; prv (the
+  rule-validation suite, diverse τι-specific rules) needs 3.5c–e. This validates
+  the whole approach: for the main corpus, typed goals render, type-check, AND
+  prove. Remaining fails = evidence-drop / Tau_i→HT / from_int→native / Tuple→HT
+  in the proof TERM, for the rules prv exercises.)_
   _(**KEY FINDING 2026-06-18:** the proof side is largely REUSE, not rewrite. The
   proof TERM (L.App/L.Name "ALL7"/L.Hole) + rule NAMES are encoding-agnostic (I kept
   the names); only ~33 lines of translate/rule_emit touch the encoding (from_int/
@@ -532,3 +539,7 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   reused proof term, typed backend). Fixed And→⋀ (snoc-list, not native ∧). **og
   full typed proofs 20/30** via the proper interface. Next: 3.5c–e for the 10
   non-propositional (Tau_i→HT, evidence-drop, from_int→native).
+- 2026-06-18 — 3.5: fixed opaque-givens bug → **og 24/30 (=render, 0 fail).**
+  VALIDATION sample: **claude 38/50 (76%), prv 9/40** typed proofs check end-to-end.
+  The approach is validated for the main corpus (goals render+typecheck+PROVE).
+  Remaining: 3.5c–e (evidence-drop/Tau_i→HT/from_int→native) for prv's diverse rules.
