@@ -235,6 +235,10 @@ that foundation), broken into sub-slices, before the families.
   analogue of inh_tuple) for NRM1. checks clean. TODO: NRM10–30 (incl. the
   eapp/membership/pinning set-fragment rules NRM19–30), the `_1` result-forms, and
   the typed nrm*_eq bridges (nrm1/2/3/12/13/14/15/22/23_eq).)_
+  _(2026-06-18 cont.: **NRM10–19 DONE** — ♡/♢ implication/negation transforms
+  (NRM10–15), ∀/♡ instantiation (NRM16–19; NRM18 uses hinh). Clean HT translations,
+  check clean. STILL TODO: NRM20–30 (substitution/pinning via prj/⨾/popl/dropl;
+  eapp/membership — the set-fragment + projection-heavy crux), `_1` forms, bridges.)_
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
 
@@ -366,3 +370,5 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.4 (NRM1–9): `typed/rules/Nrm.lp` (♢ logical transforms + NRM8/9
   splits) + `hinh` HT-inhabitant added to HT.lp; checks clean. Next: NRM10–30
   (eapp/membership/pinning), _1 forms, nrm*_eq bridges.
+- 2026-06-18 — 2.4 (NRM10–19): ♡/♢ transforms + ∀/♡ instantiation, check clean.
+  NRM1–19 done. Next: NRM20–30 (substitution/pinning/eapp/membership), _1, bridges.

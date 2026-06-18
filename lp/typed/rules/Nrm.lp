@@ -120,3 +120,103 @@ begin
                (♢h_to_pi (λ x, P x ⇒ (`!!h y : HT t, Q x y)) hnested (htake [s] [t] v) hp)
                (hdrop [s] [t] v)))
 end;
+
+// ---- NRM10-15: Implication / negation under `♢` and `♡` ----
+
+// NRM10: H ⊢ ♡x · ¬(P ∧ Q) ⇒ R → H ⊢ ♢x · (P ∧ Q ⇒ ⊥) ⇒ R
+opaque symbol NRM10 [s] [Ps : HT s → 𝕃* o] [Q : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ ⋀ (Ps v ∷ Q v)) ⇒ R)
+  → π ((`♢h v, ⋀ (Ps v ∷ Q v) ⇒ ⊥) ⇒ R) ≔
+begin
+  assume s Ps Q R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (Ps v ∷ Q v))
+    (λ v hpq, ♢h_to_pi (λ v', ⋀ (Ps v' ∷ Q v') ⇒ ⊥) h2 v hpq))
+end;
+
+// NRM11: H ⊢ ♡x · ¬(⊤ ∧ P) ⇒ R → H ⊢ ♢x · (P ⇒ ⊥) ⇒ R
+opaque symbol NRM11 [s] [P : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ (⋀_snoc ⊤ (P v))) ⇒ R)
+  → π ((`♢h v, P v ⇒ ⊥) ⇒ R) ≔
+begin
+  assume s P R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (∎ ∷ ⊤ ∷ P v))
+    (λ v htpv, ♢h_to_pi (λ v', P v' ⇒ ⊥) h2 v (⋀₂_snd htpv)))
+end;
+
+// NRM12: H ⊢ ♡x · ¬(P ∧ Q) ⇒ R → H ⊢ ♢x · (P ⇒ ¬Q) ⇒ R
+opaque symbol NRM12 [s] [P Q : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ ⋀_snoc (P v) (Q v)) ⇒ R)
+  → π ((`♢h v, P v ⇒ ¬ (Q v)) ⇒ R) ≔
+begin
+  assume s P Q R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (∎ ∷ P v ∷ Q v))
+    (λ v hpq, ♢h_to_pi (λ v', P v' ⇒ ¬ (Q v')) h2 v
+                (⋀₂_hd hpq) (⋀₂_snd hpq)))
+end;
+
+// NRM13: H ⊢ ♡x · ¬(P ∧ ¬Q) ⇒ R → H ⊢ ♢x · (P ⇒ Q) ⇒ R
+opaque symbol NRM13 [s] [P Q : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ ⋀_snoc (P v) (¬ Q v)) ⇒ R)
+  → π ((`♢h v, P v ⇒ Q v) ⇒ R) ≔
+begin
+  assume s P Q R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (∎ ∷ P v ∷ ¬ (Q v)))
+    (λ v hc, (⋀₂_snd hc) (♢h_to_pi (λ v', P v' ⇒ Q v') h2 v (⋀₂_hd hc))))
+end;
+
+// NRM14: H ⊢ ♡x · ¬(⊤ ∧ P) ⇒ R → H ⊢ (♢x · ¬P) ⇒ R
+opaque symbol NRM14 [s] [P : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ ⋀_snoc ⊤ (P v)) ⇒ R)
+  → π ((`♢h v, ¬ (P v)) ⇒ R) ≔
+begin
+  assume s P R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (∎ ∷ ⊤ ∷ P v))
+    (λ v htpv, ♢h_to_pi (λ v', ¬ (P v')) h2 v (⋀₂_snd htpv)))
+end;
+
+// NRM15: H ⊢ ♡x · ¬(⊤ ∧ ¬P) ⇒ R → H ⊢ (♢x · P) ⇒ R
+opaque symbol NRM15 [s] [P : HT s → Prop] [R : Prop]
+  : π ((`♡h v, ¬ ⋀_snoc ⊤ (¬ P v)) ⇒ R)
+  → π ((`♢h v, P v) ⇒ R) ≔
+begin
+  assume s P R h1 h2;
+  refine h1 (pi_to_♡h (λ v, ¬ ⋀ (∎ ∷ ⊤ ∷ ¬ (P v)))
+    (λ v htnpv, (⋀₂_snd htnpv) (♢h_to_pi P h2 v)))
+end;
+
+// ---- NRM16-19: Universal-instantiation patterns ----
+
+// NRM16: ∀x.P in H; Q → H ⊢ (♡x · P) ⇒ Q
+opaque symbol NRM16 [s] [P : HT s → Prop] [Q : Prop]
+  : π (`!!h v, P v) → π Q → π ((`♡h v, P v) ⇒ Q) ≔
+begin assume s P Q hp hq ht; refine hq end;
+
+// NRM17: NRM16 with extra spec-level equality side-conditions (collapses to NRM16).
+opaque symbol NRM17 [s] [P : HT s → Prop] [Q : Prop]
+  : π (`!!h v, P v) → π Q → π ((`♡h v, P v) ⇒ Q) ≔
+begin assume s P Q hp hq ht; refine hq end;
+
+// NRM18: ∀x · ¬(⊤ ∧ ¬P) in H; [x:=E]P = R → H ⊢ ♡y · ¬(⊤ ∧ R) ⇒ Q
+opaque symbol NRM18 [s] [P : HT s → Prop] [R Q : Prop] (v : HT s)
+  : π (`!!h u, ¬ ⋀_snoc ⊤ (¬ P u))
+  → π (P v = R)
+  → π ((`♡h _ : HT s, ¬ ⋀_snoc ⊤ R) ⇒ Q) ≔
+begin
+  assume s P R Q v hp heq h;
+  have hpv : π (P v)
+    { refine ¬¬ₑ (P v) _;
+      assume hnpv;
+      refine !!h_to_pi (λ u, ¬ ⋀ (∎ ∷ ⊤ ∷ ¬ (P u))) hp v (⋀₂_intro ⊤ᵢ hnpv) };
+  have hr : π R { rewrite left heq; refine hpv };
+  refine ⊥ₑ (♡h_to_pi (λ _ : HT s, ¬ ⋀ (∎ ∷ ⊤ ∷ R)) h (@hinh s)
+              (⋀₂_intro ⊤ᵢ hr))
+end;
+
+// NRM19: P in H; [x:=E]R = P → H ⊢ ♡x · ¬(⊤ ∧ R) ⇒ Q
+opaque symbol NRM19 [s] [Q : Prop] [R : HT s → Prop] (v : HT s)
+  : π (R v)
+  → π ((`♡h u, ¬ ⋀_snoc ⊤ (R u)) ⇒ Q) ≔
+begin
+  assume s Q R v hr hf;
+  refine ⊥ₑ (♡h_to_pi (λ u, ¬ ⋀ (∎ ∷ ⊤ ∷ R u)) hf v (⋀₂_intro ⊤ᵢ hr))
+end;
