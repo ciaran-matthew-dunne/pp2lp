@@ -264,17 +264,36 @@ that foundation), broken into sub-slices, before the families.
   bool_distinct/bool_cases from BoolB. checks clean. **Phase 2 rule library done**
   except the deferred NRM20–30 (blocked) + split-binder ALL1/2/4/XST1–4.)_
 
-## Phase 3 — Emitter, typed-only (`ocaml/src/`)
+## Phase 3 — Emitter: a FORKED typed-emit path (`ocaml/src/`)
 
-- [ ] **3.1** Thread the `type_recon` env into `emit_ctx`/`translate`. _deps:_ 0.2, 1.6.
-- [ ] **3.2** Emit typed HT binders; drop `Tuple n`-of-`τ ι`. _deps:_ 3.1, 2.3.
-- [ ] **3.3** Emit native ℤ/𝔹 literals/ops; delete `from_int`/`from_bool`/typing-evidence
-  emission (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
-- [ ] **3.4** Emit typed `ϵ`/pairs/sets/`eapp`. _deps:_ 3.1, 1.2.
-- [ ] **3.5** Dispatch typed rule variants in `rule_emit`. _deps:_ 3.1, 2.*.
+**Architecture (decided 2026-06-18).** The emitter is one ~3100-line pipeline
+(pp_lp 482 + emit_ctx 1015 + translate 769 + rule_emit 606 + emit_lp/lp_tree),
+with the τ ι encoding baked into `pp_lp.ml` (from_int / Tuple / prj / 𝟎𝟏 / ϵ / ↦)
+and the dispatch in `rule_emit`/`translate`.  Per the guardrail ("build NEW OCaml
+modules alongside the old; delete the old only in Phase 5") Phase 3 is a **fork,
+not an in-place switch**: add a typed-emit path in new modules, leave the old
+`emit`/golden tests untouched (so `dune build && dune runtest` stay green every
+commit), and validate the typed path by emitting + `lambdapi check` against
+`pp2lp.typed.Prelude` (a harness like 0.3's `recon_coverage`).  Phase 5 makes
+typed the default and retires the old goldens.
+
+**Strategy — walking skeleton first.** Before generalising, drive ONE goal end to
+end through the typed path (e.g. `claude/z4_ar13_squeeze`, which the seed already
+reconstructed natively): extract goal → `type_recon` → render typed goal + typed
+proof for the rules it uses → `lambdapi check`.  Then widen family by family.
+
+- [ ] **3.1** New `emit_typed.ml(+.mli)` (+ a `typed-emit` CLI mode): thread the
+  `type_recon` env (per-var/binder codes) into a typed emit context. _deps:_ 0.2, 1.6.
+- [ ] **3.2** Typed goal rendering: HT binders (`τ`-typed slots, `HT s`), the
+  per-goal `Gn : Set` given-set header (from `Type_recon.givens`), typed `ϵ`/pairs.
+  _deps:_ 3.1, 2.3, 1.2.
+- [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
+  (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
+- [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
+- [ ] **3.5** Dispatch typed rule variants (the typed `lp/typed/rules/*` names). _deps:_ 3.1, 2.*.
 - [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
-- [ ] **3.7** Regenerate golden expected `.lp`; `dune runtest` + `test_cli` green.
-  _deps:_ 3.2–3.6.
+- [ ] **3.7** Typed-emit coverage harness (emit + `lambdapi check` over the suites);
+  fill a typed-green column. _deps:_ 3.2–3.6.
 
 ## Phase 4 — Coverage (migrate fragments to green)
 
@@ -427,3 +446,8 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   (all BOOL rules + _1; ϵ BOOL dropped, native 𝔹), checks clean. Typed rule library
   complete except deferred NRM20–30 (blocked) + split-binder ALL1/2/4/XST1–4. Next:
   **Phase 3 — emitter rewire** (thread type_recon, emit typed HT/ℤ/𝔹/ϵ/pairs).
+- 2026-06-18 — Phase 3 STARTED: decided the architecture (FORKED typed-emit path —
+  new OCaml modules alongside old, old emitter+goldens stay green; validate by
+  emit + lambdapi check; walking-skeleton on z4_ar13_squeeze first). Refined the 3.x
+  plan. Landed `Type_recon.givens` (per-goal Gn:Set indices for the goal header) +
+  4 unit tests; build/runtest/test_cli green. Next: 3.1 emit_typed skeleton.

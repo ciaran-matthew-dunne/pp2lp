@@ -81,5 +81,15 @@ let () =
   check "lt: x,y : int"
     (lookup env "x" = Some T.Int && lookup env "y" = Some T.Int);
 
+  (* 10. givens: the per-goal abstract given-set declarations a typed goal needs *)
+  check "givens: x:S has one given"
+    (List.length (T.givens (T.reconstruct (Mem ([Var "x"], Var "S")))) = 1);
+  check "givens: (x,y):R has two givens"
+    (List.length (T.givens (T.reconstruct (Mem ([Var "x"; Var "y"], Var "R")))) = 2);
+  check "givens: pure arith has none"
+    (T.givens (T.reconstruct (Leq (Nat 1, Var "x"))) = []);
+  check "givens: Unsupported has none"
+    (T.givens (T.reconstruct (Eq (App ("f", [Var "x"]), Nat 0))) = []);
+
   if !failures = 0 then print_string "ALL PASS\n"
   else (Printf.printf "%d FAILURE(S)\n" !failures; exit 1)

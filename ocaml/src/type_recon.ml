@@ -172,3 +172,15 @@ let string_of_result = function
   | Typed env ->
     let one (name, code) = name ^ ":" ^ string_of_code code in
     "Typed " ^ String.concat ", " (List.map one env)
+
+let rec givens_of_code acc = function
+  | Int | Bool -> acc
+  | Given n -> n :: acc
+  | Prod (a, b) -> givens_of_code (givens_of_code acc a) b
+  | Pow a -> givens_of_code acc a
+
+let givens = function
+  | Unsupported _ -> []
+  | Typed env ->
+    List.sort_uniq compare
+      (List.fold_left (fun acc (_, c) -> givens_of_code acc c) [] env)

@@ -40,3 +40,8 @@ val string_of_code : code -> string
 
 (** One-line rendering of a result (for the 0.3 coverage harness). *)
 val string_of_result : result -> string
+
+(** The distinct per-goal abstract given-set indices appearing in a result's
+    codes, sorted: the [Gn : Set] declarations a typed goal header must emit
+    (Phase 3.2).  [[]] when [Unsupported]. *)
+val givens : result -> int list
