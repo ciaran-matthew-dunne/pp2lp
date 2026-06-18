@@ -144,13 +144,19 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
 - [x] **1.6a** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 (single `require open`
   surface). _deps:_ 1.1–1.5. _verify:_ check.
   _(2026-06-18: opens Codes/Mem/HT/IntZ/BoolB. checks clean.)_
-- [ ] **1.6b** Re-export `⋀`/`Res` UNQUALIFIED through the Prelude. _deps:_ 1.6a.
+- [x] **1.6b** Re-export `⋀`/`Res` UNQUALIFIED through the Prelude. _deps:_ 1.6a.
   _Finding (2026-06-18):_ a qualified `require pp2lp.B` does NOT re-export `B.*`
   to consumers (a module opening the Prelude can't see `B.Res`), and opening B
   clashes on τ ι `prod`/`↦`/`ϵ`/`eapp`. Aliases lose the rewrite rules. ⟹ copy
   the element-agnostic 𝕃*/⋀/Res section (B.lp ~325–410 + the ConjList surgery
   lemmas) into a self-contained `pp2lp.typed.Res` (on Stdlib + Impred `o`,
   `τ o↪Prop`), re-exported by the Prelude. Phase 5 then just deletes B's copy.
+  _(2026-06-18: `lp/typed/Res.lp` copied (𝕃*/list*/ite/is_nil/concat/dropl/popl/
+  pushl/⋀/⋀_snoc/conj/Res/mk_res/res_ts/res_eq/res_tm/mk_1/mk_0 + the 4 ⋀
+  axioms), Stdlib-only. Prelude opens it. VERIFIED via scratch: through one
+  `require open pp2lp.typed.Prelude`, typed `prod`/`↦` + unqualified `Res`/`mk_1`/
+  `res_tm`/`⋀` coexist and the rewrite rules fire (res_tm(mk_1 P …)≡P, ⋀(∎∷P)≡P).
+  ConjList surgery lemmas → Phase 2.1. **Phase 1 COMPLETE.**)_
 
 ## Phase 2 — Rule library, fully typed (`lp/typed/rules/`)
 
@@ -249,3 +255,7 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 1.6a done: `lp/typed/Prelude.lp` aggregates the 5 typed modules.
   Found qualified `require B` won't re-export to consumers ⟹ 1.6b copies the
   Prop-level ⋀/Res into self-contained `typed/Res.lp`. Next: 1.6b.
+- 2026-06-18 — 1.6b done: `lp/typed/Res.lp` (Stdlib-only ⋀/Res), re-exported
+  unqualified via Prelude; verified coexistence + rule firing. **PHASE 1
+  COMPLETE** — typed foundation self-contained, no ι, no B.lp dep. Next: Phase 2
+  rule library (2.1 Conj/Disj/Impl/… Prop-level, mostly verbatim).
