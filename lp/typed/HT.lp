@@ -55,6 +55,12 @@ symbol hdrop [s t] : HT (s ++ₛ t) → HT t;
 rule hdrop [_]  [◇]       _            ↪ hunit
 with hdrop [$s] [$t ⊙ _] (hcons $w $y) ↪ hcons (hdrop [$s] [$t] $w) $y;
 
+// Canonical inhabitant of HT s (every slot `el a`), for rules needing a witness
+// of a vacuous binder (e.g. NRM1).  The HT analogue of B.lp's inh_tuple.
+symbol hinh [s] : HT s;
+rule hinh [◇]        ↪ hunit
+with hinh [$s ⊙ $a]  ↪ hcons (hinh [$s]) (el $a);
+
 // ===========================================================================
 // n-ary quantifiers over HT  (rigid, mirroring B.lp's !! / ?? / ♢ / ♡)
 // ===========================================================================

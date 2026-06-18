@@ -228,7 +228,13 @@ that foundation), broken into sub-slices, before the families.
   bridges (xst6/7/8/61_eq) added to rules/Res.lp. checks clean. Same split-binder
   deferral as All: XST1/2/3/4 + compound/nested_to_compound_∃. Both quantifier
   families' emittable rules done — only the (likely-dead) merge rules remain.)_
-- [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
+- [~] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
+  _(2026-06-18: largest family, 731 lines / 55 symbols. **NRM1–9 DONE** —
+  `lp/typed/rules/Nrm.lp` (logical transforms under ♢ + NRM8/9 compound↔mixed
+  splits, seed ports); needed `hinh [s] : HT s` (HT inhabitant, added to HT.lp,
+  analogue of inh_tuple) for NRM1. checks clean. TODO: NRM10–30 (incl. the
+  eapp/membership/pinning set-fragment rules NRM19–30), the `_1` result-forms, and
+  the typed nrm*_eq bridges (nrm1/2/3/12/13/14/15/22/23_eq).)_
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
 
@@ -357,3 +363,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.3 (cont.): `typed/rules/Xst.lp` — XST5/51/6/61/7/8 + _1 variants;
   typed XST bridges (xst6/7/8/61_eq) → rules/Res.lp. Both quantifier families'
   emittable rules done (split-binder ALL1/2/4 + XST1/2/3/4 deferred). Next: 2.4 Nrm.
+- 2026-06-18 — 2.4 (NRM1–9): `typed/rules/Nrm.lp` (♢ logical transforms + NRM8/9
+  splits) + `hinh` HT-inhabitant added to HT.lp; checks clean. Next: NRM10–30
+  (eapp/membership/pinning), _1 forms, nrm*_eq bridges.
