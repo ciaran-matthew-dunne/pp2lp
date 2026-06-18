@@ -163,3 +163,81 @@ begin
   have hpf : π (P F) { rewrite heq; refine hp };
   refine ⊥ₑ (hnr hpf)
 end;
+
+// ---- EQC (typed pair equality decomposition) ----
+// Typed pairs: (a ↦ b) : τ (prod α β) with a,c : τ α and b,d : τ β.  The typed
+// pair_cong/pair_inj (Mem.lp) take args component-grouped (p q r s), so the calls
+// are `pair_cong a c b d` / `pair_inj a c b d` (vs the old pair-grouped a b c d).
+
+// EQC1: H ⊢ (¬(a=c) ∨ ¬(b=d)) ⇒ P → H ⊢ ¬((a↦b)=(c↦d)) ⇒ P
+opaque symbol EQC1 [α β] [a : τ α] [b : τ β] [c : τ α] [d : τ β] [P]
+  : π ((¬ (a = c) ∨ ¬ (b = d)) ⇒ P)
+  → π (¬ ((a ↦ b) = (c ↦ d)) ⇒ P) ≔
+begin
+  assume α β a b c d P h1 h2;
+  refine h1 _;
+  refine ∨ₑ (em (a = c)) _ _
+  { assume hac; refine ∨ₑ (em (b = d)) _ _
+    { assume hbd; refine ⊥ₑ (h2 (pair_cong a c b d hac hbd)) }
+    { assume hnbd; refine ∨ᵢ₂ hnbd } }
+  { assume hnac; refine ∨ᵢ₁ hnac }
+end;
+
+// EQC2: H ⊢ (a=c) ∧ (b=d) ⇒ P → H ⊢ ((a↦b)=(c↦d)) ⇒ P
+opaque symbol EQC2 [α β] [a : τ α] [b : τ β] [c : τ α] [d : τ β] [P]
+  : π (⋀ (∎ ∷ (a = c) ∷ (b = d)) ⇒ P)
+  → π (((a ↦ b) = (c ↦ d)) ⇒ P) ≔
+begin
+  assume α β a b c d P h1 h2;
+  refine h1 (⋀₂_intro (∧ₑ₁ (pair_inj a c b d h2)) (∧ₑ₂ (pair_inj a c b d h2)))
+end;
+
+// ---- EQS (set equality) ----
+// eql_set(E,F) ≔ ∀x.(x∈E ⇔ x∈F), bridged to E = F by the typed set_ext.
+
+symbol eql_set [c] (X Y : τ (pow c)) ≔
+  (`∀ x : τ c, (x ϵ X) ⇔ (x ϵ Y));
+
+// eql_set E F = (E = F), as a propositional equality (typed set extensionality).
+opaque symbol eql_set_eq [c] [E F : τ (pow c)] : π (eql_set E F = (E = F)) ≔
+begin
+  assume c E F;
+  refine propExt _ _ (λ h, ∧ₑ₂ (set_ext E F) h) (λ h, ∧ₑ₁ (set_ext E F) h)
+end;
+
+// EQS1: H ⊢ (E=F) ⇒ R → H ⊢ eql_set(E,F) ⇒ R
+opaque symbol EQS1 [c] [E F : τ (pow c)] [R]
+  : π ((E = F) ⇒ R) → π (eql_set E F ⇒ R) ≔
+begin
+  assume c E F R h1 h2;
+  refine h1 (∧ₑ₂ (set_ext E F) h2)
+end;
+
+// EQS2: H ⊢ ⊥ ⇒ R → H ⊢ ¬eql_set(E,F) ⇒ R (PP skips the marker's proof; the
+// emitter supplies the stored eql_set evidence as the explicit first argument).
+opaque symbol EQS2 [c] [E F : τ (pow c)] [R]
+  : π (eql_set E F) → π (⊥ ⇒ R) → π (¬ eql_set E F ⇒ R) ≔
+begin
+  assume c E F R hev hbot hneg;
+  refine hbot (hneg hev)
+end;
+
+// EQS2 store evidence rebuilt from the two refuted-inclusion universals PP's
+// normalisation leaves in H.  Tuple 1 → HT (◇ ⊙ c), prj 0 → hprj _0 (Nat zero,
+// NOT bare 0 which is ℤ), unit ⨾ x → hcons hunit x, !! → !!h.
+opaque symbol eql_set_intro [c] [E F : τ (pow c)]
+  (h1 : π (`!!h v : HT (◇ ⊙ c), ¬ (⋀ ((∎ ∷ (hprj _0 v ϵ E)) ∷ (¬ (hprj _0 v ϵ F))))))
+  (h2 : π (`!!h v : HT (◇ ⊙ c), ¬ (⋀ ((∎ ∷ (hprj _0 v ϵ F)) ∷ (¬ (hprj _0 v ϵ E))))))
+  : π (eql_set E F) ≔
+begin
+  assume c E F h1 h2 x;
+  refine ∧ᵢ _ _
+  { assume hx;
+    refine ¬¬ₑ (x ϵ F) _;
+    assume hnf;
+    refine !!h_to_pi _ h1 (hcons hunit x) (⋀₂_intro hx hnf) }
+  { assume hf;
+    refine ¬¬ₑ (x ϵ E) _;
+    assume hne;
+    refine !!h_to_pi _ h2 (hcons hunit x) (⋀₂_intro hf hne) }
+end;
