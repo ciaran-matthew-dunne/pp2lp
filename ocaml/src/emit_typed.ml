@@ -18,6 +18,10 @@ exception Unsupported of string
    hprj needs a genuine ℕ). *)
 let rec nat_lit k = if k <= 0 then "_0" else "(+1 " ^ nat_lit (k - 1) ^ ")"
 
+(* A PP variable as an LP identifier: wrap non-simple names (e.g. `x$6`) in
+   `{|…|}`, matching pp_lp.pp_ident. *)
+let lp_name s = if Pp_lp.is_simple_ident s then s else "{|" ^ s ^ "|}"
+
 (* bound var → (slot, HT-variable name): renders as `(hprj <slot> v)` *)
 type proj = (string * (int * string)) list
 
@@ -36,7 +40,7 @@ let render_goal_body (bcodes : (string * T.code) list) (goal : prd) : string =
     | Var s ->
       (match List.assoc_opt s proj with
        | Some (k, v) -> "(hprj " ^ nat_lit k ^ " " ^ v ^ ")"
-       | None -> s)
+       | None -> lp_name s)
     | Nat n -> string_of_int n
     | BigNat s -> s
     | AOp (Add, a, b) -> "(" ^ rexp proj a ^ " + " ^ rexp proj b ^ ")"
@@ -58,7 +62,7 @@ let render_goal_body (bcodes : (string * T.code) list) (goal : prd) : string =
     match p with
     | Lift (Var ("VRAI" | "TRUE")) -> "⊤"
     | Lift (Var ("FAUX" | "FALSE")) -> "⊥"
-    | Lift (Var s) when not (List.mem_assoc s proj) -> s  (* propositional atom *)
+    | Lift (Var s) when not (List.mem_assoc s proj) -> lp_name s  (* prop atom *)
     | Lift e -> rexp proj e
     | Unary (Not, q) -> "(¬ " ^ rprd proj q ^ ")"
     | Unary (Instanciation, q) -> rprd proj q
@@ -73,7 +77,7 @@ let render_goal_body (bcodes : (string * T.code) list) (goal : prd) : string =
     | Bind (binder, xs, body) ->
       let qsym = match binder with
         | Bang -> "`!!h" | Forall -> "`♢h" | Forall2 -> "`♡h" | Exists -> "`??h" in
-      let v = (match xs with x :: _ -> x ^ "_t" | [] -> "v") in
+      let v = lp_name (match xs with x :: _ -> x ^ "_t" | [] -> "v") in
       (* telescope: code_at k must be the k-th bound var's code, and code_at 0 is
          the rightmost slot — so append the codes in REVERSE binder order. *)
       let codes = List.map bound_code xs in
@@ -103,9 +107,9 @@ let emit_goal_decl (name : string) (goal : prd) : string option =
       List.iter (fun n -> Buffer.add_string buf (Printf.sprintf "symbol G%d : Set;\n" n))
         (T.givens (T.Typed (env @ bcodes)));
       Buffer.add_string buf (Printf.sprintf "symbol %s" name);
-      List.iter (fun p -> Buffer.add_string buf (Printf.sprintf " (%s : Prop)" p)) prop_vars;
+      List.iter (fun p -> Buffer.add_string buf (Printf.sprintf " (%s : Prop)" (lp_name p))) prop_vars;
       List.iter (fun (v, c) ->
-        Buffer.add_string buf (Printf.sprintf " (%s : τ %s)" v (T.string_of_code c)))
+        Buffer.add_string buf (Printf.sprintf " (%s : τ %s)" (lp_name v) (T.string_of_code c)))
         env;
       Buffer.add_string buf (Printf.sprintf " : π %s;\n" body);
       Some (Buffer.contents buf)

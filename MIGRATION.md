@@ -308,6 +308,12 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   collected from free env + bound codes. **og now 24/30 ✓, 0 fail**, 6 dropped
   (App/set-fragment = 4.C). Goal renderer essentially complete for the typeable
   fragment. TODO: var-name sanitization (apero/claude `x$6`); then the PROOF side.)_
+  _(2026-06-18 cont.: **var-name sanitization** (`lp_name` wraps non-simple names
+  `{|x$6|}`, cf. pp_lp). **Goal renderer DONE.** Render-reach = recon coverage
+  exactly: prv 67/70, claude 1045/1207 render a typed goal decl (no render-side
+  drops beyond recon). lambdapi-check: og 24/24-of-rendered, claude sample 25/25 ✓.
+  So the typed goal STATEMENT renders correctly for the whole typeable fragment.
+  NEXT: the PROOF side (translate/rule_emit → typed proof terms).)_
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
@@ -476,3 +482,7 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   quantifier-free goal renderer emits the typed goal DECLARATION; **17/30 og typed
   goals lambdapi-check** (3 fail, 10 dropped binders/App). Old paths green. Next:
   HT binders + chase the 3 failures, then the proof side.
+- 2026-06-18 — 3.2 DONE: VRAI/FAUX→⊤/⊥ fix (og 20/30), reconstruct_full bound
+  codes, HT binder rendering (og 24/30), var sanitization. Goal renderer complete:
+  render-reach = recon coverage (claude 1045/1207, prv 67/70), sample checks 25/25.
+  **NEXT: the PROOF side** (translate/rule_emit → typed proof terms) — the big one.
