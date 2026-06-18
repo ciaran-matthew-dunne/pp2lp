@@ -237,9 +237,15 @@ that foundation), broken into sub-slices, before the families.
   the typed nrm*_eq bridges (nrm1/2/3/12/13/14/15/22/23_eq).)_
   _(2026-06-18 cont.: **NRM10–19 DONE** — ♡/♢ implication/negation transforms
   (NRM10–15), ∀/♡ instantiation (NRM16–19; NRM18 uses hinh). Clean HT translations,
-  check clean. STILL TODO: NRM20–30 (substitution/pinning via prj/⨾/popl/dropl;
-  eapp/membership — the set-fragment + projection-heavy crux), `_1` forms, bridges.)_
-- [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
+  check clean. **NRM20–30 BLOCKED** (see ## Blockers): positional pinning needs HT
+  telescope-splice machinery; eapp/membership is the 4.C crux. NRM1–19 + the splits
+  NRM8/9 are the emittable bulk; pivoted to 2.5.)_
+- [~] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
+  _(2026-06-18: **AR8/AR9/AR12 DONE** — `lp/typed/rules/Arith.lp`, ported from the
+  validated native_int.lp seed (renamed to plain names): leq/minus/plus/neg/𝟏/𝟎 →
+  Stdlib.Z ≤/+/—/1/0, `ϵ INT` premises gone, arith lemmas from IntZ. checks clean.
+  TODO: AR1–7, AR10, AR11, AR13 + the `_1` result-forms (AR2 is ℤ-literal; AR5/6
+  had `ϵ INT` — now unconditional).)_
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
 
 ## Phase 3 — Emitter, typed-only (`ocaml/src/`)
@@ -299,7 +305,24 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 
 ## Blockers
 
-_(none yet — the loop appends dated entries here)_
+- **2026-06-18 — NRM20–30 (Nrm substitution/pinning + eapp/membership).** NRM1–19
+  ported cleanly, but NRM20+ split two ways, neither a mechanical HT translation:
+  - _Positional pinning_ (NRM20/21 + NRM20S/21S/20P/21P/20P2/21P2): pin a binder
+    slot via a head/tail equality, using `prj i v` at FIXED slots + `tuple_insert1/
+    insert2` / `rm1/rm2` / `init` / `popl`/`dropl`. _Wall:_ the typed HT analogue
+    needs telescope-splice machinery (insert/remove a slot at position i, tracking
+    the code there) that doesn't exist yet — `hprj i` is fine but `tuple_insert1`/
+    `rm1` over a heterogeneous telescope must thread the inserted code. _Unblock:_
+    build `hinsert`/`hremove` (HT positional splice with code tracking) + the
+    pin/`⋀_pop_intro`-style lemmas over them; then NRM20/21 follow the seed split
+    pattern. (NRM21/23 are UNVERIFIED even in the old tower — no corpus replay.)
+  - _eapp/membership_ (NRM22–30 + mem/mem_sound): these are the Phase 4.C set
+    crux (function-application + membership), the dominant Unsupported reason from
+    the 0.3 coverage. _Unblock:_ Phase 4.C — defer with the rest of the set crux.
+  - The NRM `_1` result-forms + the nrm*_eq bridges that ride on NRM20–30 are
+    blocked with them; the bridges for the ported NRM1–15 are tractable but low-
+    value without their base rules' chain partners, so deferred too.
+  Pivoting to the next independent task (2.5 Arith, deps 1.4 only).
 
 ## Progress log
 
@@ -372,3 +395,6 @@ _(none yet — the loop appends dated entries here)_
   (eapp/membership/pinning), _1 forms, nrm*_eq bridges.
 - 2026-06-18 — 2.4 (NRM10–19): ♡/♢ transforms + ∀/♡ instantiation, check clean.
   NRM1–19 done. Next: NRM20–30 (substitution/pinning/eapp/membership), _1, bridges.
+- 2026-06-18 — 2.4 NRM20–30 BLOCKED (positional-pinning needs HT telescope-splice
+  machinery; eapp/membership = 4.C crux; see ## Blockers). Pivoted to 2.5 Arith:
+  AR8/AR9/AR12 ported from the seed (native ℤ), check clean. Next: rest of AR1–13.
