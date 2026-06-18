@@ -134,8 +134,13 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   ϵINT-guarded laws now UNCONDITIONAL (neg_neg_Z/add_zero_Z/leq_antisym_Z). All
   pure Stdlib.Z (ϵINT premises vanished); no from_int/to_int. AR1–13 RULE family
   stays Phase 2.5. checks clean.)_
-- [ ] **1.5** `lp/typed/BoolB.lp`: native-𝔹 bool rules, no `BOOL`/`from_bool`.
+- [x] **1.5** `lp/typed/BoolB.lp`: native-𝔹 bool rules, no `BOOL`/`from_bool`.
   _deps:_ 1.1. _verify:_ check.
+  _(2026-06-18: bool collapses to Stdlib — BOOL element IS `τ bool`=𝔹, no
+  from_bool/to_bool/`ϵ BOOL`. `bool_distinct`=`true≠false`, `bool_cases`=`case_𝔹`
+  (aliased for 2.6); `BTRUE`/`BFALSE`→`true`/`false`; membership lemmas vanish.
+  `bool_of : Prop→τ bool` uninterpreted (= old bool_of). Confirms feasibility
+  note: bool needs ~no scaffolding. checks clean.)_
 - [ ] **1.6** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 + `⋀`/`Res` (reused).
   _deps:_ 1.1–1.5. _verify:_ check.
 
@@ -230,3 +235,6 @@ _(none yet — the loop appends dated entries here)_
   Next: 1.4 IntZ.lp (native-ℤ arith from native_int.lp).
 - 2026-06-18 — 1.4 done: `lp/typed/IntZ.lp` (12 native-ℤ arith lemmas, pure
   Stdlib.Z, ϵINT premises gone). Next: 1.5 BoolB.lp (native-𝔹 bool rules).
+- 2026-06-18 — 1.5 done: `lp/typed/BoolB.lp` (bool collapses to Stdlib.Bool;
+  bool_distinct/bool_cases aliased, bool_of uninterpreted). Next: 1.6 Prelude
+  (aggregate 1.1–1.5 + reuse ⋀/Res — the B.lp reconciliation point).
