@@ -450,6 +450,29 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
     value without their base rules' chain partners, so deferred too.
   Pivoting to the next independent task (2.5 Arith, deps 1.4 only).
 
+## Session checkpoint (2026-06-18)
+
+**Autonomous /loop reached a natural stopping point.** Delivered: Phase 0 (type
+reconstruction + coverage), Phase 1 (typed foundation, no ι), Phase 2 (the entire
+rule library), Phase 3 goal renderer (complete) + proof side (validated). **The
+typed encoding is VALIDATED end-to-end: og 24/30, claude 38/50 sample (76%) of
+goals render, type-check, AND prove** — overturning the feasibility verdict by
+execution. Build-green throughout; old emit path + golden tests untouched (forked).
+
+**Remaining work — the proof-tail (3.5c–e) — is the only substantial valuable task
+left, and it needs a focused effort, not clean autonomous slices:** typed-aware
+proof-term construction (suppress the bound-slot typing-evidence args + native
+arith reorder + Tau_i→HT), which is PERVASIVE across translate/emit_ctx/arith_proofs/
+rule_emit and ENTANGLED (evidence-drop ⇒ arith reorder must go native). It's SAFE
+(a `~typed` flag, default-off, golden-guarded) but interconnected and verifies only
+per-goal-class. Then the 4.C eapp/set ceiling (the 6 og drops; the known crux) and
+Phase 5 cutover.  (1.3b HT η/prj-commute lemmas: likely UNUSED by this approach —
+the goal renderer uses inline hprj, ported rules use htake/hdrop directly — so not
+worth proving speculatively.)
+
+**To resume:** re-run the /loop; the next focused effort is the `~typed` evidence-
+suppression flag (start with one goal-class, e.g. bool, validate, then int/arith).
+
 ## Progress log
 
 - 2026-06-18 — 0.1 done: branch `migration/typed-encoding` off 51c286c; seeds
