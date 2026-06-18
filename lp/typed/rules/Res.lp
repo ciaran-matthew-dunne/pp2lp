@@ -403,3 +403,50 @@ begin
     (λ h, pair_inj a c b d h)
     (λ h, pair_cong a c b d (∧ₑ₁ h) (∧ₑ₂ h))
 end;
+
+// ---- XST bridges (quantifier De Morgan; HT) — used by Xst.lp's _1 forms ----
+
+// XST7: ((∃-block, P) ⇒ R) = (∀-block, P ⇒ R)
+opaque symbol xst7_eq [s] [P : HT s → Prop] [R : Prop]
+  : π (((`??h v, P v) ⇒ R) = (`!!h v, P v ⇒ R)) ≔
+begin
+  assume s P R;
+  refine propExt _ _ _ _
+    { assume hir; refine pi_to_!!h _
+        (λ v hPv, hir (pi_to_??h_intro P v hPv)) }
+    { assume hall hex; refine pi_to_??h_elim P
+        (λ v hpv, !!h_to_pi (λ v, P v ⇒ R) hall v hpv) hex }
+end;
+
+// XST6: ¬(∃-block, P) = (∀-block, ¬P)  (quantifier De Morgan).
+opaque symbol xst6_eq [s] [P : HT s → Prop]
+  : π ((¬ (`??h v, P v)) = (`!!h v, ¬ (P v))) ≔
+begin
+  assume s P;
+  refine propExt _ _ _ _
+    { assume hne; refine pi_to_!!h (λ v, ¬ (P v))
+        (λ v hpv, hne (pi_to_??h_intro P v hpv)) }
+    { assume hall hex; refine pi_to_??h_elim P
+        (λ v hpv, !!h_to_pi (λ v, ¬ (P v)) hall v hpv) hex }
+end;
+
+// XST61: ¬(∃v·¬P v) = (∀v·P v) — De Morgan then double negation.
+opaque symbol xst61_eq [s] [P : HT s → Prop]
+  : π ((¬ (`??h v, ¬ (P v))) = (`!!h v, P v)) ≔
+begin
+  assume s P;
+  refine eq_trans xst6_eq (!!h_cong (λ v, not_not_eq))
+end;
+
+// XST8: (∃-block, P) = ((∀-block, ¬P) ⇒ ⊥)
+opaque symbol xst8_eq [s] [P : HT s → Prop]
+  : π ((`??h v, P v) = ((`!!h v, ¬ (P v)) ⇒ ⊥)) ≔
+begin
+  assume s P;
+  refine propExt _ _ _ _
+    { assume hex hall; refine pi_to_??h_elim P
+        (λ v hpv, !!h_to_pi (λ v, ¬ (P v)) hall v hpv) hex }
+    { assume hc; refine ¬¬ₑ _ (λ hne,
+        hc (pi_to_!!h (λ v, ¬ (P v))
+              (λ v hpv, hne (pi_to_??h_intro P v hpv)))) }
+end;

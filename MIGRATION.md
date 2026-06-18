@@ -223,6 +223,11 @@ that foundation), broken into sub-slices, before the families.
   prj 0 y` split-one-binder — in HT a special case of ALL3 over `s ⊙ a = s ++ₛ
   (◇⊙a)`; and emitter pre-merges via flatten_binds, so likely never emitted).
   TODO: Xst.)_
+  _(2026-06-18 cont.: **Xst clean rules DONE** — `lp/typed/rules/Xst.lp`:
+  XST5/51/6/61/7/8 + XST5_1/51_1/6_1/61_1/7_1/8_1, via HT recipe; the typed XST
+  bridges (xst6/7/8/61_eq) added to rules/Res.lp. checks clean. Same split-binder
+  deferral as All: XST1/2/3/4 + compound/nested_to_compound_∃. Both quantifier
+  families' emittable rules done — only the (likely-dead) merge rules remain.)_
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
@@ -349,3 +354,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.3: `typed/rules/All.lp` — ALL3/5/6/7/8/9 + _1 variants ported via
   HT recipe (ALL3/7/8 from seed), check clean. ALL1/2/4 split-binder deferred.
   Next: Xst.
+- 2026-06-18 — 2.3 (cont.): `typed/rules/Xst.lp` — XST5/51/6/61/7/8 + _1 variants;
+  typed XST bridges (xst6/7/8/61_eq) → rules/Res.lp. Both quantifier families'
+  emittable rules done (split-binder ALL1/2/4 + XST1/2/3/4 deferred). Next: 2.4 Nrm.
