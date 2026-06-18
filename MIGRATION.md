@@ -105,8 +105,12 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
 
 ## Phase 1 — Typed foundation (`lp/typed/`, no ι)
 
-- [ ] **1.1** `lp/typed/Codes.lp`: `int`,`bool`,`prod`,`pow`; `τ(pow a) ↪ (τ a→Prop)`;
+- [x] **1.1** `lp/typed/Codes.lp`: `int`,`bool`,`prod`,`pow`; `τ(pow a) ↪ (τ a→Prop)`;
   typed maplet `↦`/product. _verify:_ `lambdapi check`.
+  _(2026-06-18: built on Stdlib ONLY — int(Z)/bool(Bool)/Set/τ/el imported, `pow`
+  + `prod` + `↦` constructor new. NOT on B.lp (its `prod`/`↦` are the old `τ ι`
+  ones — the 1.6 reconciliation point). Decode `τ(pow a)↪τ a→Prop` verified to
+  fire (scratch: `τ(pow int)`=`ℤ→Prop`, `0↦true:τ(prod int bool)`). checks clean.)_
 - [ ] **1.2** `lp/typed/Mem.lp`: typed `ϵ` (= application), pair inj/cong, typed
   `set_ext`, typed `eapp`. _deps:_ 1.1. _verify:_ check.
 - [ ] **1.3** `lp/typed/HT.lp`: promote `HTuple.lp`; add `??h`/`♡h`, `_cong`,
@@ -199,3 +203,5 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 0.3 done: `pp2lp recon` subcommand + `recon_coverage.py`; coverage
   table filled (og 80 / prv 96 / claude 87 / apero 0 % typed). `App` dominates.
   Phase 0 complete. Next: Phase 1 typed `lp/typed/` foundation (1.1 Codes.lp).
+- 2026-06-18 — 1.1 done: `lp/typed/Codes.lp` (Set codes `pow`/`prod`/`↦` on
+  Stdlib; `τ(pow a)↪τ a→Prop`). Decode verified to reduce. Next: 1.2 Mem.lp.
