@@ -127,8 +127,13 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
 - [ ] **1.3b** HT η + `htake`/`hdrop` projection-commute lemmas (need `code_at`
   index-bound facts: `code_at k (s++ₛt) = code_at k t` for k<len t, and the
   `+len t` shift for htake). Feeds Phase 3 emitter goal-rewriting. _deps:_ 1.3.
-- [ ] **1.4** `lp/typed/IntZ.lp`: native-ℤ arith + AR lemmas (from `native_int.lp`),
+- [x] **1.4** `lp/typed/IntZ.lp`: native-ℤ arith + AR lemmas (from `native_int.lp`),
   no `INT`/`from_int`. _deps:_ 1.1. _verify:_ check.
+  _(2026-06-18: 12 lemmas — z0r/z0l + linear ℤ helpers (Z_neg_add/Z_sub_add/
+  Z_sub_leq/Z_leq_of_sub/Z_neg_leq/Z_add_leq_l/Z_leq_succ) + the three former
+  ϵINT-guarded laws now UNCONDITIONAL (neg_neg_Z/add_zero_Z/leq_antisym_Z). All
+  pure Stdlib.Z (ϵINT premises vanished); no from_int/to_int. AR1–13 RULE family
+  stays Phase 2.5. checks clean.)_
 - [ ] **1.5** `lp/typed/BoolB.lp`: native-𝔹 bool rules, no `BOOL`/`from_bool`.
   _deps:_ 1.1. _verify:_ check.
 - [ ] **1.6** `lp/typed/Prelude.lp`: aggregate 1.1–1.5 + `⋀`/`Res` (reused).
@@ -223,3 +228,5 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 1.3 done: `lp/typed/HT.lp` (HT foundation + !!h/??h/♢h/♡h +
   cong/eq algebra, on Stdlib+Codes, no Res). prj-commutes+η → new 1.3b.
   Next: 1.4 IntZ.lp (native-ℤ arith from native_int.lp).
+- 2026-06-18 — 1.4 done: `lp/typed/IntZ.lp` (12 native-ℤ arith lemmas, pure
+  Stdlib.Z, ϵINT premises gone). Next: 1.5 BoolB.lp (native-𝔹 bool rules).
