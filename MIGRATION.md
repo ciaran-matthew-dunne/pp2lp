@@ -190,12 +190,13 @@ that foundation), broken into sub-slices, before the families.
   NRM (nrm1/13/14/22/23_eq, ♢/♡ → 2.4 Nrm). The Res-chain PRIMITIVES (mk_res/
   concat/res_*) already live in typed.Res (1.6b). So Phase 2.0 = 2.0a + 2.0b; the
   bridges port WITH their families (translating Tuple→HT). Nothing standalone here.
-- [~] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
+- [x] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
   mostly verbatim). _deps:_ 2.0.
-  _(2026-06-18: **Neg + Disj + Impl + Equiv + TrueFalse DONE** (5/7) — all pure
-  Prop, ported VERBATIM (body unchanged, only the require line → `pp2lp.typed.
-  rules.Res`); each checks clean. Confirms the Prop-level families are trivial.
-  TODO: Conj, Axm — they use Tuple/!! → translate to HT/!!h.)_
+  _(2026-06-18: **ALL 7 DONE.** Neg/Disj/Impl/Equiv/TrueFalse/Conj — pure Prop,
+  ported VERBATIM (require-swap only). Axm — AXM1–8 verbatim; AXM9/AXM9_1 the only
+  Tuple-using rules, HT-translated (Tuple n→HT s, `!!`→`!!h`, `!!_to_pi`→`!!h_to_pi`),
+  body otherwise identical. Each checks clean. The HT-translation recipe is now
+  proven on a real rule.)_
 - [ ] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
@@ -307,3 +308,6 @@ _(none yet — the loop appends dated entries here)_
   (`typed/rules/Neg.lp`, verbatim). Next: Disj/Impl/Equiv/TrueFalse, then Conj/Axm.
 - 2026-06-18 — 2.1: Disj/Impl/Equiv/TrueFalse ported verbatim (require-swap only),
   all check clean. 5/7 logical families done. Next: Conj, Axm (Tuple→HT).
+- 2026-06-18 — **2.1 COMPLETE**: Conj verbatim; Axm AXM1–8 verbatim + AXM9/AXM9_1
+  HT-translated (recipe: Tuple n→HT s, !!→!!h, !!_to_pi→!!h_to_pi). All 7 logical
+  families check clean. Next: 2.2 Eq (Leibniz over codes + typed pair decomp).
