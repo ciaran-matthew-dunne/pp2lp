@@ -111,8 +111,13 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   + `prod` + `↦` constructor new. NOT on B.lp (its `prod`/`↦` are the old `τ ι`
   ones — the 1.6 reconciliation point). Decode `τ(pow a)↪τ a→Prop` verified to
   fire (scratch: `τ(pow int)`=`ℤ→Prop`, `0↦true:τ(prod int bool)`). checks clean.)_
-- [ ] **1.2** `lp/typed/Mem.lp`: typed `ϵ` (= application), pair inj/cong, typed
+- [x] **1.2** `lp/typed/Mem.lp`: typed `ϵ` (= application), pair inj/cong, typed
   `set_ext`, typed `eapp`. _deps:_ 1.1. _verify:_ check.
+  _(2026-06-18: `ϵ [a] x S ≔ S x` (verified: a `π(S x)` is accepted for `π(x ϵ S)`);
+  `fst`/`snd` reduce on `↦`; `pair_cong`/`pair_inj` PROVED (not postulated) via
+  projections; `set_ext` postulated (no funext in Stdlib, as B.lp); `eapp [a b] :
+  τ(pow(prod a b))→τ a→τ b` — uninterpreted like old `eapp`, the 4.C crux symbol,
+  domain/range supplied by reconstruction. checks clean.)_
 - [ ] **1.3** `lp/typed/HT.lp`: promote `HTuple.lp`; add `??h`/`♡h`, `_cong`,
   `_eq`, `htake`/`hdrop` prj-commutes. _deps:_ 1.1. _verify:_ check.
 - [ ] **1.4** `lp/typed/IntZ.lp`: native-ℤ arith + AR lemmas (from `native_int.lp`),
@@ -205,3 +210,6 @@ _(none yet — the loop appends dated entries here)_
   Phase 0 complete. Next: Phase 1 typed `lp/typed/` foundation (1.1 Codes.lp).
 - 2026-06-18 — 1.1 done: `lp/typed/Codes.lp` (Set codes `pow`/`prod`/`↦` on
   Stdlib; `τ(pow a)↪τ a→Prop`). Decode verified to reduce. Next: 1.2 Mem.lp.
+- 2026-06-18 — 1.2 done: `lp/typed/Mem.lp` (typed `ϵ`=application, `fst`/`snd`,
+  PROVED `pair_cong`/`pair_inj`, postulated `set_ext`, typed `eapp`). Membership-
+  as-application + eapp typing verified. Next: 1.3 HT.lp (promote HTuple.lp).
