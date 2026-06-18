@@ -317,7 +317,19 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.
-- [ ] **3.5** Dispatch typed rule variants (the typed `lp/typed/rules/*` names). _deps:_ 3.1, 2.*.
+- [~] **3.5** Dispatch typed rule variants (the typed `lp/typed/rules/*` names). _deps:_ 3.1, 2.*.
+  _(**KEY FINDING 2026-06-18:** the proof side is largely REUSE, not rewrite. The
+  proof TERM (L.App/L.Name "ALL7"/L.Hole) + rule NAMES are encoding-agnostic (I kept
+  the names); only ~33 lines of translate/rule_emit touch the encoding (from_int/
+  Tuple/prj/evidence). Added `lp/typed/Rules.lp` = Prelude + all 14 typed rule files
+  (the proof import surface; analogue of old pp2lp.Prelude; no cycle — rules open
+  Prelude, aggregator opens both). **Probe: the OLD emitter's proof, header swapped
+  `pp2lp.Prelude`→`pp2lp.typed.Rules`, type-checks for 20/30 og** — propositional/
+  simple goals are FULLY PROVEN with ZERO proof changes. The 10 fails use τι-specific
+  proof terms (from_int/Tuple/evidence/eapp). So the proof path = reuse Translate +
+  swap header + typed goal renderer; then targeted fixes (drop evidence, from_int→
+  native ℤ, Tuple→HT) for the rest. Next: wire emit_typed to emit the full proof
+  (goal + old proof term + typed header) and measure.)_
 - [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
 - [ ] **3.7** Typed-emit coverage harness (emit + `lambdapi check` over the suites);
   fill a typed-green column. _deps:_ 3.2–3.6.
@@ -486,3 +498,8 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   codes, HT binder rendering (og 24/30), var sanitization. Goal renderer complete:
   render-reach = recon coverage (claude 1045/1207, prv 67/70), sample checks 25/25.
   **NEXT: the PROOF side** (translate/rule_emit → typed proof terms) — the big one.
+- 2026-06-18 — PROOF-SIDE BREAKTHROUGH: proof terms + rule names are encoding-
+  agnostic. Added `typed/Rules.lp` (Prelude + 14 rule files). **OLD proof + header
+  swap → typed.Rules type-checks for 20/30 og** — propositional/simple goals proven
+  for free; only from_int/Tuple/evidence/eapp goals need proof fixes. The proof
+  side is REUSE + targeted fixes, not a rewrite.
