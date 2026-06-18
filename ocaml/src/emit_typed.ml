@@ -85,12 +85,14 @@ and render_prd (bcodes : (string * T.code) list) (env : Pp_lp.proj_env) (p : prd
     "(" ^ qsym ^ " " ^ v ^ " : HT (" ^ tele ^ "), " ^ render_prd bcodes env' body ^ ")"
 
 (* The given-set header + goal binders shared by emit_goal_decl / emit_symbol. *)
-let goal_header (env : (string * T.code) list) (bcodes : (string * T.code) list)
-    (goal : prd) (name : string) (buf : Buffer.t) =
+let goal_header ?(kw = "") (env : (string * T.code) list)
+    (bcodes : (string * T.code) list) (goal : prd) (name : string) (buf : Buffer.t) =
   let prop_vars = Free_vars.SS.elements (Free_vars.free_vars_of_prd goal).prop_vars in
+  (* The per-goal abstract given sets are plain declarations (never opaque); only
+     the goal symbol itself takes [kw] (e.g. "opaque "). *)
   List.iter (fun n -> Buffer.add_string buf (Printf.sprintf "symbol G%d : Set;\n" n))
     (T.givens (T.Typed (env @ bcodes)));
-  Buffer.add_string buf (Printf.sprintf "symbol %s" name);
+  Buffer.add_string buf (Printf.sprintf "%ssymbol %s" kw name);
   List.iter (fun p -> Buffer.add_string buf (Printf.sprintf " (%s : Prop)" (lp_name p))) prop_vars;
   List.iter (fun (v, c) ->
     Buffer.add_string buf (Printf.sprintf " (%s : τ %s)" (lp_name v) (T.string_of_code c))) env;
@@ -135,8 +137,7 @@ let emit_symbol (name : string) (goal : prd) (tree : Proof_tree.pp_tree) : strin
       Lp_tree.pp ~backend:(typed_backend bcodes) ~pad:"  " proof lp_tree;
       let buf = Buffer.create 2048 in
       Buffer.add_string buf "require open pp2lp.typed.Rules;\n\n";
-      Buffer.add_string buf "opaque ";
-      let prop_vars = goal_header env bcodes goal name buf in
+      let prop_vars = goal_header ~kw:"opaque " env bcodes goal name buf in
       Buffer.add_string buf (Printf.sprintf " :\n  π %s ≔\nbegin\n" body);
       let params = prop_vars @ List.map (fun (v, _) -> v) env in
       if params <> [] then
