@@ -216,7 +216,13 @@ that foundation), broken into sub-slices, before the families.
   opr2_eq/pair_eq_decomp) added typed to rules/Res.lp; all ~25 Eq `_1` variants
   added (=_idem/¬=_idem take code explicitly, pair_eq_decomp/eql_set_eq/conj2_eq
   bridges). Whole Eq family — the biggest, τι/pair/set-heavy — checks clean.)_
-- [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
+- [~] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
+  _(2026-06-18: **All clean rules DONE** — `lp/typed/rules/All.lp`: ALL3 (curried
+  merge, seed port), ALL5/6/7/8/9 + ALL6_1/7_1/8_1/9_1, via the HT recipe; checks
+  clean. DEFERRED: ALL1/ALL2/ALL4 + nested_to_compound (old `Tuple (+1 n)`/`w ⨾
+  prj 0 y` split-one-binder — in HT a special case of ALL3 over `s ⊙ a = s ++ₛ
+  (◇⊙a)`; and emitter pre-merges via flatten_binds, so likely never emitted).
+  TODO: Xst.)_
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
@@ -340,3 +346,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — **2.2 COMPLETE**: 4 deferred bridges (typed) → rules/Res.lp; all
   ~25 Eq `_1` variants → Eq.lp; checks clean. The biggest/hardest family done.
   Next: 2.3 All+Xst→HT (the quantifier families, using the proven HT recipe).
+- 2026-06-18 — 2.3: `typed/rules/All.lp` — ALL3/5/6/7/8/9 + _1 variants ported via
+  HT recipe (ALL3/7/8 from seed), check clean. ALL1/2/4 split-binder deferred.
+  Next: Xst.
