@@ -325,6 +325,17 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   the whole approach: for the main corpus, typed goals render, type-check, AND
   prove. Remaining fails = evidence-drop / Tau_i→HT / from_int→native / Tuple→HT
   in the proof TERM, for the rules prv exercises.)_
+  _(**DIAGNOSIS 2026-06-18** of the fails, 3 clusters: (1) DOMINANT — typing-evidence
+  args `_bt_N_k`/`_it_N_k` (bool/int typing premises translate generates for BOUND
+  binder slots; `~int_free_vars:∅` only dropped the free-var ones). The typed rules
+  don't take them. **Tractable: a `~typed` flag in translate suppressing typing-
+  premise generation + the evidence args — a parameterization, not a fork.** (2)
+  arith reorder — AR9 + ~40-node from_int eq_trans chains over τι lemmas (opp_add/
+  add_cong/neg_neg/add_zero…); in native ℤ these collapse to `reflexivity` (seed
+  showed it) — a separate change to the reorder-proof generation. (3) Tuple/
+  membership type mismatches (prv/002 `♡_to_pi`/`⋀_intro`). So 3.5d = the `~typed`
+  evidence-suppression flag (next, highest-value); 3.5e = native arith reorder;
+  3.5c = Tau_i/Tuple binder proofs. Old path stays green via the flag's default.)_
   _(**KEY FINDING 2026-06-18:** the proof side is largely REUSE, not rewrite. The
   proof TERM (L.App/L.Name "ALL7"/L.Hole) + rule NAMES are encoding-agnostic (I kept
   the names); only ~33 lines of translate/rule_emit touch the encoding (from_int/
