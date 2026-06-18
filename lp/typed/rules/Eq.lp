@@ -95,3 +95,71 @@ begin
   refine !!h_to_pi (λ u, ¬ (⊤ ∧ ¬ (p u = q u))) hall v
          (∧ᵢ ⊤ᵢ hnpq)
 end;
+
+// ---- OPR (one-point rules / substitution from equality) ----
+// Polymorphic over the element code a; bodies use rewrite (code-agnostic).
+
+opaque symbol OPR1 [a] [E x : τ a] (P : τ a → Prop)
+  : π (P E) → π ((x = E) ⇒ P x) ≔
+begin assume a E x P hpe heq; rewrite heq; refine hpe end;
+
+opaque symbol OPR2 [a] [E x : τ a] (P : τ a → Prop)
+  : π (P E) → π ((E = x) ⇒ P x) ≔
+begin assume a E x P hpe heq; rewrite left heq; refine hpe end;
+
+// ---- ECTR (contradiction due to equalities; substitution) ----
+// Q/P : τ a → Prop is the predicate with the substituted point abstracted out.
+
+// ECTR1: ¬Q E, Q F in H → H ⊢ (E=F) ⇒ P
+opaque symbol ECTR1 [a] [E F : τ a] (Q : τ a → Prop) [P]
+  : π (¬ (Q E)) → π (Q F) → π ((E = F) ⇒ P) ≔
+begin
+  assume a E F Q P hnq hr heq;
+  have hqe : π (Q E) { rewrite heq; refine hr };
+  refine ⊥ₑ (hnq hqe)
+end;
+
+// ECTR2: ¬Q E, Q F in H → H ⊢ (F=E) ⇒ P
+opaque symbol ECTR2 [a] [E F : τ a] (Q : τ a → Prop) [P]
+  : π (¬ (Q E)) → π (Q F) → π ((F = E) ⇒ P) ≔
+begin
+  assume a E F Q P hnq hr heq;
+  have hqe : π (Q E) { rewrite left heq; refine hr };
+  refine ⊥ₑ (hnq hqe)
+end;
+
+// ECTR3: (E=F), P F in H → H ⊢ ¬P ⇒ Q
+opaque symbol ECTR3 [a] [E F : τ a] (P : τ a → Prop) [Q]
+  : π (E = F) → π (P F) → π (¬ (P E) ⇒ Q) ≔
+begin
+  assume a E F P Q heq hr hnp;
+  have hpe : π (P E) { rewrite heq; refine hr };
+  refine ⊥ₑ (hnp hpe)
+end;
+
+// ECTR4: (F=E), P F in H → H ⊢ ¬P ⇒ Q
+opaque symbol ECTR4 [a] [E F : τ a] (P : τ a → Prop) [Q]
+  : π (F = E) → π (P F) → π (¬ (P E) ⇒ Q) ≔
+begin
+  assume a E F P Q heq hr hnp;
+  have hpe : π (P E) { rewrite left heq; refine hr };
+  refine ⊥ₑ (hnp hpe)
+end;
+
+// ECTR5: (E=F), ¬P F in H → H ⊢ P ⇒ Q
+opaque symbol ECTR5 [a] [E F : τ a] (P : τ a → Prop) [Q]
+  : π (E = F) → π (¬ (P F)) → π ((P E) ⇒ Q) ≔
+begin
+  assume a E F P Q heq hnr hp;
+  have hpf : π (P F) { rewrite (eq_sym heq); refine hp };
+  refine ⊥ₑ (hnr hpf)
+end;
+
+// ECTR6: (F=E), ¬P F in H → H ⊢ P ⇒ Q
+opaque symbol ECTR6 [a] [E F : τ a] (P : τ a → Prop) [Q]
+  : π (F = E) → π (¬ (P F)) → π ((P E) ⇒ Q) ≔
+begin
+  assume a E F P Q heq hnr hp;
+  have hpf : π (P F) { rewrite heq; refine hp };
+  refine ⊥ₑ (hnr hpf)
+end;

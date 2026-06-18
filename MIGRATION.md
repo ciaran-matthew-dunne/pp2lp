@@ -205,6 +205,10 @@ that foundation), broken into sub-slices, before the families.
   counterpart, proof never used them). checks clean. TODO 2.2: OPR (subst), EQC
   (typed pair_eq_decomp), EQS (typed set_ext), ECTR, + all `_1` result-forms +
   the deferred evr3_eq/opr1_eq/opr2_eq/pair_eq_decomp from rules/Res.)_
+  _(2026-06-18 cont.: OPR1/2 + ECTR1–6 added — straightforward `[a]` generalizations
+  (substitution via rewrite, bodies unchanged); check clean. STILL TODO: EQC (typed
+  pair_cong/pair_inj, args reordered: typed takes p q r s = a c b d), EQS (typed
+  set_ext + ϵ; eql_set_intro uses Tuple→HT), + all `_1` result-forms.)_
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
@@ -321,3 +325,5 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.2 (base rules): `typed/rules/Eq.lp` EVR/EAXM/EIMP polymorphic
   over codes (`[a]`), EAXM91/92 via HT recipe; first genuine τι→codes translation,
   checks clean. Next: OPR/EQC/EQS/ECTR + _1 variants.
+- 2026-06-18 — 2.2 (cont.): OPR1/2 + ECTR1–6 added (`[a]` substitution rules),
+  check clean. Next: EQC (typed pairs), EQS (typed set_ext), + _1 variants.
