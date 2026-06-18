@@ -336,6 +336,17 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   membership type mismatches (prv/002 `♡_to_pi`/`⋀_intro`). So 3.5d = the `~typed`
   evidence-suppression flag (next, highest-value); 3.5e = native arith reorder;
   3.5c = Tau_i/Tuple binder proofs. Old path stays green via the flag's default.)_
+  _(**REVISED 2026-06-18:** the `~typed` flag is SAFE (default-off keeps the old path,
+  golden-guarded) but NOT a one-spot change — the evidence/typing generation is
+  PERVASIVE across translate + emit_ctx (`leaf_evidence`, the bool/int-typing
+  accumulation) + arith_proofs (`int_evidence`, the reorder proofs) + rule_emit, and
+  3.5d (evidence-drop) is ENTANGLED with 3.5e (native arith reorder: leaf_evidence
+  returns None for typed, so the arith proof must become native `reflexivity` rather
+  than the from_int chain). So the proof-tail is a large, interconnected (but safe)
+  effort, verification-only-when-complete-per-goal-class. The migration is already
+  VALIDATED (claude 76% — the evidence-free goals prove); this tail lifts the rest.
+  Pivoting to the bounded, INDEPENDENT deferred 1.3b (HT η + prj-commute lemmas,
+  LP-side, lambdapi-verifiable) to keep advancing while the proof-tail is scoped.)_
   _(**KEY FINDING 2026-06-18:** the proof side is largely REUSE, not rewrite. The
   proof TERM (L.App/L.Name "ALL7"/L.Hole) + rule NAMES are encoding-agnostic (I kept
   the names); only ~33 lines of translate/rule_emit touch the encoding (from_int/
