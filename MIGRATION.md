@@ -246,6 +246,11 @@ that foundation), broken into sub-slices, before the families.
   Stdlib.Z ≤/+/—/1/0, `ϵ INT` premises gone, arith lemmas from IntZ. checks clean.
   TODO: AR1–7, AR10, AR11, AR13 + the `_1` result-forms (AR2 is ℤ-literal; AR5/6
   had `ϵ INT` — now unconditional).)_
+  _(2026-06-18 cont.: **+ AR1, AR10, AR11, ar1_eq, AR1_1** (need only Stdlib `≤_refl`/
+  `=⇒`); check clean. So AR1/8/9/10/11/12 done. TODO: AR2–7, AR13 + `_1` — these
+  need native-ℤ lemmas not yet in IntZ: `discrete`/Z_discrete (Pos `1≤p`),
+  `add_leq_zero`, `sub_leq`, `one_not_leq_zero`, and the `>`/`≪` (gt) semantics.
+  Next slice: extend IntZ with those, then finish the AR family.)_
 - [ ] **2.6** Bool → 𝔹 (BOOL21/22 …; note BOOL11–52 are unreachable e2e). _deps:_ 1.5.
 
 ## Phase 3 — Emitter, typed-only (`ocaml/src/`)
@@ -398,3 +403,6 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 - 2026-06-18 — 2.4 NRM20–30 BLOCKED (positional-pinning needs HT telescope-splice
   machinery; eapp/membership = 4.C crux; see ## Blockers). Pivoted to 2.5 Arith:
   AR8/AR9/AR12 ported from the seed (native ℤ), check clean. Next: rest of AR1–13.
+- 2026-06-18 — 2.5 (cont.): AR1/AR10/AR11 + ar1_eq/AR1_1 (Stdlib-only), check
+  clean. AR1/8/9/10/11/12 done. AR2–7/13 need IntZ extensions (discrete/
+  add_leq_zero/one_not_leq_zero/gt) — next slice.

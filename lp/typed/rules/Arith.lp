@@ -45,3 +45,35 @@ begin
   };
   refine hR (eq_sym (≤_antisym a b (Z_leq_of_sub a b hab) hba)) hcb
 end;
+
+// ---- Simple AR rules (need only Stdlib.Z ≤_refl / Prop) ----
+
+// AR1: H ⊢ R → H ⊢ (E ≤ E) ⇒ R
+opaque symbol AR1 [E : ℤ] [R : Prop]
+  : π R → π ((E ≤ E) ⇒ R) ≔
+begin assume E R h h0; refine h end;
+
+// AR10: solver(P) = Q; H ⊢ Q ⇒ R → H ⊢ P ⇒ R  (pure Prop)
+opaque symbol AR10 [P Q R : Prop]
+  : π (P = Q) → π (Q ⇒ R) → π (P ⇒ R) ≔
+begin assume P Q R heq h1 h2; refine h1 (=⇒ heq h2) end;
+
+// AR11: H ⊢ ¬(E ≤ E) ⇒ P
+opaque symbol AR11 [E : ℤ] [P : Prop]
+  : π (¬ (E ≤ E) ⇒ P) ≔
+begin assume E P h; refine ⊥ₑ (h (≤_refl E)) end;
+
+// (E ≤ E) ⇒ R ≡ R — the antecedent is always true (≤_refl).  Mirrors evr3_eq.
+opaque symbol ar1_eq [E : ℤ] [R : Prop] : π (((E ≤ E) ⇒ R) = R) ≔
+begin
+  assume E R;
+  refine propExt _ _ _ _
+    { assume h; refine h (≤_refl E) }
+    { assume h h0; refine h }
+end;
+
+// ---- `_1` (Result-form) variants ----
+
+symbol AR1_1 [E : ℤ] [R : Prop]
+  (r : Res R) : Res ((E ≤ E) ⇒ R)
+  ≔ mk_1 (res_tm r) (eq_trans (@ar1_eq E R) (res_eq r));
