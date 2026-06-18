@@ -13,7 +13,8 @@ require open
   pp2lp.typed.HT
   pp2lp.typed.IntZ
   pp2lp.typed.BoolB
-  pp2lp.typed.Res;
+  pp2lp.typed.Res
+  pp2lp.typed.lemmas.ConjList;
 
 // The rule library reasons classically (as B.lp does): expose Classic/PropExt
 // (`¬¬ₑ`, `em`, `propExt`, `=⇒`) at the import surface.
