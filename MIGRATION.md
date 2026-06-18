@@ -192,10 +192,10 @@ that foundation), broken into sub-slices, before the families.
   bridges port WITH their families (translating Tuple→HT). Nothing standalone here.
 - [~] **2.1** Logical: Conj, Disj, Impl, Equiv, Neg, TrueFalse, Axm (Prop-level —
   mostly verbatim). _deps:_ 2.0.
-  _(2026-06-18: **Neg DONE** — `lp/typed/rules/Neg.lp` (NOT1/NOT2/NOT1_1/NOT2_1)
-  ported verbatim, only the require line changed to `pp2lp.typed.rules.Res`; checks
-  clean. Confirms pure-Prop families port trivially. TODO: Disj, Impl, Equiv,
-  TrueFalse, Conj, Axm — Axm/Conj use Tuple/!! → translate to HT/!!h.)_
+  _(2026-06-18: **Neg + Disj + Impl + Equiv + TrueFalse DONE** (5/7) — all pure
+  Prop, ported VERBATIM (body unchanged, only the require line → `pp2lp.typed.
+  rules.Res`); each checks clean. Confirms the Prop-level families are trivial.
+  TODO: Conj, Axm — they use Tuple/!! → translate to HT/!!h.)_
 - [ ] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
@@ -305,3 +305,5 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 2.0c N/A (rest of rules/Res.lp is family-specific bridges → port
   with families). **Phase 2.0 foundation COMPLETE.** Started 2.1: Neg.lp ported
   (`typed/rules/Neg.lp`, verbatim). Next: Disj/Impl/Equiv/TrueFalse, then Conj/Axm.
+- 2026-06-18 — 2.1: Disj/Impl/Equiv/TrueFalse ported verbatim (require-swap only),
+  all check clean. 5/7 logical families done. Next: Conj, Axm (Tuple→HT).
