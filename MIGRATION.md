@@ -330,6 +330,18 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   swap header + typed goal renderer; then targeted fixes (drop evidence, from_int→
   native ℤ, Tuple→HT) for the rest. Next: wire emit_typed to emit the full proof
   (goal + old proof term + typed header) and measure.)_
+  _(**CORRECTION 2026-06-18:** header-swap is free ONLY for PURELY-propositional
+  goals (no τι symbol anywhere). Measured: og 20/30, but **prv 0/70, claude 0/60**
+  — prv/claude goals render their GOAL in the old encoding (`τ ι` params, `Tuple
+  (to_nat 7)`, `!!`, from_int) which typed.Rules lacks, so the swap fails at the
+  goal, not the proof. So the proof side is NOT mostly free; the real-corpus path
+  is: emit_typed emits the FULL typed proof = typed goal (its renderer, done) +
+  the proof TERM rendered typed. That needs parameterizing `Lp_tree.pp` (the
+  Pred/Exp/binder-type rendering) by encoding — but the proof term's `Tau_i`
+  binders don't carry the HT telescope, so non-propositional binder proofs need
+  term enrichment too. The structure (tree walk, rule names, refine sequencing)
+  IS reused; the term-level rendering + evidence-drop + from_int→native + Tuple→HT
+  is the real work. Substantial but bounded.)_
 - [ ] **3.6** Unsupported goals ⟹ drop with reason (no ι path). _deps:_ 3.1.
 - [ ] **3.7** Typed-emit coverage harness (emit + `lambdapi check` over the suites);
   fill a typed-green column. _deps:_ 3.2–3.6.
@@ -498,8 +510,9 @@ Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
   codes, HT binder rendering (og 24/30), var sanitization. Goal renderer complete:
   render-reach = recon coverage (claude 1045/1207, prv 67/70), sample checks 25/25.
   **NEXT: the PROOF side** (translate/rule_emit → typed proof terms) — the big one.
-- 2026-06-18 — PROOF-SIDE BREAKTHROUGH: proof terms + rule names are encoding-
-  agnostic. Added `typed/Rules.lp` (Prelude + 14 rule files). **OLD proof + header
-  swap → typed.Rules type-checks for 20/30 og** — propositional/simple goals proven
-  for free; only from_int/Tuple/evidence/eapp goals need proof fixes. The proof
-  side is REUSE + targeted fixes, not a rewrite.
+- 2026-06-18 — PROOF-SIDE: added `typed/Rules.lp` (Prelude + 14 rule files). OLD
+  proof + header swap → typed.Rules checks 20/30 og. **BUT corrected: prv 0/70,
+  claude 0/60** — header swap is free only for purely-propositional goals (og has
+  them, prv/claude don't: their goals render τι/Tuple/!!). So the real proof side
+  needs the FULL typed proof emit (typed goal + typed proof term), via parameter-
+  izing Lp_tree.pp. Structure reused; term rendering is the work. Not a rewrite.
