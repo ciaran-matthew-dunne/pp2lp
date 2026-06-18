@@ -295,6 +295,9 @@ proof for the rules it uses → `lambdapi check`.  Then widen family by family.
   term without the proof (goal-side walking skeleton). **og: 17/30 typed goals check
   ✓**, 3 render-but-fail-check (renderer bug to chase), 10 dropped (binders/App).
   TODO: HT binders (Bind→!!h), fix the 3 failures, then the PROOF side.)_
+  _(2026-06-18 cont.: fixed the 3 failures — VRAI/TRUE / FAUX/FALSE in PROP position
+  render ⊤/⊥ (not the raw name); cf. pp_lp. **og now 20/30 ✓, 0 fail**, 10 dropped
+  (all binders/App). Next: HT binders.)_
 - [ ] **3.3** Native ℤ/𝔹 literals/ops — no `from_int`/`from_bool`/typing-evidence
   (`bool_typing_term`, `int_typing_term`, `int_evidence`). _deps:_ 3.1, 2.5, 2.6.
 - [ ] **3.4** Typed `eapp`/sets (the structural pieces; the crux ones are 4.C). _deps:_ 3.1.

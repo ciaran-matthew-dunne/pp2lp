@@ -44,8 +44,9 @@ and render_mem_elem (env : env) = function
 
 and render_prd (env : env) (p : prd) : string =
   match p with
-  | Lift (Var _) as a ->
-    (match a with Lift (Var s) -> s | _ -> assert false)  (* propositional atom *)
+  | Lift (Var ("VRAI" | "TRUE")) -> "⊤"   (* propositional true  (cf. pp_lp) *)
+  | Lift (Var ("FAUX" | "FALSE")) -> "⊥"  (* propositional false *)
+  | Lift (Var s) -> s                      (* propositional atom *)
   | Lift e -> render_exp env e
   | Unary (Not, q) -> "(¬ " ^ render_prd env q ^ ")"
   | Unary (Instanciation, q) -> render_prd env q
