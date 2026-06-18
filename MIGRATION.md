@@ -95,9 +95,13 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   (rigid, NOT ι). Deferred to 4.C crux, each surfaced as a named `Unsupported`
   reason: `App`/`EApp`, `SetOp <name>`, directional relations (image/inverse/
   dom-/ran-restrict), `Compr`, unknown `Rel`. 13-case unit test green.)_
-- [ ] **0.3** Coverage harness: run `type_recon` over og/prv/claude/apero replays;
+- [x] **0.3** Coverage harness: run `type_recon` over og/prv/claude/apero replays;
   fill the Coverage table (fully-typed / partial / Unsupported-by-reason).
   _deps:_ 0.2. _verify:_ report written; numbers in the table below.
+  _(2026-06-18: added `pp2lp recon REPLAY` subcommand + `Reconstruct.goal_of_replay`
+  + `lp/bench/recon_coverage.py`. Measured: og 80%, prv 96%, claude 87%, apero 0%
+  typed; `App` (function application) is the dominant Unsupported reason. Table
+  filled below.)_
 
 ## Phase 1 — Typed foundation (`lp/typed/`, no ι)
 
@@ -158,12 +162,26 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
 
 ## Coverage (filled by 0.3; updated as fragments migrate)
 
-| suite  | goals | typed-green | Unsupported | top Unsupported reasons |
-|--------|-------|-------------|-------------|-------------------------|
-| og     | 30    | —           | —           | —                       |
-| prv    | ~70   | —           | —           | —                       |
-| claude | 1207  | —           | —           | —                       |
-| apero  | ~1098 | —           | —           | —                       |
+Measured 2026-06-18 by `lp/bench/recon_coverage.py` (re-run any time). Replays
+sourced from the main worktree `/home/ciaran/prog/pp2lp/lp/bench` (this fresh
+worktree only generates `og`; replays are external REPLAY-tool output, so the
+parser+`type_recon` read them unchanged). "typed" = every free var got a Set
+code (an **upper bound** — a set var whose set-ness is never expressed via a
+recognized constraint defaults to a `Given` and still counts typed); the reasons
+are the **lower bound** of what's definitely the 4.C crux. "err" = tree-build/
+parse failed before recon (the known REPLAY-truncation frontier, mostly apero).
+
+| suite  | goals | typed-green | Unsupported | top Unsupported reasons      |
+|--------|-------|-------------|-------------|------------------------------|
+| og     | 30    | 24 (80%)    | 6           | App ×6                       |
+| prv    | 70    | 67 (96%)    | 3           | App ×2; SetImage ×1          |
+| claude | 1207  | 1045 (87%)  | 162         | App ×122; SetOp prod ×40     |
+| apero  | 1098  | 0 (0%)      | 1019, +79 err | App ×1019                  |
+
+Reading: **function application (the `eapp`/sets-as-objects crux, Phase 4.C) is
+the dominant gate** — total for apero, modest for claude, minimal for og/prv.
+Matches the feasibility prediction (high typed% for arith-heavy claude/prv, ~0
+for set-heavy apero). Closing `App` is the single highest-leverage 4.C subtask.
 
 Pre-migration baseline (τ ι): og 30, prv ~70, claude ~1160/1284.
 
@@ -178,3 +196,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 0.2 done: `type_recon.ml(+.mli)` HM Set-code reconstruction over
   the core fragment; crux constructs surfaced as named `Unsupported` reasons (no
   ι); 13-case unit test wired into `dune runtest`. Next: 0.3 coverage harness.
+- 2026-06-18 — 0.3 done: `pp2lp recon` subcommand + `recon_coverage.py`; coverage
+  table filled (og 80 / prv 96 / claude 87 / apero 0 % typed). `App` dominates.
+  Phase 0 complete. Next: Phase 1 typed `lp/typed/` foundation (1.1 Codes.lp).

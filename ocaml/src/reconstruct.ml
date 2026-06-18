@@ -12,6 +12,11 @@ let goal_of_tree tree =
   | Some anno -> Syntax_pp.prd_of_rhs anno
   | None -> failwith "root node of proof tree has no annotation"
 
+let goal_of_replay (fp : string) : Syntax_pp.prd =
+  let replay = Parse_replay.parse_file fp in
+  let tree = Proof_tree.build replay.rules in
+  Syntax_pp.flatten_binds (goal_of_tree tree)
+
 let reconstruct_symbol (fp : string) : string * (int * Lp_tree.prov) list =
   let replay = Parse_replay.parse_file fp in
   let tree = Proof_tree.build replay.rules in

@@ -27,9 +27,18 @@ let emit_replay ?map_file fp =
     print_string text;
     Option.iter (fun path -> write_map path prov) map_file)
 
+(* Type-reconstruction coverage probe (MIGRATION.md 0.3): print the inferred
+   Set codes for the replay's goal, or `Unsupported: <reason>`.  One line, so a
+   harness can tally reasons across a suite. *)
+let recon_replay fp =
+  with_replay_open fp (fun fp ->
+    let goal = Pp2lp.Reconstruct.goal_of_replay fp in
+    print_endline (Pp2lp.Type_recon.string_of_result (Pp2lp.Type_recon.reconstruct goal)))
+
 let usage () =
   prerr_endline "Usage:";
   prerr_endline "  pp2lp emit [--map F] REPLAY  clean Lambdapi to stdout (+ provenance TSV to F)";
+  prerr_endline "  pp2lp recon REPLAY    type-reconstruction result for the goal (0.3 probe)";
   prerr_endline "  pp2lp REPLAY          alias for: pp2lp emit REPLAY";
   prerr_endline "  pp2lp -h | --help     this help"
 
@@ -38,5 +47,6 @@ let () =
   | [_; ("--help" | "-help" | "-h")]      -> usage ()
   | [_; "emit"; "--map"; path; fp]        -> emit_replay ~map_file:path fp
   | [_; "emit"; fp]                       -> emit_replay fp
+  | [_; "recon"; fp]                      -> recon_replay fp
   | [_; fp] when fp <> "" && fp.[0] <> '-' -> emit_replay fp
   | _ -> usage (); exit 1
