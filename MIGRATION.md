@@ -197,7 +197,14 @@ that foundation), broken into sub-slices, before the families.
   Tuple-using rules, HT-translated (Tuple n→HT s, `!!`→`!!h`, `!!_to_pi`→`!!h_to_pi`),
   body otherwise identical. Each checks clean. The HT-translation recipe is now
   proven on a real rule.)_
-- [ ] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
+- [~] **2.2** Eq (Leibniz over codes; pair decomposition). _deps:_ 1.6.
+  _(2026-06-18: **base rules DONE** — `lp/typed/rules/Eq.lp`: EVR1–4, EVR11,
+  EAXM1/2/31/32, EIMP51/52 polymorphic over codes (`[E:τι]`→`[a][E:τ a]`, bodies
+  unchanged — Stdlib `=`/eq_refl/eq_sym/=_idem are code-polymorphic); EAXM91/92
+  via HT recipe. EVR11's unused `ϵ NAT` premises dropped (NAT is τι, no typed
+  counterpart, proof never used them). checks clean. TODO 2.2: OPR (subst), EQC
+  (typed pair_eq_decomp), EQS (typed set_ext), ECTR, + all `_1` result-forms +
+  the deferred evr3_eq/opr1_eq/opr2_eq/pair_eq_decomp from rules/Res.)_
 - [ ] **2.3** All + Xst → HT (extend the `HTuple.lp` ports to the full family). _deps:_ 1.3.
 - [ ] **2.4** Nrm → HT (split family + the rest). _deps:_ 1.3.
 - [ ] **2.5** Arith → ℤ (AR1–13, from `native_int.lp`). _deps:_ 1.4.
@@ -311,3 +318,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — **2.1 COMPLETE**: Conj verbatim; Axm AXM1–8 verbatim + AXM9/AXM9_1
   HT-translated (recipe: Tuple n→HT s, !!→!!h, !!_to_pi→!!h_to_pi). All 7 logical
   families check clean. Next: 2.2 Eq (Leibniz over codes + typed pair decomp).
+- 2026-06-18 — 2.2 (base rules): `typed/rules/Eq.lp` EVR/EAXM/EIMP polymorphic
+  over codes (`[a]`), EAXM91/92 via HT recipe; first genuine τι→codes translation,
+  checks clean. Next: OPR/EQC/EQS/ECTR + _1 variants.
