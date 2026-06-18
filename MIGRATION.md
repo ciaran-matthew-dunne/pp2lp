@@ -118,8 +118,15 @@ the current corpus. Goals that stay untypeable end up Unsupported, by design.
   projections; `set_ext` postulated (no funext in Stdlib, as B.lp); `eapp [a b] :
   τ(pow(prod a b))→τ a→τ b` — uninterpreted like old `eapp`, the 4.C crux symbol,
   domain/range supplied by reconstruction. checks clean.)_
-- [ ] **1.3** `lp/typed/HT.lp`: promote `HTuple.lp`; add `??h`/`♡h`, `_cong`,
+- [x] **1.3** `lp/typed/HT.lp`: promote `HTuple.lp`; add `??h`/`♡h`, `_cong`,
   `_eq`, `htake`/`hdrop` prj-commutes. _deps:_ 1.1. _verify:_ check.
+  _(2026-06-18: foundation (SL/HT/code_at/hprj/++ₛ/htake/hdrop) + all four
+  quantifiers !!h/??h/♢h/♡h + algebra lemmas !!h_cong/??h_cong/♢h_eq_!!h/
+  ♡h_eq_!!h, rebased onto Stdlib+Codes (no Prelude/B.lp, no Res — rule ports
+  ride Res in 2.3/2.4). checks clean. prj-commutes + HT η split to 1.3b.)_
+- [ ] **1.3b** HT η + `htake`/`hdrop` projection-commute lemmas (need `code_at`
+  index-bound facts: `code_at k (s++ₛt) = code_at k t` for k<len t, and the
+  `+len t` shift for htake). Feeds Phase 3 emitter goal-rewriting. _deps:_ 1.3.
 - [ ] **1.4** `lp/typed/IntZ.lp`: native-ℤ arith + AR lemmas (from `native_int.lp`),
   no `INT`/`from_int`. _deps:_ 1.1. _verify:_ check.
 - [ ] **1.5** `lp/typed/BoolB.lp`: native-𝔹 bool rules, no `BOOL`/`from_bool`.
@@ -213,3 +220,6 @@ _(none yet — the loop appends dated entries here)_
 - 2026-06-18 — 1.2 done: `lp/typed/Mem.lp` (typed `ϵ`=application, `fst`/`snd`,
   PROVED `pair_cong`/`pair_inj`, postulated `set_ext`, typed `eapp`). Membership-
   as-application + eapp typing verified. Next: 1.3 HT.lp (promote HTuple.lp).
+- 2026-06-18 — 1.3 done: `lp/typed/HT.lp` (HT foundation + !!h/??h/♢h/♡h +
+  cong/eq algebra, on Stdlib+Codes, no Res). prj-commutes+η → new 1.3b.
+  Next: 1.4 IntZ.lp (native-ℤ arith from native_int.lp).
