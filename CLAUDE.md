@@ -23,9 +23,12 @@ The main tool is written in OCaml, but is driven by a Python CLI `./pp2lp`.
 - `./doc/pp-spec-full.pdf` is the internal documentation for PP,
 - `./doc/pp-spec-rules.pdf` is a table specifying the rules used by PP.
 
-- Call `lambdapi` with `--no-colors -v 0 -w --proof-state-on-error`: drops ANSI,
-  start/end-checking noise, and critical-pair warnings, and prints goal state on
-  an in-proof failure.
+- Toolchain: stock **lambdapi 4.0.0** + **lambdapi-stdlib 2.0.0** (pinned in
+  `pp2lp.opam`; setup in `README.md`).  `./pp2lp doctor` reports what a machine
+  has.  No forked lambdapi: `pp2lp check` parses lambdapi's ordinary output.
+- Call `lambdapi` with `--no-colors -v 0 -w`: drops ANSI, start/end-checking
+  noise, and critical-pair warnings.  The goal state on an in-proof failure is
+  printed by default since 4.0.0.
 - **`pp2lp gen` rewrites a suite**. Run it only when the task *is* corpus 
   generation, never as a debugging reflex.
 - **Suites are tests, not a commit gate.** og/prv/claude/apero failures during
@@ -66,6 +69,7 @@ pp2lp gen prv --only replays    # one stage (buts,traces,replays)
 pp2lp gen apero --only buts     # apero stage 1: pog2but + select (see Apero)
 
 pp2lp clean                     # drop stale .lpo caches (project lp/ + Stdlib)
+pp2lp doctor                    # check the toolchain (OCaml, lambdapi+Stdlib, Atelier B, LaTeX)
 ```
 
 `--filter`/`--exact`/`--code`/`--timeout` work on both `run` and `check`. `run`
@@ -159,6 +163,11 @@ vendor/apero/pog/      the CLEARSY POG dataset (gitignored)
 - Don't match on integer literals in LambdaPi rewrite rules patterns. Use their 'normal forms'.
 - `sequential` rule blocks are order-sensitive.
 - Stale `.lpo` after a lambdapi upgrade or lp/ edit storm → `pp2lp clean`.
+- `B.lp` requires `Stdlib.ExtraRules`: since Stdlib 2.0.0 that module holds the
+  rules `x + 0 ↪ x` (ℤ) and `b and true ↪ b`, which the lemmas and the generated
+  arithmetic proofs compute with.
+- `gen` finds Atelier B via `$ATELIERB_HOME`, a `krt` on PATH, `/opt/atelierb-*`,
+  or `~/atelierb` (no version hardcoded).
 
 ## Errors
 

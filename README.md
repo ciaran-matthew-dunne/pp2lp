@@ -1,0 +1,186 @@
+# pp2lp
+
+`pp2lp` reconstructs proofs found by the *Predicate Prover* (PP) of
+[Atelier B](https://www.atelierb.eu) in
+[Lambdapi](https://github.com/Deducteam/lambdapi), a proof assistant for the
+λΠ-calculus modulo rewriting. PP is closed-source; `pp2lp` lets its results be
+checked independently.
+
+```
+formula ─▶ .but ─▶ PP ─▶ .trace ─▶ REPLAY ─▶ .replay ─▶ pp2lp ─▶ .lp ─▶ lambdapi check
+           └──────── Atelier B (pp2lp gen) ────────┘     └ pp2lp run ┘   └ pp2lp check ┘
+```
+
+- `lp/` — the Lambdapi side: `B.lp` is the trusted base, `rules/*.lp` states
+  each PP inference rule as a symbol and proves it sound, `lemmas/*.lp` holds
+  the supporting lemmas.
+- `ocaml/` — the engine: parses a `.replay`, rebuilds the proof tree, emits a
+  Lambdapi proof script.
+- `pp2lp` — the command-line driver (Python, standard library only).
+- `lp/bench/` — the benchmark suites.
+- `tex/paper/` — the paper.
+
+## Requirements
+
+| to …                         | you need                                                                 |
+|------------------------------|--------------------------------------------------------------------------|
+| translate and check proofs   | Linux or macOS · Python ≥ 3.9 · [opam](https://opam.ocaml.org) ≥ 2.1 · GMP headers |
+| … installed through opam     | OCaml ≥ 4.14 · dune ≥ 3.20 · menhir · zarith · **lambdapi 4.0.0** · **lambdapi-stdlib 2.0.0** |
+| regenerate traces/replays    | Atelier B 24.04.2 Community Edition (see [Atelier B](#atelier-b))         |
+| build the paper              | TeX Live with LuaLaTeX, biber, latexmk (see [Paper](#paper))              |
+
+Tested with OCaml 5.5.2 and 4.14.2, dune 3.24–3.25, lambdapi 4.0.0 and
+lambdapi-stdlib 2.0.0 on Ubuntu 26.04 (x86-64).
+
+The two Lambdapi versions matter. `pp2lp check` reads the proof state that
+lambdapi prints with an error, which needs lambdapi ≥ 4.0.0; and the proofs in
+`lp/` use Stdlib lemma names and rewrite rules that change between Stdlib
+releases, so the Stdlib is pinned to 2.0.0.
+
+## Install
+
+GMP headers, for zarith: `sudo apt install libgmp-dev` (Debian/Ubuntu) or
+`brew install gmp` (macOS).
+
+Then, from the repository root, create a switch local to this directory with
+everything in it (about 15 minutes, mostly compiling OCaml and lambdapi):
+
+```sh
+opam switch create . 5.5.2 --deps-only -y \
+  --repos default,lambdapi=https://github.com/deducteam/opam-lambdapi-repository.git
+eval $(opam env)
+```
+
+The second repository is where `lambdapi-stdlib` is published. opam selects
+the local switch whenever your shell is inside this directory (if `opam init`
+installed its shell hook; otherwise run `eval $(opam env)` there).
+
+To use an existing switch (OCaml ≥ 4.14) instead:
+
+```sh
+opam repository add lambdapi https://github.com/deducteam/opam-lambdapi-repository.git
+opam install . --deps-only
+```
+
+Then check the setup:
+
+```sh
+./pp2lp doctor
+```
+
+`doctor` lists each tool it found with its version, says what a missing one
+blocks, and exits non-zero if translating and checking cannot work.
+
+## Use
+
+```sh
+./pp2lp run og          # translate the 30 replays of the og suite to .lp   (< 1 s)
+./pp2lp check og        # type-check them with lambdapi                     (~ 5 s)
+./pp2lp check og/01     # one benchmark, with the full failure report if it fails
+```
+
+`run` builds the engine first and writes each `NAME.lp` next to its
+`NAME.replay`; `check` type-checks those files. Both take a suite (`og`, `prv`,
+`claude`, `apero-mini`) or `SUITE/NAME`, run in parallel, and exit non-zero iff
+a benchmark fails. Summaries are written to `lp/bench/results/`.
+
+```sh
+./pp2lp run prv -q && ./pp2lp check prv -q       # summary only
+./pp2lp check claude --filter 'ar4' --timeout 60 # a subset, with a larger budget
+./pp2lp triage claude                            # cluster the last run's failures
+./pp2lp <command> --help
+```
+
+The check budget is 20 CPU-seconds per benchmark (`PP2LP_CHECK_TIMEOUT`, or
+`--timeout`); a benchmark over budget is reported as a timeout, not a failure.
+
+### Suites
+
+| suite        | contents                                         | in the repository        | to run it you need |
+|--------------|--------------------------------------------------|--------------------------|--------------------|
+| `og`         | 30 hand-picked replays                           | `.trace` + `.replay`     | nothing more       |
+| `prv`        | proof-rule validation goals                      | `.but` (PP input)        | `gen` first        |
+| `claude`     | ~2300 synthetic goals (`lp/bench/claude/goals.txt`) | `.but`                | `gen` first        |
+| `apero-mini` | industrial proof obligations from CLEARSY's dataset | nothing (regenerable) | dataset + `gen`    |
+
+Only `og` ships its replays. For the others the repository holds PP's input
+(`.but`), and the traces and replays are produced by Atelier B:
+
+```sh
+./pp2lp gen prv --only traces,replays       # ~ 1 min
+./pp2lp gen claude --only traces,replays    # ~ 15 min
+```
+
+`apero` is generated from the CLEARSY proof-obligation dataset
+([doi:10.5281/zenodo.7050797](https://doi.org/10.5281/zenodo.7050797)),
+unpacked at `vendor/apero/pog`: `./pp2lp gen apero`, then `./pp2lp gen apero-mini`.
+
+## Atelier B
+
+Needed only for `pp2lp gen`. Install the free
+[Atelier B 24.04.2 Community Edition](https://www.atelierb.eu/en/atelier-b-support-maintenance/download-atelier-b/).
+`pp2lp` uses two things from it — `bin/krt` and `bin/PP.kin` — and looks for
+them, in order, in `$ATELIERB_HOME/bin`, next to a `krt` on `PATH`, in
+`/opt/atelierb-*/bin`, in `~/atelierb/bin`, and in a macOS application bundle.
+If `./pp2lp doctor` does not find them, set `ATELIERB_HOME` to the directory
+that contains `bin/`.
+
+`REPLAY.kin`, which expands a trace into a replay, is not part of the Atelier B
+distribution; CLEARSY's build is vendored in `vendor/atelierb/` for Linux
+x86-64 and macOS.
+
+Without root access the Debian package can be unpacked instead of installed:
+
+```sh
+dpkg-deb -x atelierb-free-24.04.2-ubuntu-26.04.deb /tmp/ab
+mv /tmp/ab/opt/atelierb-free-24.04.2 ~/atelierb
+```
+
+**Ubuntu 26.04.** The `krt` in the 24.04.2 package for Ubuntu 26.04 is linked
+against ICU 74, which that release no longer provides (`krt: error while
+loading shared libraries: libicuuc.so.74`). Put the two libraries from Ubuntu
+24.04's `libicu74` package in Atelier B's own `lib/` directory; `pp2lp` adds
+that directory to the loader path when it runs `krt`:
+
+```sh
+curl -LO http://archive.ubuntu.com/ubuntu/pool/main/i/icu/libicu74_74.2-1ubuntu3.2_amd64.deb
+dpkg-deb -x libicu74_74.2-1ubuntu3.2_amd64.deb /tmp/icu
+cp -a /tmp/icu/usr/lib/x86_64-linux-gnu/libicu{uc,data}.so.74* ~/atelierb/lib/   # or /opt/atelierb-free-24.04.2/lib/ (sudo)
+```
+
+## Paper
+
+```sh
+sudo apt install texlive-luatex texlive-latex-extra texlive-science \
+                 texlive-fonts-extra texlive-bibtex-extra biber latexmk
+cd tex/paper && latexmk -lualatex pp2lp.tex
+```
+
+On macOS, MacTeX has all of it. The listings are set in Ioskeley Mono when that
+font is installed and in DejaVu Sans Mono (part of TeX Live) otherwise.
+
+`make` does the same but first runs `results-data.py`, which regenerates the
+benchmark numbers in `results-data.tex` from `lp/bench/results/*.json` when the
+results of all four suites are present.
+
+## Development
+
+```sh
+cd ocaml && dune build && dune runtest      # engine + golden tests (replay → .lp)
+python3 lp/bench/test_cli.py                # driver self-tests
+./pp2lp run og -q && ./pp2lp check og -q    # smoke test
+```
+
+`CLAUDE.md` documents the source layout, the error codes, and the driver in
+more detail.
+
+## Troubleshooting
+
+- **`File "….lpo" is incompatible with current binary`** — object files left by
+  another lambdapi build. Run `./pp2lp clean`.
+- **`Unknown symbol …`, or `The proof is not finished` inside `lp/`** — the
+  installed Stdlib is not 2.0.0. `opam list lambdapi lambdapi-stdlib` shows
+  what is installed.
+- **`pp2lp check` fails on every benchmark** — run `./pp2lp doctor`; its
+  `lp/B.lp checks` line reports the underlying lambdapi error.
+- **`dune build` fails on `zarith`/`gmp.h`** — install the GMP headers (above).

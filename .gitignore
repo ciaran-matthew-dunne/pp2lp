@@ -116,3 +116,6 @@ btraces
 *.tmp
 __pycache__/
 tex/CLAUDE.md
+
+# Repo-local opam switch (see README.md)
+_opam/

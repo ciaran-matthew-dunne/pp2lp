@@ -1,0 +1,30 @@
+opam-version: "2.0"
+name: "pp2lp"
+version: "dev"
+synopsis: "Reconstruct Atelier B Predicate Prover proofs in Lambdapi"
+description: """
+pp2lp translates replays of proofs found by the Predicate Prover (PP) of
+Atelier B into Lambdapi proof scripts, checked against a library of rule
+lemmas (lp/) proved sound over a small trusted base.
+
+This file exists to declare the toolchain: `opam install . --deps-only`
+(see README.md).  The tool itself is run from the source tree with ./pp2lp.
+"""
+maintainer: "Ciaran Dunne"
+authors: ["Ciaran Dunne" "Guillaume Burel" "Catherine Dubois"]
+homepage: "https://github.com/ciaran-matthew-dunne/pp2lp"
+bug-reports: "https://github.com/ciaran-matthew-dunne/pp2lp/issues"
+dev-repo: "git+https://github.com/ciaran-matthew-dunne/pp2lp.git"
+depends: [
+  "ocaml" {>= "4.14"}
+  "dune" {>= "3.20"}
+  "menhir" {>= "20200624"}
+  "zarith"
+  # `pp2lp check` parses the proof state lambdapi prints with an error (>= 4.0.0).
+  "lambdapi" {>= "4.0.0" & < "5.0.0"}
+  # From https://github.com/deducteam/opam-lambdapi-repository.  Pinned: the
+  # proofs in lp/ depend on Stdlib lemma names and rewrite rules, which change
+  # between Stdlib releases.
+  "lambdapi-stdlib" {= "2.0.0"}
+]
+build: ["dune" "build" "--root" "ocaml"]
