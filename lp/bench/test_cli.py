@@ -62,6 +62,39 @@ check("goal_state_for falls back to goals_before",
 check("goal_state_for empty when the diagnostic carries no goals",
       pp._goal_state_for({}) == {"hyps": [], "goals": []})
 
+# ── parse_lambdapi_output: stock `lambdapi check` text → diagnostics ─────────
+RULE = "-" * 78
+TACTIC_FAIL = (f"[bench/x/x.lp:12:2-6] Call to tactic \"fail\".\n"
+               f"Proof state before tactic application:\n"
+               f"a: π A\nb: π (B ∧\n  C)\n{RULE}\n0. ?4: π A\n1. ?5: π B\n")
+ds, raw = pp.parse_lambdapi_output(TACTIC_FAIL)
+check("lambdapi output: one diagnostic, nothing raw", len(ds) == 1 and raw == [])
+check("lambdapi output: position", pp.diag_loc(ds[0]) == ("bench/x/x.lp", 12, 2))
+check("lambdapi output: bare message", ds[0]["message"] == 'Call to tactic "fail".')
+check("lambdapi output: hyps on the focused goal (wrapped line rejoined)",
+      ds[0]["goals_before"][0]["hyps"] == [{"name": "a", "type": "π A"},
+                                           {"name": "b", "type": "π (B ∧ C)"}])
+check("lambdapi output: goals without the metavariable prefix",
+      [g["concl"] for g in ds[0]["goals_before"]] == ["π A", "π B"])
+MISMATCH = ("\x1b[31m[x.lp:11:2-12:9] Missing subproofs (0 subproofs for 2 subgoals).\x1b[0m\n"
+            "Proof state before tactic application:\n0. ?1: Π n:N, π (Q n)\n"
+            "Proof state after tactic application:\n0. ?5: π (Q z)\n1. ?7: π (Q s)\n")
+ds, _ = pp.parse_lambdapi_output(MISMATCH)
+check("lambdapi output: multi-line range + ANSI stripped",
+      pp.diag_loc(ds[0]) == ("x.lp", 11, 2) and ds[0]["range"]["end"]["line"] == 12)
+check("lambdapi output: before and after states",
+      len(ds[0]["goals_before"]) == 1 and len(ds[0]["goals_after"]) == 2
+      and pp._goal_state_for(ds[0])["goals"] == ["π (Q z)", "π (Q s)"])
+ds, _ = pp.parse_lambdapi_output("[x.lp:9:0-3] The proof is not finished.\nProof state:\n0. ?2: π A\n")
+check("lambdapi output: unfinished proof carries its open goals",
+      [g["concl"] for g in ds[0]["goals_before"]] == ["π A"])
+ds, _ = pp.parse_lambdapi_output("[x.lp:3:7-9] Unbound variable\nfoo.\n")
+check("lambdapi output: multi-line message, no goals",
+      ds[0]["message"] == "Unbound variable\nfoo." and "goals_before" not in ds[0])
+ds, raw = pp.parse_lambdapi_output("Uncaught [Stack_overflow].\n")
+check("lambdapi output: unpositioned text comes back raw",
+      ds == [] and raw == ["Uncaught [Stack_overflow]."])
+
 # ── _error_headline: drop the re-dumped goal state, flow the rest ────────────
 SUBPROOFS = "Missing subproofs (0 subproofs for 3 subgoals):\nx: τ ι\n" + "-" * 78 + "\n0. ?39: τ ι"
 check("error_headline keeps only the missing-subproofs head",
