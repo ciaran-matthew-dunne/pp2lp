@@ -1,0 +1,15 @@
+[ALL8(1)] <!(c,a,b).((#x.(x = c) => a: t) and b: s => a: t)>
+[AND3] <(#x.(x = c) => a: t) and b: s => a: t>
+[IMP3] <#x.(x = c) => a: t => (b: s => a: t)>
+[IMP4] <a: t => (b: s => a: t)>
+[AXM4] <b: s => a: t>
+[XST5] <not(#x.(x = c)) => (b: s => a: t)>
+[STOP_1] <not(x = c)>
+[ALL7(1)] <!x.not(x = c) => (b: s => a: t)>
+[FIN(not(x = c))] <FIN(not(x = c) | (Hyp |- !x.not(x = c) => (b: s => a: t)) | (Hyp |- forall(x).not(x = c) => (b: s => a: t)) | 7)>
+[NRM14] <forall(x).not(x = c) => (b: s => a: t)>
+[NRM22(1)] <forall2(x).not(VRAI and x = c) => (b: s => a: t)>
+[STOP_NORM] <not(VRAI) => (b: s => a: t)>
+[NRM] <forall(x).not(x = c) => (b: s => a: t)>
+[FIN(not(VRAI) => (b: s => a: t))] <FIN(not(VRAI) => (b: s => a: t) | (Hyp |- forall(x).not(x = c) => (b: s => a: t)) | (Hyp |- not(VRAI) => (b: s => a: t)) | 8)>
+[VR1] <not(VRAI) => (b: s => a: t)>

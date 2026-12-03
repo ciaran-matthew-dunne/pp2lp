@@ -1,0 +1,17 @@
+﻿ [AXM4] &
+ [EVR3] &
+ [IMP4] &
+ [OPR1(2)] &
+ [IMP4] &
+ [AR3(a | 1-a)] &
+ [AR4] &
+ [OPR1(2)] &
+ [IMP4] &
+ [AR3(-a | 1+a)] &
+ [AND1] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(not(a<=0 and -a<=0) and delta_ea = TRUE and -a<=0 and delta_ea = TRUE and delta_ea = TRUE => 1-a<=0))

@@ -1,0 +1,11 @@
+﻿ [EVR4] &
+ [IMP4] &
+ [AR10(not(w = z))] &
+ [IMP4] &
+ [AR10(not(w = y))] &
+ [IMP4] &
+ [OR1] &
+ [OR1] &
+ [OR4] &
+ [ALL8(1)] &
+  (!(w,x,y,z).(w = x or w = y or w = z or w = w))

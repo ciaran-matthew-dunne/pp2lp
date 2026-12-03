@@ -1,0 +1,98 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2: s10)] &
+ [IMP4] &
+ [AR10(x$2: s9)] &
+ [IMP4] &
+ [AR10(x$2: s8)] &
+ [IMP4] &
+ [AR10(x$2: s7)] &
+ [IMP4] &
+ [AR10(x$2: s6)] &
+ [IMP4] &
+ [AR10(x$2: s5)] &
+ [IMP4] &
+ [AR10(x$2: s4)] &
+ [IMP4] &
+ [AR10(x$2: s3)] &
+ [IMP4] &
+ [AR10(x$2: s2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$3: s1)] &
+ [IMP4] &
+ [AR10(x$3: s2)] &
+ [IMP4] &
+ [AR10(x$3: s3)] &
+ [IMP4] &
+ [AR10(x$3: s4)] &
+ [IMP4] &
+ [AR10(x$3: s5)] &
+ [IMP4] &
+ [AR10(x$3: s6)] &
+ [IMP4] &
+ [AR10(x$3: s7)] &
+ [IMP4] &
+ [AR10(x$3: s8)] &
+ [IMP4] &
+ [AR10(x$3: s9)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 and x$2: s5 and x$2: s6 and x$2: s7 and x$2: s8 and x$2: s9 and x$2: s10 => x$2: s10 and x$2: s9 and x$2: s8 and x$2: s7 and x$2: s6 and x$2: s5 and x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1) and !(x$3).(x$3: s10 and x$3: s9 and x$3: s8 and x$3: s7 and x$3: s6 and x$3: s5 and x$3: s4 and x$3: s3 and x$3: s2 and x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4 and x$3: s5 and x$3: s6 and x$3: s7 and x$3: s8 and x$3: s9 and x$3: s10))

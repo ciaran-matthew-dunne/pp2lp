@@ -1,0 +1,25 @@
+[ALL8(1)] <!(x,y,z,w).(x-y<=0 and -x+y<=0 and (z-w<=0 and -z+w<=0) => x-y+z-w<=0 and -x+y-z+w<=0)>
+[AND3] <x-y<=0 and -x+y<=0 and (z-w<=0 and -z+w<=0) => x-y+z-w<=0 and -x+y-z+w<=0>
+[AND3] <x-y<=0 and -x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[IMP4] <x-y<=0 => (-x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0))>
+[AR9(-x+y)] < -x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[AR8] < -x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[IMP4] <y = x => (-x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0))>
+[AR12] < -x+y<=0 => (z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[AND3] <z-w<=0 and -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0>
+[IMP4] <z-w<=0 => (-z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[AR9(-z+w)] < -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0>
+[AR8] < -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0>
+[IMP4] <w = z => (-z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0)>
+[AR12] < -z+w<=0 => x-y+z-w<=0 and -x+y-z+w<=0>
+[AND4] <x-y+z-w<=0 and -x+y-z+w<=0>
+[STOP] < -x+y-z+w<=0>
+[AR3(-x+y-z+w | 1+x-y+z-w)] <not(-x+y-z+w<=0) => FAUX>
+[IMP4] <1+x-y+z-w<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] <1+x-y<=0 => FAUX>
+[STOP] <x-y+z-w<=0>
+[AR3(x-y+z-w | 1-x+y-z+w)] <not(x-y+z-w<=0) => FAUX>
+[IMP4] <1-x+y-z+w<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] <1-x+y<=0 => FAUX>

@@ -1,0 +1,33 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$1,y$1).not(x$1,y$1: r and not(x$1,y$1: q)) | x,y | FAUX)] &
+ [INSTANCIATION(!(x$1,y$1).not(x$1,y$1: r and not(x$1,y$1: q)) | x,y | FAUX)] &
+ [INSTANCIATION(!(x$0,y$0).not(x$0,y$0: q and not(x$0,y$0: w)) | x,y | not(x,y: q))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [ALL8(3)] &
+ [ALL4] &
+ [ALL9] &
+ [FIN(forall2(x$0,y$0).not(x$0,y$0: q and not(x$0,y$0: w)) => !x.!y.(x,y: r => x,y: w))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0,y$0: q => x$0,y$0: w)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL3] &
+ [ALL9] &
+ [FIN(forall2(x$1,y$1).not(x$1,y$1: r and not(x$1,y$1: q)) => (!(x$0).!(y$0).(x$0,y$0: q => x$0,y$0: w) => !x.!y.(x,y: r => x,y: w)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$1,y$1: r => x$1,y$1: q)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [AND3] &
+  (!(x$1).!(y$1).(x$1,y$1: r => x$1,y$1: q) and !(x$0).!(y$0).(x$0,y$0: q => x$0,y$0: w) => !x.!y.(x,y: r => x,y: w))

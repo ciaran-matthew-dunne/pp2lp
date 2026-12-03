@@ -1,0 +1,26 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x,y).not(x<=0 and -y<=0) | -b,b | FAUX)] &
+ [INSTANCIATION(!(x,y).not(x<=0 and -y<=0) | -b,b | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x,y).not(x<=0 and -y<=0) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x<=0 => not(-y<=0))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x<=0 => not(-y<=0))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [XST4] &
+ [IMP4] &
+ [AR9(-b)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a<=0 and -b<=0 => #x.#y.(x<=0 and -y<=0)))

@@ -1,0 +1,15 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(y,x: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(y,x: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+  (#(x$0,y$0).(x$0,y$0: r) => #(y,x).(y,x: r))

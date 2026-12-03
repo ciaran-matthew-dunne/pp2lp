@@ -1,0 +1,12 @@
+[EQV4] <(a => b) <=> (not(b) => not(a))>
+[IMP3] <a => b => (not(b) => not(a))>
+[IMP4] <b => (not(b) => not(a))>
+[AXM2] <not(b) => not(a)>
+[IMP4] <not(a) => (not(b) => not(a))>
+[AXM4] <not(b) => not(a)>
+[IMP3] <not(b) => not(a) => (a => b)>
+[IMP4] <not(a) => (a => b)>
+[AXM1] <a => b>
+[NOT1] <not(not(b)) => (a => b)>
+[IMP4] <b => (a => b)>
+[AXM4] <a => b>

@@ -1,0 +1,13 @@
+[STOP_1] <not(x$0: s)>
+[ALL7(1)] <!(x$0).not(x$0: s) => not(#x.(x: s))>
+[FIN(not(x$0: s))] <FIN(not(x$0: s) | (Hyp |- !(x$0).not(x$0: s) => not(#x.(x: s))) | (Hyp |- forall(x$0).not(x$0: s) => not(#x.(x: s))) | 2)>
+[NRM14] <forall(x$0).not(x$0: s) => not(#x.(x: s))>
+[STOP_NORM] <forall2(x$0).not(VRAI and x$0: s) => not(#x.(x: s))>
+[NRM] <forall(x$0).not(x$0: s) => not(#x.(x: s))>
+[FIN(forall2(x$0).not(VRAI and x$0: s) => not(#x.(x: s)))] <FIN(forall2(x$0).not(VRAI and x$0: s) => not(#x.(x: s)) | (Hyp |- forall(x$0).not(x$0: s) => not(#x.(x: s))) | (Hyp |- forall2(x$0).not(VRAI and x$0: s) => not(#x.(x: s))) | 3)>
+[ALL9] <forall2(x$0).not(VRAI and x$0: s) => not(#x.(x: s))>
+[XST6] <not(#x.(x: s))>
+[ALL8(3)] <!x.not(x: s)>
+[STOP] <not(x: s)>
+[NOT1] <not(not(x: s)) => FAUX>
+[AXM9] <x: s => FAUX>

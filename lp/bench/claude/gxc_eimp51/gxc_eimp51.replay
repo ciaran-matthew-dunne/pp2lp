@@ -1,0 +1,5 @@
+[ALL8(1)] <!(b,a).(not(b = a) => (not(a = b) => p or not(p)))>
+[IMP4] <not(b = a) => (not(a = b) => p or not(p))>
+[EIMP51] <not(a = b) => p or not(p)>
+[OR4] <p or not(p)>
+[AXM7] <not(p) => not(p)>

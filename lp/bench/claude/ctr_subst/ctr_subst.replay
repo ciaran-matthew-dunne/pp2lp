@@ -1,0 +1,6 @@
+[ALL8(1)] <!(x,y).(x = y and x: s and not(y: s) => FAUX)>
+[AND3] <x = y and x: s and not(y: s) => FAUX>
+[AND3] <x = y and x: s => (not(y: s) => FAUX)>
+[OPR1(1)] <x = y => (x: s => (not(y: s) => FAUX))>
+[IMP4] <y: s => (not(y: s) => FAUX)>
+[AXM2] <not(y: s) => FAUX>

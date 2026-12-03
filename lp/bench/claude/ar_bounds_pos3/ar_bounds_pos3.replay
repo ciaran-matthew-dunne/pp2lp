@@ -1,0 +1,12 @@
+[ALL8(1)] <!(x,y,z).(-x<=0 and -y<=0 and -z<=0 => -x-y-z<=0)>
+[AND3] < -x<=0 and -y<=0 and -z<=0 => -x-y-z<=0>
+[AND3] < -x<=0 and -y<=0 => (-z<=0 => -x-y-z<=0)>
+[IMP4] < -x<=0 => (-y<=0 => (-z<=0 => -x-y-z<=0))>
+[AR9(-y)] < -y<=0 => (-z<=0 => -x-y-z<=0)>
+[IMP4] < -y<=0 => (-z<=0 => -x-y-z<=0)>
+[AR9(-z)] < -z<=0 => -x-y-z<=0>
+[IMP4] < -z<=0 => -x-y-z<=0>
+[STOP] < -x-y-z<=0>
+[AR3(-x-y-z | 1+x+y+z)] <not(-x-y-z<=0) => FAUX>
+[IMP4] <1+x+y+z<=0 => FAUX>
+[ARITH] <FAUX>

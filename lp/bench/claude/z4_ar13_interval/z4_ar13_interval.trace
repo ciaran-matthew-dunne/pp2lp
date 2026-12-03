@@ -1,0 +1,16 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR3(x | 1-x)] &
+ [AXM2] &
+ [AND1] &
+ [IMP4] &
+ [AR9(-1+x)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(-x<=0 and -1+x<=0 and not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0))

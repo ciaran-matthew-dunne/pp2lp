@@ -1,0 +1,25 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2,x$3).not(x$3,x$2: f and not(x$2: t)) | b,x$4 | FAUX)] &
+ [INSTANCIATION(!(x$2,x$3).not(x$3,x$2: f and not(x$2: t)) | b,x$4 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [ALL8(3)] &
+ [XST7(2)] &
+ [ALL9] &
+ [FIN(forall2(x$2,x$3).not(x$3,x$2: f and not(x$2: t)) => (#(x$4).(x$4,b: f) => b: t))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$3).(x$3,x$2: f => x$2: t))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!b.(!(x$2).(#(x$3).(x$3,x$2: f) => x$2: t) and #(x$4).(x$4,b: f) => b: t))

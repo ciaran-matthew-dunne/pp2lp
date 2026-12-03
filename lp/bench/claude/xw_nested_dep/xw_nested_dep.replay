@@ -1,0 +1,38 @@
+[ALL8(1)] <!(a,b).(a: s and b: t => #x.(x: s and #y.(y: t)))>
+[AND3] <a: s and b: t => #x.(x: s and #y.(y: t))>
+[IMP4] <a: s => (b: t => #x.(x: s and #y.(y: t)))>
+[AR10(b: t)] <b: t => #x.(x: s and #y.(y: t))>
+[IMP4] <b: t => #x.(x: s and #y.(y: t))>
+[STOP_1] <not(y: t)>
+[ALL8_1(3)] <!y.not(y: t)>
+[XST6_1] <not(#y.(y: t))>
+[IMP4_1] <x: s => not(#y.(y: t))>
+[AND2_1] <not(x: s and #y.(y: t))>
+[XST8(3)] <#x.(x: s and #y.(y: t))>
+[FIN(x: s => !y.not(y: t))] <FIN(x: s => !y.not(y: t) | (Hyp,(a: s),(b: t) |- #x.(x: s and #y.(y: t))) | (Hyp,(a: s),(b: t) |- !x.(x: s => !y.not(y: t)) => FAUX) | 7)>
+[STOP_1] <not(y: t)>
+[ALL8_1(3)] <!y.not(y: t)>
+[IMP4_1] <x: s => !y.not(y: t)>
+[ALL7(3)] <!x.(x: s => !y.not(y: t)) => FAUX>
+[FIN(x: s => !y.not(y: t))] <FIN(x: s => !y.not(y: t) | (Hyp,(a: s),(b: t) |- !x.(x: s => !y.not(y: t)) => FAUX) | (Hyp,(a: s),(b: t) |- forall(x).(x: s => !y.not(y: t)) => FAUX) | 8)>
+[NRM3] <forall(x).(x: s => !y.not(y: t)) => FAUX>
+[STOP_NORM] <(!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX)>
+[NRM] <forall(x).(x: s => !y.not(y: t)) => FAUX>
+[FIN((!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX))] <FIN((!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX) | (Hyp,(a: s),(b: t) |- forall(x).(x: s => !y.not(y: t)) => FAUX) | (Hyp,(a: s),(b: t) |- (!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX)) | 9)>
+[AND4] <(!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX)>
+[STOP_1] <not(x: s)>
+[ALL7(3)] <!x.not(x: s) => FAUX>
+[FIN(not(x: s))] <FIN(not(x: s) | (Hyp,(a: s),(b: t) |- !x.not(x: s) => FAUX) | (Hyp,(a: s),(b: t) |- forall(x).not(x: s) => FAUX) | 11)>
+[NRM14] <forall(x).not(x: s) => FAUX>
+[NRM19] <forall2(x).not(VRAI and x: s) => FAUX>
+[NRM] <forall(x).not(x: s) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(a: s),(b: t) |- forall(x).not(x: s) => FAUX) | (Hyp,(a: s),(b: t) |- VRAI) | 12)>
+[VR4] <VRAI>
+[STOP_1] <not(y: t)>
+[ALL7(3)] <!y.not(y: t) => FAUX>
+[FIN(not(y: t))] <FIN(not(y: t) | (Hyp,(a: s),(b: t) |- !y.not(y: t) => FAUX) | (Hyp,(a: s),(b: t) |- forall(y).not(y: t) => FAUX) | 12)>
+[NRM14] <forall(y).not(y: t) => FAUX>
+[NRM19] <forall2(y).not(VRAI and y: t) => FAUX>
+[NRM] <forall(y).not(y: t) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(a: s),(b: t) |- forall(y).not(y: t) => FAUX) | (Hyp,(a: s),(b: t) |- VRAI) | 13)>
+[VR4] <VRAI>

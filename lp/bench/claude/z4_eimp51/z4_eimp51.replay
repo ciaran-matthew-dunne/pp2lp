@@ -1,0 +1,6 @@
+[ALL8(1)] <!(y,x,a).(not(y = x) and a: s => (not(x = y) => a: s))>
+[AND3] <not(y = x) and a: s => (not(x = y) => a: s)>
+[IMP4] <not(y = x) => (a: s => (not(x = y) => a: s))>
+[AR10(a: s)] <a: s => (not(x = y) => a: s)>
+[IMP4] <a: s => (not(x = y) => a: s)>
+[AXM4] <not(x = y) => a: s>

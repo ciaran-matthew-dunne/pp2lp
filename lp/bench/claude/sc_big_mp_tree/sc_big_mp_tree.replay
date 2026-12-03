@@ -1,0 +1,31 @@
+[AND3] <(a and b => c) and (c and d => e) and a and b and d => e>
+[AND3] <(a and b => c) and (c and d => e) and a and b => (d => e)>
+[AND3] <(a and b => c) and (c and d => e) and a => (b => (d => e))>
+[AND3] <(a and b => c) and (c and d => e) => (a => (b => (d => e)))>
+[IMP3] <a and b => c => (c and d => e => (a => (b => (d => e))))>
+[IMP4] <c => (c and d => e => (a => (b => (d => e))))>
+[IMP3] <c and d => e => (a => (b => (d => e)))>
+[IMP4] <e => (a => (b => (d => e)))>
+[AR10(a)] <a => (b => (d => e))>
+[IMP4] <a => (b => (d => e))>
+[AR10(b)] <b => (d => e)>
+[IMP4] <b => (d => e)>
+[AXM4] <d => e>
+[AND1] <not(c and d) => (a => (b => (d => e)))>
+[IMP4] <not(d) => (a => (b => (d => e)))>
+[AR10(a)] <a => (b => (d => e))>
+[IMP4] <a => (b => (d => e))>
+[AXM5] <b => (d => e)>
+[AXM2] <not(c) => (a => (b => (d => e)))>
+[AND1] <not(a and b) => (c and d => e => (a => (b => (d => e))))>
+[IMP4] <not(b) => (c and d => e => (a => (b => (d => e))))>
+[IMP3] <c and d => e => (a => (b => (d => e)))>
+[IMP4] <e => (a => (b => (d => e)))>
+[AXM5] <a => (b => (d => e))>
+[AND1] <not(c and d) => (a => (b => (d => e)))>
+[IMP4] <not(d) => (a => (b => (d => e)))>
+[AXM5] <a => (b => (d => e))>
+[IMP4] <not(c) => (a => (b => (d => e)))>
+[AXM5] <a => (b => (d => e))>
+[IMP4] <not(a) => (c and d => e => (a => (b => (d => e))))>
+[AXM5] <c and d => e => (a => (b => (d => e)))>

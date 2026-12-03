@@ -1,0 +1,12 @@
+[ALL8(1)] <!(x,y,z).(x-y<=0 and x-z<=0 and -x<=0 => 2*x-y-z<=0)>
+[AND3] <x-y<=0 and x-z<=0 and -x<=0 => 2*x-y-z<=0>
+[AND3] <x-y<=0 and x-z<=0 => (-x<=0 => 2*x-y-z<=0)>
+[IMP4] <x-y<=0 => (x-z<=0 => (-x<=0 => 2*x-y-z<=0))>
+[AR9(x-z)] <x-z<=0 => (-x<=0 => 2*x-y-z<=0)>
+[IMP4] <x-z<=0 => (-x<=0 => 2*x-y-z<=0)>
+[AR9(-x)] < -x<=0 => 2*x-y-z<=0>
+[IMP4] < -x<=0 => 2*x-y-z<=0>
+[STOP] <2*x-y-z<=0>
+[AR3(2*x-y-z | 1-2*x+y+z)] <not(2*x-y-z<=0) => FAUX>
+[IMP4] <1-2*x+y+z<=0 => FAUX>
+[ARITH] <FAUX>

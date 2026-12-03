@@ -1,0 +1,21 @@
+﻿ [EVR4] &
+ [IMP4] &
+ [OR4] &
+ [OPR1(1)] &
+ [EVR1] &
+ [OR4] &
+ [OPR1(1)] &
+ [OR3] &
+ [ALL8(1)] &
+ [EVR4] &
+ [IMP4] &
+ [OR4] &
+ [OPR1(1)] &
+ [EVR1] &
+ [OR4] &
+ [OPR1(1)] &
+ [OR3] &
+ [ALL8(1)] &
+ [AND4] &
+ [ALL8(1)] &
+  (!(x,y).(!(x$2).(x$2 = x or x$2 = y => x$2 = y or x$2 = x) and !(x$3).(x$3 = y or x$3 = x => x$3 = x or x$3 = y)))

@@ -1,0 +1,4 @@
+[AND5] <a and (a => b) and (b => c) and (c => d) => d>
+[AND5] <a and (b => c) and (c => d) and b => d>
+[AND5] <a and (c => d) and b and c => d>
+[AXM8] <a and b and c and d => d>

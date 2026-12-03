@@ -1,0 +1,19 @@
+﻿ [ECTR3] &
+ [STOP] &
+ [ECTR3] &
+ [STOP] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(card(s)-card(t))] &
+ [IMP4] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(2-card(s))] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+  (-2+card(s)<=0 and 2-card(s)<=0 and (-card(s)+card(t)<=0 and card(s)-card(t)<=0) => -2+card(t)<=0 and 2-card(t)<=0)

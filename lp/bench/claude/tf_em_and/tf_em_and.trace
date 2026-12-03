@@ -1,0 +1,6 @@
+﻿ [AXM3] &
+ [AXM7] &
+ [OR4] &
+ [AND4] &
+ [IMP4] &
+  (q => q and (p or not(p)))

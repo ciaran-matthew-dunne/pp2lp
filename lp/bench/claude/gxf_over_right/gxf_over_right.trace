@@ -1,0 +1,5 @@
+﻿ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!(a,b).(a,b: s => a,b: s or (a,b: r and not(#(x$2).(a,x$2: s)))))

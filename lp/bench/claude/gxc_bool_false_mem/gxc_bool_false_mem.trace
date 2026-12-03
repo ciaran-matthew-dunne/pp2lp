@@ -1,0 +1,5 @@
+﻿ [EVR4] &
+ [EVR3] &
+ [BOOL42] &
+ [OR4] &
+  (FALSE = TRUE or FALSE = FALSE)

@@ -1,0 +1,6 @@
+﻿ [AXM8] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [XST3] &
+ [ALL8(1)] &
+  (!a.(#x.#y.(x<=0 and -x<=0 and -1+y<=0 and 1-y<=0 and a: s) => a: s))

@@ -1,0 +1,54 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$5,x$4).not(x$5,x$4: s and not(x$5,x$4: q)) | x$7,x$6 | FAUX)] &
+ [INSTANCIATION(!(x$5,x$4).not(x$5,x$4: s and not(x$5,x$4: q)) | x$7,x$6 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(x$7,x$6: s)] &
+ [IMP4] &
+ [FIN_INS(not(x$6,x$6: q))] &
+ [IMP4] &
+ [FIN_INS(not(x$7,x$6: q))] &
+ [INST_FINAL(!(x$8).not(VRAI and x$8,x$6: q) | x$7 | not(x$7,x$6: q))] &
+ [INST_FINAL(!(x$8).not(VRAI and x$8,x$6: q) | x$6 | not(x$6,x$6: q))] &
+ [INST_FINAL(!(x$3,x$2).not(x$3,x$2: r and not(x$3,x$2: s)) | x$7,x$6 | x$7,x$6: s)] &
+ [INSTANCIATION(!(x$3,x$2).not(x$3,x$2: r and not(x$3,x$2: s)) | x$7,x$6 | x$7,x$6: s)] &
+ [INSTANCIATION(!(x$8).not(VRAI and x$8,x$6: q) | x$6 | not(x$6,x$6: q))] &
+ [INSTANCIATION(!(x$8).not(VRAI and x$8,x$6: q) | x$7 | not(x$7,x$6: q))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x$8).not(VRAI and x$8,x$6: q) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$8,x$6: q))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x$8,x$6: q))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(3)] &
+ [XST7(2)] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$5,x$4).not(x$5,x$4: s and not(x$5,x$4: q)) => !(x$6).(#(x$7).(x$7,x$6: r) => #(x$8).(x$8,x$6: q)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$5,x$4: s => x$5,x$4: q)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: r and not(x$3,x$2: s)) => (!(x$5,x$4).(x$5,x$4: s => x$5,x$4: q) => !(x$6).(#(x$7).(x$7,x$6: r) => #(x$8).(x$8,x$6: q))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$3,x$2: r => x$3,x$2: s)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+  (!(x$3,x$2).(x$3,x$2: r => x$3,x$2: s) and !(x$5,x$4).(x$5,x$4: s => x$5,x$4: q) => !(x$6).(#(x$7).(x$7,x$6: r) => #(x$8).(x$8,x$6: q)))

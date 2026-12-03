@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(x = TRUE => x = TRUE)>
+[AXM7] <x = TRUE => x = TRUE>

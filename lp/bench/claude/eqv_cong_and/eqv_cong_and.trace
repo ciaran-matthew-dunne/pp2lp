@@ -1,0 +1,26 @@
+﻿ [AXM1] &
+ [AND3] &
+ [AXM1] &
+ [AND3] &
+ [EQV4] &
+ [IMP4] &
+ [AR10(not(b))] &
+ [IMP4] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [EQV4] &
+ [IMP4] &
+ [AR10(b)] &
+ [IMP4] &
+ [EQV3] &
+  (a <=> b => (a and c) <=> (b and c))

@@ -1,0 +1,3 @@
+[AND3] <a and not(a) => FAUX>
+[IMP4] <a => (not(a) => FAUX)>
+[AXM2] <not(a) => FAUX>

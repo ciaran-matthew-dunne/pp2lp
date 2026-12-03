@@ -1,0 +1,27 @@
+[ALL8(1)] <!a1.(!x.(x: a => x: b) and !y.(y: b => y: c) and a1: a => a1: c)>
+[AND3] <!x.(x: a => x: b) and !y.(y: b => y: c) and a1: a => a1: c>
+[AND3] <!x.(x: a => x: b) and !y.(y: b => y: c) => (a1: a => a1: c)>
+[STOP_1] <x: b>
+[IMP4_1] <x: a => x: b>
+[ALL7(1)] <!x.(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))>
+[FIN(x: a => x: b)] <FIN(x: a => x: b | (Hyp |- !x.(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))) | (Hyp |- forall(x).(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))) | 5)>
+[NRM13] <forall(x).(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))>
+[STOP_NORM] <forall2(x).not(x: a and not(x: b)) => (!y.(y: b => y: c) => (a1: a => a1: c))>
+[NRM] <forall(x).(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))>
+[FIN(forall2(x).not(x: a and not(x: b)) => (!y.(y: b => y: c) => (a1: a => a1: c)))] <FIN(forall2(x).not(x: a and not(x: b)) => (!y.(y: b => y: c) => (a1: a => a1: c)) | (Hyp |- forall(x).(x: a => x: b) => (!y.(y: b => y: c) => (a1: a => a1: c))) | (Hyp |- forall2(x).not(x: a and not(x: b)) => (!y.(y: b => y: c) => (a1: a => a1: c))) | 6)>
+[ALL9] <forall2(x).not(x: a and not(x: b)) => (!y.(y: b => y: c) => (a1: a => a1: c))>
+[STOP_1] <y: c>
+[IMP4_1] <y: b => y: c>
+[ALL7(3)] <!y.(y: b => y: c) => (a1: a => a1: c)>
+[FIN(y: b => y: c)] <FIN(y: b => y: c | (Hyp,!x.not(x: a and not(x: b)) |- !y.(y: b => y: c) => (a1: a => a1: c)) | (Hyp,!x.not(x: a and not(x: b)) |- forall(y).(y: b => y: c) => (a1: a => a1: c)) | 8)>
+[NRM13] <forall(y).(y: b => y: c) => (a1: a => a1: c)>
+[STOP_NORM] <forall2(y).not(y: b and not(y: c)) => (a1: a => a1: c)>
+[NRM] <forall(y).(y: b => y: c) => (a1: a => a1: c)>
+[FIN(forall2(y).not(y: b and not(y: c)) => (a1: a => a1: c))] <FIN(forall2(y).not(y: b and not(y: c)) => (a1: a => a1: c) | (Hyp,!x.not(x: a and not(x: b)) |- forall(y).(y: b => y: c) => (a1: a => a1: c)) | (Hyp,!x.not(x: a and not(x: b)) |- forall2(y).not(y: b and not(y: c)) => (a1: a => a1: c)) | 9)>
+[ALL9] <forall2(y).not(y: b and not(y: c)) => (a1: a => a1: c)>
+[AR10(a1: a)] <a1: a => a1: c>
+[IMP4] <a1: a => a1: c>
+[STOP] <a1: c>
+[IMP4] <not(a1: c) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

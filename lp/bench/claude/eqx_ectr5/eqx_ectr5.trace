@@ -1,0 +1,7 @@
+﻿ [AXM2] &
+ [IMP4] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x = y and x: s and not(y: s) => FAUX))

@@ -1,0 +1,22 @@
+﻿ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: t))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x: t))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+  (!a.(#(x$0).(a: s or x$0: t) => a: s or #x.(x: t)))

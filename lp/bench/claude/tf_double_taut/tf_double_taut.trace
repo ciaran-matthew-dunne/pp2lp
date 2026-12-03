@@ -1,0 +1,9 @@
+﻿ [AXM2] &
+ [IMP4] &
+ [IMP1] &
+ [AXM2] &
+ [IMP4] &
+ [IMP1] &
+ [AND1] &
+ [OR4] &
+  ((p => p) and (q => q) or r)

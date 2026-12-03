@@ -1,0 +1,14 @@
+[ALL8(1)] <!(c1,c2,c3,c4,c5,c6,c7,c8).(c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 and c5 = c6 and c6 = c7 and c7 = c8 => c1 = c8)>
+[AND3] <c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 and c5 = c6 and c6 = c7 and c7 = c8 => c1 = c8>
+[AND3] <c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 and c5 = c6 and c6 = c7 => (c7 = c8 => c1 = c8)>
+[AND3] <c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 and c5 = c6 => (c6 = c7 => (c7 = c8 => c1 = c8))>
+[AND3] <c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c1 = c8)))>
+[AND3] <c1 = c2 and c2 = c3 and c3 = c4 => (c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c1 = c8))))>
+[AND3] <c1 = c2 and c2 = c3 => (c3 = c4 => (c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c1 = c8)))))>
+[OPR1(1)] <c1 = c2 => (c2 = c3 => (c3 = c4 => (c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c1 = c8))))))>
+[OPR1(1)] <c2 = c3 => (c3 = c4 => (c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c2 = c8)))))>
+[OPR1(1)] <c3 = c4 => (c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c3 = c8))))>
+[OPR1(1)] <c4 = c5 => (c5 = c6 => (c6 = c7 => (c7 = c8 => c4 = c8)))>
+[OPR1(1)] <c5 = c6 => (c6 = c7 => (c7 = c8 => c5 = c8))>
+[OPR1(1)] <c6 = c7 => (c7 = c8 => c6 = c8)>
+[AXM7] <c7 = c8 => c7 = c8>

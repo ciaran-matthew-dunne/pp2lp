@@ -1,0 +1,13 @@
+[AND3] <a or b and not(a and b) and a => not(b)>
+[AND3] <a or b and not(a and b) => (a => not(b))>
+[OR3] <a or b => (not(a and b) => (a => not(b)))>
+[IMP4] <b => (not(a and b) => (a => not(b)))>
+[AND1] <not(a and b) => (a => not(b))>
+[AXM2] <not(b) => (a => not(b))>
+[IMP4] <not(a) => (a => not(b))>
+[AXM1] <a => not(b)>
+[IMP4] <a => (not(a and b) => (a => not(b)))>
+[AND1] <not(a and b) => (a => not(b))>
+[IMP4] <not(b) => (a => not(b))>
+[AXM4] <a => not(b)>
+[AXM2] <not(a) => (a => not(b))>

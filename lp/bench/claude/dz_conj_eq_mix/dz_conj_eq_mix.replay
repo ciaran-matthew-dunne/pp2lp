@@ -1,0 +1,13 @@
+[ALL8(1)] <!(a,b,c,d,e,g,h,i).(a = b and c = d and e = g and h = i and a: s => b: s and c = d)>
+[AND3] <a = b and c = d and e = g and h = i and a: s => b: s and c = d>
+[AND3] <a = b and c = d and e = g and h = i => (a: s => b: s and c = d)>
+[AND3] <a = b and c = d and e = g => (h = i => (a: s => b: s and c = d))>
+[AND3] <a = b and c = d => (e = g => (h = i => (a: s => b: s and c = d)))>
+[OPR1(1)] <a = b => (c = d => (e = g => (h = i => (a: s => b: s and c = d))))>
+[OPR1(1)] <c = d => (e = g => (h = i => (b: s => b: s and c = d)))>
+[OPR1(1)] <e = g => (h = i => (b: s => b: s and d = d))>
+[OPR1(1)] <h = i => (b: s => b: s and d = d)>
+[IMP4] <b: s => b: s and d = d>
+[AND4] <b: s and d = d>
+[EVR4] <d = d>
+[AXM3] <b: s>

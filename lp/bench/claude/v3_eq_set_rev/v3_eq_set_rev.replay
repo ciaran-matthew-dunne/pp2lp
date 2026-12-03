@@ -1,0 +1,28 @@
+[ALL8(1)] <!x.(!(x$2).(x$2: t => x$2: s) and !(x$3).(x$3: s => x$3: t) and _eql_set(t,s) and x: s => x: t)>
+[AND3] <!(x$2).(x$2: t => x$2: s) and !(x$3).(x$3: s => x$3: t) and _eql_set(t,s) and x: s => x: t>
+[AND3] <!(x$2).(x$2: t => x$2: s) and !(x$3).(x$3: s => x$3: t) and _eql_set(t,s) => (x: s => x: t)>
+[AND3] <!(x$2).(x$2: t => x$2: s) and !(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))>
+[STOP_1] <x$2: s>
+[IMP4_1] <x$2: t => x$2: s>
+[ALL7(1)] <!(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))>
+[FIN(x$2: t => x$2: s)] <FIN(x$2: t => x$2: s | (Hyp |- !(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))) | (Hyp |- forall(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))) | 6)>
+[NRM13] <forall(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))>
+[STOP_NORM] <forall2(x$2).not(x$2: t and not(x$2: s)) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))>
+[NRM] <forall(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))>
+[FIN(forall2(x$2).not(x$2: t and not(x$2: s)) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))))] <FIN(forall2(x$2).not(x$2: t and not(x$2: s)) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))) | (Hyp |- forall(x$2).(x$2: t => x$2: s) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))) | (Hyp |- forall2(x$2).not(x$2: t and not(x$2: s)) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))) | 7)>
+[ALL9] <forall2(x$2).not(x$2: t and not(x$2: s)) => (!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t)))>
+[STOP_1] <x$3: t>
+[IMP4_1] <x$3: s => x$3: t>
+[ALL7(3)] <!(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))>
+[FIN(x$3: s => x$3: t)] <FIN(x$3: s => x$3: t | (Hyp,!(x$2).not(x$2: t and not(x$2: s)) |- !(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))) | (Hyp,!(x$2).not(x$2: t and not(x$2: s)) |- forall(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))) | 9)>
+[NRM13] <forall(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))>
+[STOP_NORM] <forall2(x$3).not(x$3: s and not(x$3: t)) => (_eql_set(t,s) => (x: s => x: t))>
+[NRM] <forall(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))>
+[FIN(forall2(x$3).not(x$3: s and not(x$3: t)) => (_eql_set(t,s) => (x: s => x: t)))] <FIN(forall2(x$3).not(x$3: s and not(x$3: t)) => (_eql_set(t,s) => (x: s => x: t)) | (Hyp,!(x$2).not(x$2: t and not(x$2: s)) |- forall(x$3).(x$3: s => x$3: t) => (_eql_set(t,s) => (x: s => x: t))) | (Hyp,!(x$2).not(x$2: t and not(x$2: s)) |- forall2(x$3).not(x$3: s and not(x$3: t)) => (_eql_set(t,s) => (x: s => x: t))) | 10)>
+[ALL9] <forall2(x$3).not(x$3: s and not(x$3: t)) => (_eql_set(t,s) => (x: s => x: t))>
+[EQS1] <_eql_set(t,s) => (x: s => x: t)>
+[IMP4] <t = s => (x: s => x: t)>
+[AR10(x: s)] <x: s => x: t>
+[IMP4] <x: s => x: t>
+[STOP] <x: t>
+[ECTR3] <not(x: t) => FAUX>

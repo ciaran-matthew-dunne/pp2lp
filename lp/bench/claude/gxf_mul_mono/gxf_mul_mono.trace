@@ -1,0 +1,11 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-(z*y)+z*x | 1+z*y-z*x)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(x-y)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(z,x,y).(-z<=0 and x-y<=0 => -(z*y)+z*x<=0))

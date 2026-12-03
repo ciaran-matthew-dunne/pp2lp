@@ -1,0 +1,7 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(y,x,a).(not(y = x) and a: s => (not(x = y) => a: s)))

@@ -1,0 +1,31 @@
+[AND3] <(a => c) and (b => d) and (a or b) => c or d>
+[AND3] <(a => c) and (b => d) => (a or b => c or d)>
+[IMP3] <a => c => (b => d => (a or b => c or d))>
+[IMP4] <c => (b => d => (a or b => c or d))>
+[IMP3] <b => d => (a or b => c or d)>
+[IMP4] <d => (a or b => c or d)>
+[OR3] <a or b => c or d>
+[IMP4] <b => c or d>
+[OR4] <c or d>
+[AXM4] <not(c) => d>
+[IMP4] <a => c or d>
+[OR4] <c or d>
+[AXM4] <not(c) => d>
+[IMP4] <not(b) => (a or b => c or d)>
+[OR3] <a or b => c or d>
+[AXM1] <b => c or d>
+[IMP4] <a => c or d>
+[OR4] <c or d>
+[AXM2] <not(c) => d>
+[IMP4] <not(a) => (b => d => (a or b => c or d))>
+[IMP3] <b => d => (a or b => c or d)>
+[IMP4] <d => (a or b => c or d)>
+[OR3] <a or b => c or d>
+[IMP4] <b => c or d>
+[OR4] <c or d>
+[AXM4] <not(c) => d>
+[AXM1] <a => c or d>
+[IMP4] <not(b) => (a or b => c or d)>
+[OR3] <a or b => c or d>
+[AXM1] <b => c or d>
+[AXM1] <a => c or d>

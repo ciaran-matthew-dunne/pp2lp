@@ -1,0 +1,14 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x: u)] &
+ [IMP4] &
+ [AR10(x: t)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(x: s and x: t and x: u => x: s and (x: t and x: u)))

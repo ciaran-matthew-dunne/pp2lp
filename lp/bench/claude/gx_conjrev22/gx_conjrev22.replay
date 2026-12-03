@@ -1,0 +1,107 @@
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 and a18 and a19 and a20 and a21 and a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 and a18 and a19 and a20 and a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 and a18 and a19 and a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 and a18 and a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 and a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 and a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 and a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 and a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 and a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 and a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 and a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 and a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))>
+[AND3] <a1 and a2 and a3 and a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))>
+[AND3] <a1 and a2 and a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))))>
+[AND3] <a1 and a2 => (a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))))>
+[IMP4] <a1 => (a2 => (a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))))))>
+[AR10(a2)] <a2 => (a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))))>
+[IMP4] <a2 => (a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))))>
+[AR10(a3)] <a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))))>
+[IMP4] <a3 => (a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))))>
+[AR10(a4)] <a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))>
+[IMP4] <a4 => (a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))))>
+[AR10(a5)] <a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))>
+[IMP4] <a5 => (a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))))>
+[AR10(a6)] <a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))>
+[IMP4] <a6 => (a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))))>
+[AR10(a7)] <a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))>
+[IMP4] <a7 => (a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))))>
+[AR10(a8)] <a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))>
+[IMP4] <a8 => (a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))))>
+[AR10(a9)] <a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))>
+[IMP4] <a9 => (a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))))>
+[AR10(a10)] <a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))>
+[IMP4] <a10 => (a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))))>
+[AR10(a11)] <a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))>
+[IMP4] <a11 => (a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))))>
+[AR10(a12)] <a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))>
+[IMP4] <a12 => (a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))))>
+[AR10(a13)] <a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))>
+[IMP4] <a13 => (a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))))>
+[AR10(a14)] <a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))>
+[IMP4] <a14 => (a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))))>
+[AR10(a15)] <a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))>
+[IMP4] <a15 => (a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))))>
+[AR10(a16)] <a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))>
+[IMP4] <a16 => (a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))))>
+[AR10(a17)] <a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))>
+[IMP4] <a17 => (a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))))>
+[AR10(a18)] <a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))>
+[IMP4] <a18 => (a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))))>
+[AR10(a19)] <a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))>
+[IMP4] <a19 => (a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)))>
+[AR10(a20)] <a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))>
+[IMP4] <a20 => (a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1))>
+[AR10(a21)] <a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)>
+[IMP4] <a21 => (a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1)>
+[AR10(a22)] <a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1>
+[IMP4] <a22 => a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2 and a1>
+[AXM3] <a1>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3 and a2>
+[AXM3] <a2>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4 and a3>
+[AXM3] <a3>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5 and a4>
+[AXM3] <a4>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6 and a5>
+[AXM3] <a5>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7 and a6>
+[AXM3] <a6>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8 and a7>
+[AXM3] <a7>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9 and a8>
+[AXM3] <a8>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10 and a9>
+[AXM3] <a9>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11 and a10>
+[AXM3] <a10>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12 and a11>
+[AXM3] <a11>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13 and a12>
+[AXM3] <a12>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14 and a13>
+[AXM3] <a13>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15 and a14>
+[AXM3] <a14>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16 and a15>
+[AXM3] <a15>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17 and a16>
+[AXM3] <a16>
+[AND4] <a22 and a21 and a20 and a19 and a18 and a17>
+[AXM3] <a17>
+[AND4] <a22 and a21 and a20 and a19 and a18>
+[AXM3] <a18>
+[AND4] <a22 and a21 and a20 and a19>
+[AXM3] <a19>
+[AND4] <a22 and a21 and a20>
+[AXM3] <a20>
+[AND4] <a22 and a21>
+[AXM3] <a21>
+[AXM3] <a22>

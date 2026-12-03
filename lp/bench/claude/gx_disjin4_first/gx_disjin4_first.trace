@@ -1,0 +1,6 @@
+﻿ [AXM2] &
+ [OR1] &
+ [OR1] &
+ [OR4] &
+ [IMP4] &
+  (a1 => a1 or a2 or a3 or a4)

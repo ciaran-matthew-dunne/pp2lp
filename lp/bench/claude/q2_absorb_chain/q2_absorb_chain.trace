@@ -1,0 +1,2 @@
+﻿ [AXM8] &
+  (a and (a or b) and (a or c) => a)

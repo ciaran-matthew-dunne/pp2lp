@@ -1,0 +1,21 @@
+[ALL8(1)] <!a.#x.#y.(a = x and x = y)>
+[XST4] <#x.#y.(a = x and x = y)>
+[STOP_1] <not(a = y)>
+[IMP4_1] <a = x => not(a = y)>
+[OPR2_1(1)] <a = x => not(x = y)>
+[AND2_1] <not(a = x and x = y)>
+[XST8(1)] <#(x,y).(a = x and x = y)>
+[FIN(a = x => not(a = y))] <FIN(a = x => not(a = y) | (Hyp |- #(x,y).(a = x and x = y)) | (Hyp |- !(x,y).(a = x => not(a = y)) => FAUX) | 4)>
+[STOP_1] <not(x = y)>
+[IMP4_1] <a = x => not(x = y)>
+[OPR1_1(1)] <a = x => not(a = y)>
+[ALL7(1)] <!(x,y).(a = x => not(a = y)) => FAUX>
+[FIN(a = x => not(x = y))] <FIN(a = x => not(x = y) | (Hyp |- !(x,y).(a = x => not(a = y)) => FAUX) | (Hyp |- forall(x,y).(a = x => not(x = y)) => FAUX) | 5)>
+[NRM12] <forall(x,y).(a = x => not(x = y)) => FAUX>
+[NRM20] <forall2(x,y).not(a = x and x = y) => FAUX>
+[NRM24] <forall2(y).not(a = y) => FAUX>
+[NRM23(1)] <forall2(y).not(VRAI and a = y) => FAUX>
+[STOP_NORM] <not(VRAI) => FAUX>
+[NRM] <forall(x,y).(a = x => not(x = y)) => FAUX>
+[FIN(not(VRAI) => FAUX)] <FIN(not(VRAI) => FAUX | (Hyp |- forall(x,y).(a = x => not(x = y)) => FAUX) | (Hyp |- not(VRAI) => FAUX) | 6)>
+[VR1] <not(VRAI) => FAUX>

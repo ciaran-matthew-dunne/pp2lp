@@ -1,0 +1,23 @@
+[AND3] <!(x$3).(x$3: s => x$3: t) and #(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX))>
+[STOP_1] <x$3: t>
+[IMP4_1] <x$3: s => x$3: t>
+[ALL7(1)] <!(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))>
+[FIN(x$3: s => x$3: t)] <FIN(x$3: s => x$3: t | (Hyp |- !(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))) | (Hyp |- forall(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))) | 3)>
+[NRM13] <forall(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))>
+[STOP_NORM] <forall2(x$3).not(x$3: s and not(x$3: t)) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))>
+[NRM] <forall(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))>
+[FIN(forall2(x$3).not(x$3: s and not(x$3: t)) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX))))] <FIN(forall2(x$3).not(x$3: s and not(x$3: t)) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX))) | (Hyp |- forall(x$3).(x$3: s => x$3: t) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))) | (Hyp |- forall2(x$3).not(x$3: s and not(x$3: t)) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))) | 4)>
+[ALL9] <forall2(x$3).not(x$3: s and not(x$3: t)) => (#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX)))>
+[XST7(2)] <#(x$2).(x$2: s) => not(!(x$4).(x$4: s => FAUX))>
+[ALL8(3)] <!(x$2).(x$2: s => not(!(x$4).(x$4: s => FAUX)))>
+[IMP4] <x$2: s => not(!(x$4).(x$4: s => FAUX))>
+[ALL6] <not(!(x$4).(x$4: s => FAUX))>
+[STOP_1] <FAUX>
+[IMP4_1] <x$4: s => FAUX>
+[ALL7(3)] <!(x$4).(x$4: s => FAUX) => FAUX>
+[FIN(x$4: s => FAUX)] <FIN(x$4: s => FAUX | (Hyp,!(x$3).not(x$3: s and not(x$3: t)),(x$2: s) |- !(x$4).(x$4: s => FAUX) => FAUX) | (Hyp,!(x$3).not(x$3: s and not(x$3: t)),(x$2: s) |- forall(x$4).(x$4: s => FAUX) => FAUX) | 10)>
+[NRM11] <forall(x$4).(x$4: s => FAUX) => FAUX>
+[NRM19] <forall2(x$4).not(VRAI and x$4: s) => FAUX>
+[NRM] <forall(x$4).(x$4: s => FAUX) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,!(x$3).not(x$3: s and not(x$3: t)),(x$2: s) |- forall(x$4).(x$4: s => FAUX) => FAUX) | (Hyp,!(x$3).not(x$3: s and not(x$3: t)),(x$2: s) |- VRAI) | 11)>
+[VR4] <VRAI>

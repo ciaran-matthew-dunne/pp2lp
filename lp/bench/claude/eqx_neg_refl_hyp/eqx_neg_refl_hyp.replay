@@ -1,0 +1,2 @@
+[ALL8(1)] <!(x,a).(not(x = x) => a: s)>
+[EVR1] <not(x = x) => a: s>

@@ -1,0 +1,207 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: g and x$13,x$11: g and not(x$12 = x$11)) | f(a),g(f(a)),x$15 | FAUX)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: g and x$13,x$11: g and not(x$12 = x$11)) | f(a),g(f(a)),x$15 | FAUX)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: g and x$13,x$11: g and not(x$12 = x$11)) | f(a),x$16,g(f(a)) | x$16 = g(f(a)))] &
+ [INS] &
+ [EGALITE] &
+ [EIMP52] &
+ [FIN_INS(x$8 = f(a))] &
+ [IMP4] &
+ [FIN_INS(x$15: u)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$15).not(f(a),x$15: g)))] &
+ [IMP4] &
+ [FIN_INS(x$8,g(x$8): g)] &
+ [IMP4] &
+ [FIN_INS(f(a),g(f(a)): g)] &
+ [INST_FINAL(!(x$22,x$23).not(x$22,x$23: g and not(x$22,g(x$22): g)) | f(a),x$15 | f(a),g(f(a)): g)] &
+ [INST_FINAL(!(x$22,x$23).not(x$22,x$23: g and not(x$22,g(x$22): g)) | x$8,x$15 | x$8,g(x$8): g)] &
+ [INST_FINAL(!(x$14).not(x$14: t and !(x$15).not(VRAI and x$14,x$15: g)) | f(a) | not(!(x$15).not(f(a),x$15: g)))] &
+ [INST_FINAL(!(x$10,x$9).not(x$10,x$9: g and not(x$9: u)) | f(a),x$15 | x$15: u)] &
+ [INST_FINAL(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,x$8,f(a) | x$8 = f(a))] &
+ [INSTANCIATION(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,x$8,f(a) | x$8 = f(a))] &
+ [INSTANCIATION(!(x$10,x$9).not(x$10,x$9: g and not(x$9: u)) | f(a),x$15 | x$15: u)] &
+ [INSTANCIATION(!(x$14).not(x$14: t and !(x$15).not(VRAI and x$14,x$15: g)) | f(a) | not(!(x$15).not(f(a),x$15: g)))] &
+ [INSTANCIATION(!(x$22,x$23).not(x$22,x$23: g and not(x$22,g(x$22): g)) | x$8,x$15 | x$8,g(x$8): g)] &
+ [INSTANCIATION(!(x$22,x$23).not(x$22,x$23: g and not(x$22,g(x$22): g)) | f(a),x$15 | f(a),g(f(a)): g)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f(a),x$15: g)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(f(a): t)] &
+ [IMP4] &
+ [FIN_INS(f(a) = x$8)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$15).not(x$8,x$15: g)))] &
+ [INST_FINAL(!(x$14).not(x$14: t and !(x$15).not(VRAI and x$14,x$15: g)) | x$8 | not(!(x$15).not(x$8,x$15: g)))] &
+ [INST_FINAL(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,f(a),x$8 | f(a) = x$8)] &
+ [INST_FINAL(!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) | a,f(a) | f(a): t)] &
+ [INSTANCIATION(!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) | a,f(a) | f(a): t)] &
+ [INSTANCIATION(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,f(a),x$8 | f(a) = x$8)] &
+ [INSTANCIATION(!(x$14).not(x$14: t and !(x$15).not(VRAI and x$14,x$15: g)) | x$8 | not(!(x$15).not(x$8,x$15: g)))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(x$8: t)] &
+ [IMP4] &
+ [FIN_INS(a,f(a): f)] &
+ [INST_FINAL(!(x$20,x$21).not(x$20,x$21: f and not(x$20,f(x$20): f)) | a,x$8 | a,f(a): f)] &
+ [INST_FINAL(!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) | a,x$8 | x$8: t)] &
+ [INSTANCIATION(!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) | a,x$8 | x$8: t)] &
+ [INSTANCIATION(!(x$20,x$21).not(x$20,x$21: f and not(x$20,f(x$20): f)) | a,x$8 | a,f(a): f)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$8).not(a,x$8: f)))] &
+ [INST_FINAL(!(x$7).not(x$7: s and !(x$8).not(VRAI and x$7,x$8: f)) | a | not(!(x$8).not(a,x$8: f)))] &
+ [INSTANCIATION(!(x$7).not(x$7: s and !(x$8).not(VRAI and x$7,x$8: f)) | a | not(!(x$8).not(a,x$8: f)))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$22,x$23).not(x$22,x$23: g and not(x$22,g(x$22): g)) => g(f(a)): u)] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$23).(x$22,x$23: g => x$22,g(x$22): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$20,x$21).not(x$20,x$21: f and not(x$20,f(x$20): f)) => (!(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$21).(x$20,x$21: f => x$20,f(x$20): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x$14).not(x$14: t and !(x$15).not(VRAI and x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u)))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$14: t => (!(x$15).not(VRAI and x$14,x$15: g) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$15).not(VRAI and x$14,x$15: g) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$13,x$12,x$11).not(x$13,x$12: g and x$13,x$11: g and not(x$12 = x$11)) => (!(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$13,x$12: g => (x$13,x$11: g => x$12 = x$11))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$13,x$11: g)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$10,x$9).not(x$10,x$9: g and not(x$10: t)) => (!(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) => (!(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$10,x$9).not(x$10,x$9: g and not(x$9: u)) => (forall(x$10,x$9).(x$10,x$9: g => x$10: t) => (!(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) => (!(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$10,x$9: g => x$9: u and x$10: t)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(x$7).not(x$7: s and !(x$8).not(VRAI and x$7,x$8: f)) => (!(x$10,x$9).(x$10,x$9: g => x$10: t and x$9: u) and !(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) and !(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$7: s => (!(x$8).not(VRAI and x$7,x$8: f) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$8).not(VRAI and x$7,x$8: f) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (!(x$7).(x$7: s => #(x$8).(x$7,x$8: f)) => (!(x$10,x$9).(x$10,x$9: g => x$10: t and x$9: u) and !(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) and !(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$6,x$4: f)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (!(x$7).(x$7: s => #(x$8).(x$7,x$8: f)) => (!(x$10,x$9).(x$10,x$9: g => x$10: t and x$9: u) and !(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) and !(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (!(x$7).(x$7: s => #(x$8).(x$7,x$8: f)) => (!(x$10,x$9).(x$10,x$9: g => x$10: t and x$9: u) and !(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) and !(x$14).(x$14: t => #(x$15).(x$14,x$15: g)) => (a: s => (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g) => g(f(a)): u)))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$3,x$2: f => x$2: t and x$3: s)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) and !(x$7).(x$7: s => #(x$8).(x$7,x$8: f)) and (!(x$10,x$9).(x$10,x$9: g => x$10: t and x$9: u) and !(x$13,x$12,x$11).(x$13,x$12: g and x$13,x$11: g => x$12 = x$11) and !(x$14).(x$14: t => #(x$15).(x$14,x$15: g))) and a: s and (!(x$20).(#(x$21).(x$20,x$21: f) => x$20,f(x$20): f) and !(x$22).(#(x$23).(x$22,x$23: g) => x$22,g(x$22): g)) => g(f(a)): u))

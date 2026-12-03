@@ -1,0 +1,10 @@
+﻿ [AXM1] &
+ [NOT1] &
+ [AXM7] &
+ [IMP3] &
+ [IMP4] &
+ [AXM4] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+  ((a => b) and (not(a) => b) => b)

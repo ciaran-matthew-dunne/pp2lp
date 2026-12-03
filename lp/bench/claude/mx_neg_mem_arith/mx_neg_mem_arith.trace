@@ -1,0 +1,22 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x<=0 and x: s) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x<=0 and x: s) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(1-a | a)] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x<=0 and x: s) => (a: s => 1-a<=0))] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x<=0 => not(x: s))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!x.(x<=0 => not(x: s)) and a: s => 1-a<=0))

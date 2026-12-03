@@ -1,0 +1,4 @@
+[ALL8(1)] <!(x,a).(x = x => a: s => a: s)>
+[IMP3] <x = x => a: s => a: s>
+[AXM7] <a: s => a: s>
+[EVR1] <not(x = x) => a: s>

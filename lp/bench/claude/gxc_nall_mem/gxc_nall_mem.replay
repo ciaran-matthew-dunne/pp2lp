@@ -1,0 +1,17 @@
+[ALL6] <not(!x.(x: s and not(x: s)))>
+[STOP_1] <not(x: s)>
+[STOP_1] <x: s>
+[AND4_1] <x: s and not(x: s)>
+[ALL7(1)] <!x.(x: s and not(x: s)) => FAUX>
+[FIN(not(x: s) and x: s)] <FIN(not(x: s) and x: s | (Hyp |- !x.(x: s and not(x: s)) => FAUX) | (Hyp |- forall(x).(not(x: s) and x: s) => FAUX) | 3)>
+[NRM7] <forall(x).(not(x: s) and x: s) => FAUX>
+[NRM14] <forall(x).not(x: s) => (forall(x).(x: s) => FAUX)>
+[STOP_NORM] <forall2(x).not(VRAI and x: s) => (forall(x).(x: s) => FAUX)>
+[NRM] <forall(x).(not(x: s) and x: s) => FAUX>
+[FIN(forall2(x).not(VRAI and x: s) => (forall(x).(x: s) => FAUX))] <FIN(forall2(x).not(VRAI and x: s) => (forall(x).(x: s) => FAUX) | (Hyp |- forall(x).(not(x: s) and x: s) => FAUX) | (Hyp |- forall2(x).not(VRAI and x: s) => (forall(x).(x: s) => FAUX)) | 4)>
+[ALL9] <forall2(x).not(VRAI and x: s) => (forall(x).(x: s) => FAUX)>
+[NRM15] <forall(x).(x: s) => FAUX>
+[NRM17] <forall2(x).not(VRAI and not(x: s)) => FAUX>
+[NRM] <forall(x).(x: s) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,!x.not(VRAI and x: s) |- forall(x).(x: s) => FAUX) | (Hyp,!x.not(VRAI and x: s) |- VRAI) | 6)>
+[VR4] <VRAI>

@@ -1,0 +1,5 @@
+[ALL5(2)] <not(!x.(x: s)) => p or not(p)>
+[ALL8(1)] <!x.(not(x: s) => p or not(p))>
+[IMP4] <not(x: s) => p or not(p)>
+[OR4] <p or not(p)>
+[AXM7] <not(p) => not(p)>

@@ -1,0 +1,16 @@
+﻿ [AXM9] &
+ [STOP] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(y$0).not(VRAI and not(y$0: s)) => !y.(y: s))] &
+ [STOP_NORM] &
+ [NRM26] &
+ [NRM26] &
+ [NRM15] &
+ [NRM] &
+ [FIN(y$0: s)] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [ALL3] &
+  (!x.!(y$0).!z.(y$0: s) => !y.(y: s))

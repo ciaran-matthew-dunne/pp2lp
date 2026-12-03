@@ -1,0 +1,42 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x,x$3).not(x,x$3: f and f(x) = f(a)) | a,x$2 | FAUX)] &
+ [INSTANCIATION(!(x,x$3).not(x,x$3: f and f(x) = f(a)) | a,x$2 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x,x$3).not(x,x$3: f and f(x) = f(a)) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x,x$3: f => not(f(x) = f(a)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL3] &
+ [FIN(!(x$3).(x,x$3: f => not(f(x) = f(a))))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND2_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => #x.(#(x$3).(x,x$3: f) and f(x) = f(a)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [OPR2(2)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(#(x$2).(a,x$2: f) and f(a) = b and !(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => #x.(#(x$3).(x,x$3: f) and f(x) = b)))

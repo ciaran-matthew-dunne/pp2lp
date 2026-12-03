@@ -1,0 +1,2 @@
+[ALL8(1)] <!(x,y).(x,y: r or x,y: q => x,y: r or x,y: q)>
+[AXM7] <x,y: r or x,y: q => x,y: r or x,y: q>

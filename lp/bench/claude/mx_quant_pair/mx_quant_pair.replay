@@ -1,0 +1,30 @@
+[ALL8(1)] <!a.(!x.(x: s => x,f(x): r) and a: s and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)>
+[AND3] <!x.(x: s => x,f(x): r) and a: s and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r>
+[AND3] <!x.(x: s => x,f(x): r) and a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)>
+[STOP_1] <x,f(x): r>
+[IMP4_1] <x: s => x,f(x): r>
+[ALL7(1)] <!x.(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))>
+[FIN(x: s => x,f(x): r)] <FIN(x: s => x,f(x): r | (Hyp |- !x.(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))) | (Hyp |- forall(x).(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))) | 5)>
+[NRM13] <forall(x).(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))>
+[STOP_NORM] <forall2(x).not(x: s and not(x,f(x): r)) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))>
+[NRM] <forall(x).(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))>
+[FIN(forall2(x).not(x: s and not(x,f(x): r)) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)))] <FIN(forall2(x).not(x: s and not(x,f(x): r)) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)) | (Hyp |- forall(x).(x: s => x,f(x): r) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))) | (Hyp |- forall2(x).not(x: s and not(x,f(x): r)) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))) | 6)>
+[ALL9] <forall2(x).not(x: s and not(x,f(x): r)) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r))>
+[AR10(a: s)] <a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)>
+[IMP4] <a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r)>
+[STOP_1] <x$4,f(x$4): f>
+[IMP4_1] <x$4,x$5: f => x$4,f(x$4): f>
+[ALL8_1(3)] <!(x$5).(x$4,x$5: f => x$4,f(x$4): f)>
+[XST7_1(2)] <#(x$5).(x$4,x$5: f) => x$4,f(x$4): f>
+[ALL7(3)] <!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r>
+[FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] <FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f) | (Hyp,!x.not(x: s and not(x,f(x): r)),(a: s) |- !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a,f(a): r) | (Hyp,!x.not(x: s and not(x,f(x): r)),(a: s) |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => a,f(a): r) | 10)>
+[NRM8(2)] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => a,f(a): r>
+[NRM13] <forall(x$4,x$5).(x$4,x$5: f => x$4,f(x$4): f) => a,f(a): r>
+[STOP_NORM] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a,f(a): r>
+[NRM] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => a,f(a): r>
+[FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a,f(a): r)] <FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a,f(a): r | (Hyp,!x.not(x: s and not(x,f(x): r)),(a: s) |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => a,f(a): r) | (Hyp,!x.not(x: s and not(x,f(x): r)),(a: s) |- forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a,f(a): r) | 11)>
+[ALL9] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a,f(a): r>
+[STOP] <a,f(a): r>
+[IMP4] <not(a,f(a): r) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

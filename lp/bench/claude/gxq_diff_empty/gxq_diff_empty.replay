@@ -1,0 +1,12 @@
+[AND4] <!(x$2).(x$2: s and not(FAUX) => x$2: s) and !(x$3).(x$3: s => x$3: s and not(FAUX)) and _eql_set(s,s-{})>
+[STOP] <_eql_set(s,s-{})>
+[EQS2] <not(_eql_set(s,s-{})) => FAUX>
+[AXM7] <FAUX => FAUX>
+[AND4] <!(x$2).(x$2: s and not(FAUX) => x$2: s) and !(x$3).(x$3: s => x$3: s and not(FAUX))>
+[ALL8(1)] <!(x$3).(x$3: s => x$3: s and not(FAUX))>
+[IMP4] <x$3: s => x$3: s and not(FAUX)>
+[AND4] <x$3: s and not(FAUX)>
+[FX2] <not(FAUX)>
+[AXM3] <x$3: s>
+[ALL8(1)] <!(x$2).(x$2: s and not(FAUX) => x$2: s)>
+[AXM8] <x$2: s and not(FAUX) => x$2: s>

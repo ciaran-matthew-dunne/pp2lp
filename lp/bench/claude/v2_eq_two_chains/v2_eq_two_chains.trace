@@ -1,0 +1,12 @@
+﻿ [EVR4] &
+ [EVR4] &
+ [AND4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,w,v,u).(a = b and b = c and w = v and v = u => a = c and w = u))

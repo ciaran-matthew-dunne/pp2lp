@@ -1,0 +1,26 @@
+[ALL8(1)] <!x.(x: s and !(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x)>
+[AND3] <x: s and !(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x>
+[IMP4] <x: s => (!(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x)>
+[STOP_1] <(%y.(y: s | y))(x$4) = x$4>
+[AXM3_1] <x$4: s>
+[AND4_1] <x$4: s and (%y.(y: s | y))(x$4) = x$4>
+[IMP4_1] <x$5 = x$4 => x$4: s and (%y.(y: s | y))(x$4) = x$4>
+[AR10_1(x$5 = x$4)] <x$5 = x$4 => x$4: s and (%y.(y: s | y))(x$4) = x$4>
+[IMP4_1] <x$4: s => (x$5 = x$4 => x$4: s and (%y.(y: s | y))(x$4) = x$4)>
+[AND3_1] <x$4: s and x$5 = x$4 => x$4: s and (%y.(y: s | y))(x$4) = x$4>
+[ALL8_1(3)] <!(x$5).(x$4: s and x$5 = x$4 => x$4: s and (%y.(y: s | y))(x$4) = x$4)>
+[XST7_1(2)] <#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4>
+[ALL7(3)] <!(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x>
+[FIN(!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)))] <FIN(!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) | (Hyp,(x: s) |- !(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x) | (Hyp,(x: s) |- forall(x$4).!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x) | 5)>
+[NRM8(2)] <forall(x$4).!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[NRM5] <forall(x$4,x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[NRM13] <forall(x$4,x$5).(x$4: s and x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x>
+[NRM20] <forall2(x$4,x$5).not(x$4: s and x$5 = x$4 and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[STOP_NORM] <forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[NRM] <forall(x$4).!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[FIN(forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x)] <FIN(forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x | (Hyp,(x: s) |- forall(x$4).!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x) | (Hyp,(x: s) |- forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x) | 6)>
+[ALL9] <forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x>
+[STOP] <(%y.(y: s | y))(x) = x>
+[IMP4] <not((%y.(y: s | y))(x) = x) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

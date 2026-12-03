@@ -1,0 +1,25 @@
+[STOP_1] <x$0: b>
+[STOP_1] <x$0: a>
+[AND4_1] <x$0: a and x$0: b>
+[IMP4_1] <x$0: s => x$0: a and x$0: b>
+[ALL7(1)] <!(x$0).(x$0: s => x$0: a and x$0: b) => !x.(x: s => x: a or x: c)>
+[FIN(x$0: s => x$0: b and x$0: a)] <FIN(x$0: s => x$0: b and x$0: a | (Hyp |- !(x$0).(x$0: s => x$0: a and x$0: b) => !x.(x: s => x: a or x: c)) | (Hyp |- forall(x$0).(x$0: s => x$0: b and x$0: a) => !x.(x: s => x: a or x: c)) | 2)>
+[NRM6] <forall(x$0).(x$0: s => x$0: b and x$0: a) => !x.(x: s => x: a or x: c)>
+[NRM13] <forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c))>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c))>
+[NRM] <forall(x$0).(x$0: s => x$0: b and x$0: a) => !x.(x: s => x: a or x: c)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c)))] <FIN(forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c)) | (Hyp |- forall(x$0).(x$0: s => x$0: b and x$0: a) => !x.(x: s => x: a or x: c)) | (Hyp |- forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c))) | 3)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c))>
+[NRM13] <forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c)>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: a or x: c)>
+[NRM] <forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: a or x: c))] <FIN(forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: a or x: c) | (Hyp,!(x$0).not(x$0: s and not(x$0: b)) |- forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: a or x: c)) | (Hyp,!(x$0).not(x$0: s and not(x$0: b)) |- forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: a or x: c)) | 5)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: a or x: c)>
+[ALL8(3)] <!x.(x: s => x: a or x: c)>
+[IMP4] <x: s => x: a or x: c>
+[OR4] <x: a or x: c>
+[IMP4] <not(x: a) => x: c>
+[STOP] <x: c>
+[IMP4] <not(x: c) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

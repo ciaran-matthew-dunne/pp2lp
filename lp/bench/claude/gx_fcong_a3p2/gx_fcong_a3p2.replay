@@ -1,0 +1,16 @@
+[ALL8(1)] <!(x,y,z1,z3).(x = y and !(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,x,z3) = f(z1,y,z3))>
+[AND3] <x = y and !(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,x,z3) = f(z1,y,z3)>
+[OPR1(1)] <x = y => (!(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,x,z3) = f(z1,y,z3))>
+[STOP_1] <x$8,x$7,x$6,f(x$8,x$7,x$6): f>
+[IMP4_1] <x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f>
+[ALL8_1(1)] <!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f)>
+[XST7_1(2)] <#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f>
+[ALL7(1)] <!(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)>
+[FIN(!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f))] <FIN(!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) | (Hyp |- !(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)) | (Hyp |- forall(x$8,x$7,x$6).!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)) | 5)>
+[NRM8(2)] <forall(x$8,x$7,x$6).!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)>
+[NRM13] <forall(x$8,x$7,x$6,x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)>
+[STOP_NORM] <forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,y,z3) = f(z1,y,z3)>
+[NRM] <forall(x$8,x$7,x$6).!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)>
+[FIN(forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,y,z3) = f(z1,y,z3))] <FIN(forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,y,z3) = f(z1,y,z3) | (Hyp |- forall(x$8,x$7,x$6).!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,y,z3) = f(z1,y,z3)) | (Hyp |- forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,y,z3) = f(z1,y,z3)) | 6)>
+[ALL9] <forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,y,z3) = f(z1,y,z3)>
+[EVR4] <f(z1,y,z3) = f(z1,y,z3)>

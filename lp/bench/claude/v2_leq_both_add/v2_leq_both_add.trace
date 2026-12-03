@@ -1,0 +1,11 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(x-y+w-z | 1-x+y-w+z)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(w-z)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,w,z).(x-y<=0 and w-z<=0 => x-y+w-z<=0))

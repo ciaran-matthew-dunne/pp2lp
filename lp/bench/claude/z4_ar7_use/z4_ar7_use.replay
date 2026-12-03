@@ -1,0 +1,12 @@
+[ALL8(1)] <!(y,x).(y-x<=0 and -y+x<=0 and x: s => y: s)>
+[AND3] <y-x<=0 and -y+x<=0 and x: s => y: s>
+[AND3] <y-x<=0 and -y+x<=0 => (x: s => y: s)>
+[IMP4] <y-x<=0 => (-y+x<=0 => (x: s => y: s))>
+[AR9(-y+x)] < -y+x<=0 => (x: s => y: s)>
+[AR8] < -y+x<=0 => (x: s => y: s)>
+[IMP4] <x = y => (-y+x<=0 => (x: s => y: s))>
+[AR12] < -y+x<=0 => (x: s => y: s)>
+[AR10(x: s)] <x: s => y: s>
+[IMP4] <x: s => y: s>
+[STOP] <y: s>
+[ECTR4] <not(y: s) => FAUX>

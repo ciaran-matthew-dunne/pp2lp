@@ -1,0 +1,6 @@
+﻿ [AXM7] &
+ [AXM1] &
+ [OR3] &
+ [IMP4] &
+ [AND3] &
+  (not(b) and (a or b) => a)

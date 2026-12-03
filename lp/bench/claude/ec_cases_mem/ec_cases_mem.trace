@@ -1,0 +1,11 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [OPR1(1)] &
+ [AXM7] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OR3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,b).(x = a or x = b and a: s and b: s => x: s))

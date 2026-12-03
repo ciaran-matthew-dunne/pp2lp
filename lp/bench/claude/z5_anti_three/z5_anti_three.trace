@@ -1,0 +1,19 @@
+﻿ [EVR4] &
+ [IMP5(1)] &
+ [AR3(x-y | 1-x+y)] &
+ [AR4] &
+ [AR3(-x+y | 1+x-y)] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [AR3(x-y | 1-x+y)] &
+ [EVR4] &
+ [IMP4] &
+ [AR3(x-y | 1-x+y)] &
+ [AXM2] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [IMP3] &
+ [ALL8(1)] &
+  (!(x,y,z).(x-y<=0 => -x+y<=0 => x-y<=0 and -x+y<=0 or z = z))

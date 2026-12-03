@@ -1,0 +1,2 @@
+[OR4] <TRUE = TRUE or TRUE = FALSE>
+[EVR1] <not(TRUE = TRUE) => TRUE = FALSE>

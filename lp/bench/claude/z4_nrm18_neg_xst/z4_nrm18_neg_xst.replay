@@ -1,0 +1,12 @@
+[STOP_1] <x: s>
+[ALL7(1)] <!x.(x: s) => not(#y.not(y: s))>
+[FIN(x: s)] <FIN(x: s | (Hyp |- !x.(x: s) => not(#y.not(y: s))) | (Hyp |- forall(x).(x: s) => not(#y.not(y: s))) | 2)>
+[NRM15] <forall(x).(x: s) => not(#y.not(y: s))>
+[STOP_NORM] <forall2(x).not(VRAI and not(x: s)) => not(#y.not(y: s))>
+[NRM] <forall(x).(x: s) => not(#y.not(y: s))>
+[FIN(forall2(x).not(VRAI and not(x: s)) => not(#y.not(y: s)))] <FIN(forall2(x).not(VRAI and not(x: s)) => not(#y.not(y: s)) | (Hyp |- forall(x).(x: s) => not(#y.not(y: s))) | (Hyp |- forall2(x).not(VRAI and not(x: s)) => not(#y.not(y: s))) | 3)>
+[ALL9] <forall2(x).not(VRAI and not(x: s)) => not(#y.not(y: s))>
+[XST61] <not(#y.not(y: s))>
+[ALL8(3)] <!y.(y: s)>
+[STOP] <y: s>
+[AXM9] <not(y: s) => FAUX>

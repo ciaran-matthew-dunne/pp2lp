@@ -1,0 +1,4 @@
+[ALL8(1)] <!x.(-(-x) = x)>
+[STOP] < -(-x) = x>
+[AR10(not(x = x))] <not(-(-x) = x) => FAUX>
+[EVR1] <not(x = x) => FAUX>

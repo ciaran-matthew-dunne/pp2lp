@@ -1,0 +1,7 @@
+﻿ [ECTR1] &
+ [IMP4] &
+ [AR10(not(a: s))] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(b,a).(b: s and not(a: s) => (a = b => FAUX)))

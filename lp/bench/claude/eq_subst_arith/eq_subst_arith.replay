@@ -1,0 +1,12 @@
+[ALL8(1)] <!(x,y,z).(x-y<=0 and -x+y<=0 and x-z<=0 => y-z<=0)>
+[AND3] <x-y<=0 and -x+y<=0 and x-z<=0 => y-z<=0>
+[AND3] <x-y<=0 and -x+y<=0 => (x-z<=0 => y-z<=0)>
+[IMP4] <x-y<=0 => (-x+y<=0 => (x-z<=0 => y-z<=0))>
+[AR9(-x+y)] < -x+y<=0 => (x-z<=0 => y-z<=0)>
+[AR8] < -x+y<=0 => (x-z<=0 => y-z<=0)>
+[IMP4] <y = x => (-x+y<=0 => (x-z<=0 => y-z<=0))>
+[AR12] < -x+y<=0 => (x-z<=0 => y-z<=0)>
+[AR9(x-z)] <x-z<=0 => y-z<=0>
+[IMP4] <x-z<=0 => y-z<=0>
+[STOP] <y-z<=0>
+[ECTR3] <not(y-z<=0) => FAUX>

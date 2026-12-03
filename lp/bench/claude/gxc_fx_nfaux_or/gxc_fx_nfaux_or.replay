@@ -1,0 +1,3 @@
+[OR4] <not(FAUX) or p>
+[NOT1] <not(not(FAUX)) => p>
+[FX3] <FAUX => p>

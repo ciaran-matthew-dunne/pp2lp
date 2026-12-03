@@ -1,0 +1,24 @@
+[EQV4] <(a and b and c) <=> (a and (b and c))>
+[AND3] <a and b and c => a and (b and c)>
+[AND3] <a and b => (c => a and (b and c))>
+[IMP4] <a => (b => (c => a and (b and c)))>
+[AR10(b)] <b => (c => a and (b and c))>
+[IMP4] <b => (c => a and (b and c))>
+[AR10(c)] <c => a and (b and c)>
+[IMP4] <c => a and (b and c)>
+[AND4] <a and (b and c)>
+[AND4] <b and c>
+[AXM3] <c>
+[AXM3] <b>
+[AXM3] <a>
+[AND3] <a and (b and c) => a and b and c>
+[IMP4] <a => (b and c => a and b and c)>
+[AND3] <b and c => a and b and c>
+[IMP4] <b => (c => a and b and c)>
+[AR10(c)] <c => a and b and c>
+[IMP4] <c => a and b and c>
+[AND4] <a and b and c>
+[AXM3] <c>
+[AND4] <a and b>
+[AXM3] <b>
+[AXM3] <a>

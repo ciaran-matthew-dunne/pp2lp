@@ -1,0 +1,12 @@
+[AND3] <a1 and a2 and a3 => a3 and a2 and a1>
+[AND3] <a1 and a2 => (a3 => a3 and a2 and a1)>
+[IMP4] <a1 => (a2 => (a3 => a3 and a2 and a1))>
+[AR10(a2)] <a2 => (a3 => a3 and a2 and a1)>
+[IMP4] <a2 => (a3 => a3 and a2 and a1)>
+[AR10(a3)] <a3 => a3 and a2 and a1>
+[IMP4] <a3 => a3 and a2 and a1>
+[AND4] <a3 and a2 and a1>
+[AXM3] <a1>
+[AND4] <a3 and a2>
+[AXM3] <a2>
+[AXM3] <a3>

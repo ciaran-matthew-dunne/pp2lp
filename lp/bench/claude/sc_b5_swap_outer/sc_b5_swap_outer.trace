@@ -1,0 +1,27 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(v$0,z$0).not(v$0: a and not(z$0: e)) | v,z | FAUX)] &
+ [INSTANCIATION(!(v$0,z$0).not(v$0: a and not(z$0: e)) | v,z | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [ALL8(3)] &
+ [ALL4] &
+ [ALL9] &
+ [FIN(forall2(v$0,z$0).not(v$0: a and not(z$0: e)) => !z.!v.(v: a => z: e))] &
+ [STOP_NORM] &
+ [NRM26] &
+ [NRM26] &
+ [NRM26] &
+ [NRM13] &
+ [NRM] &
+ [FIN(v$0: a => z$0: e)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+  (!(v$0).!w.!x.!y.!(z$0).(v$0: a => z$0: e) => !z.!v.(v: a => z: e))

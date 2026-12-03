@@ -1,0 +1,18 @@
+[ALL8(1)] <!(x,y,z,w,v,r).(x-y<=0 and y-z<=0 and z-w<=0 and w-v<=0 and v-r<=0 => x-r<=0)>
+[AND3] <x-y<=0 and y-z<=0 and z-w<=0 and w-v<=0 and v-r<=0 => x-r<=0>
+[AND3] <x-y<=0 and y-z<=0 and z-w<=0 and w-v<=0 => (v-r<=0 => x-r<=0)>
+[AND3] <x-y<=0 and y-z<=0 and z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0))>
+[AND3] <x-y<=0 and y-z<=0 => (z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0)))>
+[IMP4] <x-y<=0 => (y-z<=0 => (z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0))))>
+[AR9(y-z)] <y-z<=0 => (z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0)))>
+[IMP4] <y-z<=0 => (z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0)))>
+[AR9(z-w)] <z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0))>
+[IMP4] <z-w<=0 => (w-v<=0 => (v-r<=0 => x-r<=0))>
+[AR9(w-v)] <w-v<=0 => (v-r<=0 => x-r<=0)>
+[IMP4] <w-v<=0 => (v-r<=0 => x-r<=0)>
+[AR9(v-r)] <v-r<=0 => x-r<=0>
+[IMP4] <v-r<=0 => x-r<=0>
+[STOP] <x-r<=0>
+[AR3(x-r | 1-x+r)] <not(x-r<=0) => FAUX>
+[IMP4] <1-x+r<=0 => FAUX>
+[ARITH] <FAUX>

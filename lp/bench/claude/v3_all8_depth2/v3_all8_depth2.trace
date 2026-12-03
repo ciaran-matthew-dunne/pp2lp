@@ -1,0 +1,28 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x,y).not(x: s and y: t and not(x,y: r)) | a,b | FAUX)] &
+ [INSTANCIATION(!(x,y).not(x: s and y: t and not(x,y: r)) | a,b | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(b: t)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x,y).not(x: s and y: t and not(x,y: r)) => (a: s => (b: t => a,b: r)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM9(2)] &
+ [NRM] &
+ [FIN(x: s => !y.(y: t => x,y: r))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!x.(x: s => !y.(y: t => x,y: r)) and a: s and b: t => a,b: r))

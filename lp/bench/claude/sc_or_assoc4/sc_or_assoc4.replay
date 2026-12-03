@@ -1,0 +1,17 @@
+[OR4] <a or b or c or d <=> a or (b or (c or d))>
+[OR1] <not(a or b or c or d <=> a) => b or (c or d)>
+[OR1] <not(a or b or c) => (not(d <=> a) => b or (c or d))>
+[OR1] <not(a or b) => (not(c) => (not(d <=> a) => b or (c or d)))>
+[IMP4] <not(a) => (not(b) => (not(c) => (not(d <=> a) => b or (c or d))))>
+[AR10(not(b))] <not(b) => (not(c) => (not(d <=> a) => b or (c or d)))>
+[IMP4] <not(b) => (not(c) => (not(d <=> a) => b or (c or d)))>
+[AR10(not(c))] <not(c) => (not(d <=> a) => b or (c or d))>
+[IMP4] <not(c) => (not(d <=> a) => b or (c or d))>
+[EQV1] <not(d <=> a) => b or (c or d)>
+[IMP4] <d => (not(a) => b or (c or d))>
+[IMP5(1)] <not(a) => b or (c or d)>
+[OR4] <b or (c or d)>
+[IMP5(1)] <not(b) => c or d>
+[OR4] <c or d>
+[AXM4] <not(c) => d>
+[AXM5] <not(d) => (a => b or (c or d))>

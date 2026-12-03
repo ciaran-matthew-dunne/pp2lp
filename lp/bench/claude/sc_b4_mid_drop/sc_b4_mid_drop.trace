@@ -1,0 +1,25 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(w$0,z$0).not(w$0: a and not(z$0: d)) | w,z | FAUX)] &
+ [INSTANCIATION(!(w$0,z$0).not(w$0: a and not(z$0: d)) | w,z | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [ALL8(3)] &
+ [ALL4] &
+ [ALL9] &
+ [FIN(forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d))] &
+ [STOP_NORM] &
+ [NRM26] &
+ [NRM26] &
+ [NRM13] &
+ [NRM] &
+ [FIN(w$0: a => z$0: d)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+  (!(w$0).!x.!y.!(z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d))

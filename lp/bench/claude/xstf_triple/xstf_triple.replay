@@ -1,0 +1,32 @@
+[ALL8(1)] <!(a,b,c).(a: s and b: t and c: u => #x.#y.#z.(x: s and y: t and z: u))>
+[AND3] <a: s and b: t and c: u => #x.#y.#z.(x: s and y: t and z: u)>
+[AND3] <a: s and b: t => (c: u => #x.#y.#z.(x: s and y: t and z: u))>
+[IMP4] <a: s => (b: t => (c: u => #x.#y.#z.(x: s and y: t and z: u)))>
+[AR10(b: t)] <b: t => (c: u => #x.#y.#z.(x: s and y: t and z: u))>
+[IMP4] <b: t => (c: u => #x.#y.#z.(x: s and y: t and z: u))>
+[AR10(c: u)] <c: u => #x.#y.#z.(x: s and y: t and z: u)>
+[IMP4] <c: u => #x.#y.#z.(x: s and y: t and z: u)>
+[XST4] <#x.#y.#z.(x: s and y: t and z: u)>
+[XST4] <#(x,y).#z.(x: s and y: t and z: u)>
+[STOP_1] <not(z: u)>
+[IMP4_1] <y: t => not(z: u)>
+[AR10_1(y: t)] <y: t => not(z: u)>
+[IMP4_1] <x: s => (y: t => not(z: u))>
+[AND3_1] <x: s and y: t => not(z: u)>
+[AND2_1] <not(x: s and y: t and z: u)>
+[XST8(3)] <#(x,y,z).(x: s and y: t and z: u)>
+[FIN(x: s => (y: t => not(z: u)))] <FIN(x: s => (y: t => not(z: u)) | (Hyp,(a: s),(b: t),(c: u) |- #(x,y,z).(x: s and y: t and z: u)) | (Hyp,(a: s),(b: t),(c: u) |- !(x,y,z).(x: s => (y: t => not(z: u))) => FAUX) | 12)>
+[STOP_1] <not(z: u)>
+[IMP4_1] <y: t => not(z: u)>
+[AR10_1(y: t)] <y: t => not(z: u)>
+[IMP4_1] <x: s => (y: t => not(z: u))>
+[ALL7(3)] <!(x,y,z).(x: s => (y: t => not(z: u))) => FAUX>
+[FIN(x: s => (y: t => not(z: u)))] <FIN(x: s => (y: t => not(z: u)) | (Hyp,(a: s),(b: t),(c: u) |- !(x,y,z).(x: s => (y: t => not(z: u))) => FAUX) | (Hyp,(a: s),(b: t),(c: u) |- forall(x,y,z).(x: s => (y: t => not(z: u))) => FAUX) | 13)>
+[NRM5] <forall(x,y,z).(x: s => (y: t => not(z: u))) => FAUX>
+[NRM12] <forall(x,y,z).(x: s and y: t => not(z: u)) => FAUX>
+[STOP_NORM] <forall2(x,y,z).not(x: s and y: t and z: u) => FAUX>
+[NRM] <forall(x,y,z).(x: s => (y: t => not(z: u))) => FAUX>
+[FIN(forall2(x,y,z).not(x: s and y: t and z: u) => FAUX)] <FIN(forall2(x,y,z).not(x: s and y: t and z: u) => FAUX | (Hyp,(a: s),(b: t),(c: u) |- forall(x,y,z).(x: s => (y: t => not(z: u))) => FAUX) | (Hyp,(a: s),(b: t),(c: u) |- forall2(x,y,z).not(x: s and y: t and z: u) => FAUX) | 14)>
+[ALL9] <forall2(x,y,z).not(x: s and y: t and z: u) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

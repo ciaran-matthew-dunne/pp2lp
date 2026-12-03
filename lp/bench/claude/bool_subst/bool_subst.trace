@@ -1,0 +1,6 @@
+﻿ [EVR4] &
+ [OPR2(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x = TRUE and x = y => y = TRUE))

@@ -1,0 +1,18 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(w: e)] &
+ [IMP4] &
+ [AR10(v: d)] &
+ [IMP4] &
+ [AR10(z: c)] &
+ [IMP4] &
+ [AR10(y: b)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z,v,w).(x: a and y: b and z: c and v: d and w: e => x: a and w: e))

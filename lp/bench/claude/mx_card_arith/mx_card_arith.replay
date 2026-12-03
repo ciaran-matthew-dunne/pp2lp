@@ -1,0 +1,8 @@
+[AND3] < -5+card(s)<=0 and 5-card(t)<=0 => card(s)-card(t)<=0>
+[IMP4] < -5+card(s)<=0 => (5-card(t)<=0 => card(s)-card(t)<=0)>
+[AR9(5-card(t))] <5-card(t)<=0 => card(s)-card(t)<=0>
+[IMP4] <5-card(t)<=0 => card(s)-card(t)<=0>
+[STOP] <card(s)-card(t)<=0>
+[AR3(card(s)-card(t) | 1-card(s)+card(t))] <not(card(s)-card(t)<=0) => FAUX>
+[IMP4] <1-card(s)+card(t)<=0 => FAUX>
+[ARITH] <FAUX>

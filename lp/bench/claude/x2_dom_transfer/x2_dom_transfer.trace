@@ -1,0 +1,36 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(y,x$3).not(y,x$3: f and not(y: s)) | x$0,x$2 | FAUX)] &
+ [INSTANCIATION(!(y,x$3).not(y,x$3: f and not(y: s)) | x$0,x$2 | FAUX)] &
+ [INSTANCIATION(!x.not(VRAI and x: s) | x$0 | not(x$0: s))] &
+ [INSTANCIATION(!x.not(VRAI and x: s) | x$2 | not(x$2: s))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x: s) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(y,x$3).not(y,x$3: f and not(y: s)) => #x.(x: s))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$3).(y,x$3: f => y: s))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [XST3] &
+ [AND3] &
+  (#(x$0).#(x$2).(x$0,x$2: f) and !y.(#(x$3).(y,x$3: f) => y: s) => #x.(x: s))

@@ -1,0 +1,23 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(y: t))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(y: t))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(z: u)] &
+ [IMP4] &
+ [AR10(y$0: t)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [XST3] &
+ [XST3] &
+  (#x.#(y$0).#z.(x: s and y$0: t and z: u) => #y.(y: t))

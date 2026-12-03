@@ -1,0 +1,2 @@
+[ALL8(1)] <!(a,c,b,d).(a = c and b = d => a = c)>
+[AXM8] <a = c and b = d => a = c>

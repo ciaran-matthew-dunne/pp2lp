@@ -1,0 +1,5 @@
+﻿ [EVR1] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a = b and not(b = a) => FAUX))

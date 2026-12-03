@@ -1,0 +1,17 @@
+[ALL8(1)] <!(a,b).(!x.(a: s and b: t) => a: s and b: t)>
+[STOP_1] <b: t>
+[STOP_1] <a: s>
+[AND4_1] <a: s and b: t>
+[ALL7(1)] <!x.(a: s and b: t) => a: s and b: t>
+[FIN(b: t and a: s)] <FIN(b: t and a: s | (Hyp |- !x.(a: s and b: t) => a: s and b: t) | (Hyp |- forall(x).(b: t and a: s) => a: s and b: t) | 3)>
+[NRM1] <forall(x).(b: t and a: s) => a: s and b: t>
+[STOP_NORM] <b: t and a: s => a: s and b: t>
+[NRM] <forall(x).(b: t and a: s) => a: s and b: t>
+[FIN(b: t and a: s => a: s and b: t)] <FIN(b: t and a: s => a: s and b: t | (Hyp |- forall(x).(b: t and a: s) => a: s and b: t) | (Hyp |- b: t and a: s => a: s and b: t) | 4)>
+[AND3] <b: t and a: s => a: s and b: t>
+[IMP4] <b: t => (a: s => a: s and b: t)>
+[AR10(a: s)] <a: s => a: s and b: t>
+[IMP4] <a: s => a: s and b: t>
+[AND4] <a: s and b: t>
+[AXM3] <b: t>
+[AXM3] <a: s>

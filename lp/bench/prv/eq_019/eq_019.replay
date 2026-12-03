@@ -1,0 +1,18 @@
+[ALL8(1)] <!(a,b).(1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE and delta_eb = TRUE and delta_eb = TRUE and delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)>
+[AND3] <1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE and delta_eb = TRUE and delta_eb = TRUE and delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0>
+[AND3] <1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE and delta_eb = TRUE and delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)>
+[AND3] <1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE and delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))>
+[AND3] <1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)))>
+[AND3] <1-a+b<=0 and -1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))))>
+[IMP4] <1-a+b<=0 => (-1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)))))>
+[AR9(-1+a-b)] < -1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))))>
+[AR7] < -1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))))>
+[IMP4] <b = -1+a => (-1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)))))>
+[AR12] < -1+a-b<=0 => (delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))))>
+[OPR1(2)] <delta_ea = TRUE => (delta_eb = TRUE => (delta_eb = TRUE => (delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0)))>
+[OPR1(2)] <delta_eb = TRUE => (delta_eb = TRUE => (TRUE = TRUE => 1-a+b<=0 and -1+a-b<=0))>
+[EVR3] <TRUE = TRUE => (TRUE = TRUE => 1-a+b<=0 and -1+a-b<=0)>
+[EVR3] <TRUE = TRUE => 1-a+b<=0 and -1+a-b<=0>
+[AND4] <1-a+b<=0 and -1+a-b<=0>
+[AXM3] < -1+a-b<=0>
+[AXM3] <1-a+b<=0>

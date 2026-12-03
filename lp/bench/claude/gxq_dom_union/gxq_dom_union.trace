@@ -1,0 +1,84 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$2,x$4: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [XST5] &
+ [OR4] &
+ [IMP4] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$2,x$5: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x$2,x$5: s))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$4).not(VRAI and x$2,x$4: r) => #(x$5).(x$2,x$5: s))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$2,x$4: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [XST5] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM7] &
+ [NRM] &
+ [FIN(not(x$6,x$9: r) and not(x$6,x$9: s))] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(3)] &
+ [FIN(not(x$6,x$9: s) and not(x$6,x$9: r))] &
+ [STOP_1] &
+ [STOP_1] &
+ [OR2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$9).not(VRAI and x$6,x$9: r) => (forall(x$9).not(x$6,x$9: s) => FAUX))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM7] &
+ [NRM] &
+ [FIN(not(x$6,x$9: r) and not(x$6,x$9: s))] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(3)] &
+ [FIN(not(x$6,x$9: s) and not(x$6,x$9: r))] &
+ [STOP_1] &
+ [STOP_1] &
+ [OR2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [OR3] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(#(x$3).(x$2,x$3: r or x$2,x$3: s) => #(x$4).(x$2,x$4: r) or #(x$5).(x$2,x$5: s)) and !(x$6).(#(x$7).(x$6,x$7: r) or #(x$8).(x$6,x$8: s) => #(x$9).(x$6,x$9: r or x$6,x$9: s)))

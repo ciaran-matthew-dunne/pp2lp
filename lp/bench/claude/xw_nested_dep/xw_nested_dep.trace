@@ -1,0 +1,39 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(y: t))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [AND4] &
+ [FIN((!y.not(y: t) => FAUX) and (!x.not(x: s) => FAUX))] &
+ [STOP_NORM] &
+ [NRM3] &
+ [NRM] &
+ [FIN(x: s => !y.not(y: t))] &
+ [STOP_1] &
+ [ALL8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x: s => !y.not(y: t))] &
+ [STOP_1] &
+ [ALL8_1(3)] &
+ [XST6_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(b: t)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a: s and b: t => #x.(x: s and #y.(y: t))))

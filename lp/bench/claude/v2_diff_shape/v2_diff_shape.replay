@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(x: s and not(x: t) => x: s and not(x: t))>
+[AXM7] <x: s and not(x: t) => x: s and not(x: t)>

@@ -1,0 +1,9 @@
+﻿ [ECTR2] &
+ [NOT1] &
+ [STOP] &
+ [IMP4] &
+ [AR10(not(y: s))] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x: s and not(y: s) => not(x = y)))

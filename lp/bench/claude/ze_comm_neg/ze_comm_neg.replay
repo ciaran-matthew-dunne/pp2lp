@@ -1,0 +1,3 @@
+[ALL8(1)] <!(x,y).(not(x = y) => not(y = x))>
+[IMP4] <not(x = y) => not(y = x)>
+[EAXM32] <not(y = x)>

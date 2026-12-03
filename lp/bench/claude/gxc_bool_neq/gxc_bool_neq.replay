@@ -1,0 +1,22 @@
+[ALL8(1)] <!(x,y).(x = TRUE or x = FALSE and (y = TRUE or y = FALSE) and not(x = y) and not(x = TRUE) => y = TRUE)>
+[AND3] <x = TRUE or x = FALSE and (y = TRUE or y = FALSE) and not(x = y) and not(x = TRUE) => y = TRUE>
+[AND3] <x = TRUE or x = FALSE and (y = TRUE or y = FALSE) and not(x = y) => (not(x = TRUE) => y = TRUE)>
+[AND3] <x = TRUE or x = FALSE and (y = TRUE or y = FALSE) => (not(x = y) => (not(x = TRUE) => y = TRUE))>
+[OR3] <x = TRUE or x = FALSE => (y = TRUE or y = FALSE => (not(x = y) => (not(x = TRUE) => y = TRUE)))>
+[OPR1(1)] <x = FALSE => (y = TRUE or y = FALSE => (not(x = y) => (not(x = TRUE) => y = TRUE)))>
+[OR3] <y = TRUE or y = FALSE => (not(FALSE = y) => (not(FALSE = TRUE) => y = TRUE))>
+[OPR1(1)] <y = FALSE => (not(FALSE = y) => (not(FALSE = TRUE) => y = TRUE))>
+[EVR1] <not(FALSE = FALSE) => (not(FALSE = TRUE) => FALSE = TRUE)>
+[OPR1(1)] <y = TRUE => (not(FALSE = y) => (not(FALSE = TRUE) => y = TRUE))>
+[BOOL42] <not(FALSE = TRUE) => (not(FALSE = TRUE) => TRUE = TRUE)>
+[EVR3] <TRUE = TRUE => (not(FALSE = TRUE) => TRUE = TRUE)>
+[BOOL42] <not(FALSE = TRUE) => TRUE = TRUE>
+[AXM7] <TRUE = TRUE => TRUE = TRUE>
+[OPR1(1)] <x = TRUE => (y = TRUE or y = FALSE => (not(x = y) => (not(x = TRUE) => y = TRUE)))>
+[OR3] <y = TRUE or y = FALSE => (not(TRUE = y) => (not(TRUE = TRUE) => y = TRUE))>
+[OPR1(1)] <y = FALSE => (not(TRUE = y) => (not(TRUE = TRUE) => y = TRUE))>
+[BOOL41] <not(TRUE = FALSE) => (not(TRUE = TRUE) => FALSE = TRUE)>
+[EVR3] <FALSE = FALSE => (not(TRUE = TRUE) => FALSE = TRUE)>
+[EVR1] <not(TRUE = TRUE) => FALSE = TRUE>
+[OPR1(1)] <y = TRUE => (not(TRUE = y) => (not(TRUE = TRUE) => y = TRUE))>
+[EVR1] <not(TRUE = TRUE) => (not(TRUE = TRUE) => TRUE = TRUE)>

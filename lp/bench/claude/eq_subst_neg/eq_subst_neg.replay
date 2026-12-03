@@ -1,0 +1,4 @@
+[ALL8(1)] <!(x,y).(x = y and not(x: s) => not(y: s))>
+[AND3] <x = y and not(x: s) => not(y: s)>
+[OPR1(1)] <x = y => (not(x: s) => not(y: s))>
+[AXM7] <not(y: s) => not(y: s)>

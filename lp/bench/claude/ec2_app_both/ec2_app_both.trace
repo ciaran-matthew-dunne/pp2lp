@@ -1,0 +1,34 @@
+﻿ [EAXM31] &
+ [ALL9] &
+ [FIN(forall2(x$8,x$9).not(x$8,x$9: g and not(x$8,g(x$8): g)) => g(y) = f(y))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$9).(x$8,x$9: g => x$8,g(x$8): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => (!(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => g(y) = f(y)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [OPR2(2)] &
+ [IMP4] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,w).(x = y and f(x) = g(y) and f(x) = w and (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g)) => g(y) = w))

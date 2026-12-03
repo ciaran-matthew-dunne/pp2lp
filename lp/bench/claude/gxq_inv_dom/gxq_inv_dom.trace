@@ -1,0 +1,32 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$4,x$2: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x$4,x$2: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$7,x$5: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x$7,x$5: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(#(x$3).(x$3,x$2: r) => #(x$4).(x$4,x$2: r)) and !(x$5).(#(x$6).(x$6,x$5: r) => #(x$7).(x$7,x$5: r)))

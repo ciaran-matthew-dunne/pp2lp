@@ -1,0 +1,17 @@
+﻿ [AR2] &
+ [FIN(1<=0 => FAUX)] &
+ [STOP_NORM] &
+ [AR3_F(0 | 1)] &
+ [NRM1] &
+ [NRM] &
+ [FIN(not(0<=0))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [FIN(not(0<=0))] &
+ [STOP_1] &
+ [AR1_1] &
+ [AR1_1] &
+ [AND3_1] &
+ [AND2_1] &
+ [XST8(1)] &
+  (#x.(0<=0 and 0<=0 and 0<=0))

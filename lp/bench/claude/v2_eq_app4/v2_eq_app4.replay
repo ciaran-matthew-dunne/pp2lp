@@ -1,0 +1,16 @@
+[ALL8(1)] <!(x,y).(x = y and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => f(f(f(f(x)))) = f(f(f(f(y)))))>
+[AND3] <x = y and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => f(f(f(f(x)))) = f(f(f(f(y))))>
+[OPR1(1)] <x = y => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => f(f(f(f(x)))) = f(f(f(f(y)))))>
+[STOP_1] <x$4,f(x$4): f>
+[IMP4_1] <x$4,x$5: f => x$4,f(x$4): f>
+[ALL8_1(1)] <!(x$5).(x$4,x$5: f => x$4,f(x$4): f)>
+[XST7_1(2)] <#(x$5).(x$4,x$5: f) => x$4,f(x$4): f>
+[ALL7(1)] <!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] <FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f) | (Hyp |- !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))) | (Hyp |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))) | 5)>
+[NRM8(2)] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[NRM13] <forall(x$4,x$5).(x$4,x$5: f => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[STOP_NORM] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[NRM] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => f(f(f(f(y)))) = f(f(f(f(y)))))] <FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => f(f(f(f(y)))) = f(f(f(f(y)))) | (Hyp |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => f(f(f(f(y)))) = f(f(f(f(y))))) | (Hyp |- forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => f(f(f(f(y)))) = f(f(f(f(y))))) | 6)>
+[ALL9] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => f(f(f(f(y)))) = f(f(f(f(y))))>
+[EVR4] <f(f(f(f(y)))) = f(f(f(f(y))))>

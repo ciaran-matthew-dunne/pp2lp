@@ -1,0 +1,23 @@
+[STOP_1] <x$1: t>
+[STOP_1] <x$1: s>
+[AND4_1] <x$1: s and x$1: t>
+[ALL7(1)] <!(x$1).(x$1: s and x$1: t) => !(x$0).(x$0: t) and !x.(x: s)>
+[FIN(x$1: t and x$1: s)] <FIN(x$1: t and x$1: s | (Hyp |- !(x$1).(x$1: s and x$1: t) => !(x$0).(x$0: t) and !x.(x: s)) | (Hyp |- forall(x$1).(x$1: t and x$1: s) => !(x$0).(x$0: t) and !x.(x: s)) | 2)>
+[NRM7] <forall(x$1).(x$1: t and x$1: s) => !(x$0).(x$0: t) and !x.(x: s)>
+[NRM15] <forall(x$1).(x$1: t) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s))>
+[STOP_NORM] <forall2(x$1).not(VRAI and not(x$1: t)) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s))>
+[NRM] <forall(x$1).(x$1: t and x$1: s) => !(x$0).(x$0: t) and !x.(x: s)>
+[FIN(forall2(x$1).not(VRAI and not(x$1: t)) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s)))] <FIN(forall2(x$1).not(VRAI and not(x$1: t)) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s)) | (Hyp |- forall(x$1).(x$1: t and x$1: s) => !(x$0).(x$0: t) and !x.(x: s)) | (Hyp |- forall2(x$1).not(VRAI and not(x$1: t)) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s))) | 3)>
+[ALL9] <forall2(x$1).not(VRAI and not(x$1: t)) => (forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s))>
+[NRM15] <forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s)>
+[STOP_NORM] <forall2(x$1).not(VRAI and not(x$1: s)) => !(x$0).(x$0: t) and !x.(x: s)>
+[NRM] <forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s)>
+[FIN(forall2(x$1).not(VRAI and not(x$1: s)) => !(x$0).(x$0: t) and !x.(x: s))] <FIN(forall2(x$1).not(VRAI and not(x$1: s)) => !(x$0).(x$0: t) and !x.(x: s) | (Hyp,!(x$1).not(VRAI and not(x$1: t)) |- forall(x$1).(x$1: s) => !(x$0).(x$0: t) and !x.(x: s)) | (Hyp,!(x$1).not(VRAI and not(x$1: t)) |- forall2(x$1).not(VRAI and not(x$1: s)) => !(x$0).(x$0: t) and !x.(x: s)) | 5)>
+[ALL9] <forall2(x$1).not(VRAI and not(x$1: s)) => !(x$0).(x$0: t) and !x.(x: s)>
+[AND4] <!(x$0).(x$0: t) and !x.(x: s)>
+[ALL8(3)] <!x.(x: s)>
+[STOP] <x: s>
+[AXM9] <not(x: s) => FAUX>
+[ALL8(3)] <!(x$0).(x$0: t)>
+[STOP] <x$0: t>
+[AXM9] <not(x$0: t) => FAUX>

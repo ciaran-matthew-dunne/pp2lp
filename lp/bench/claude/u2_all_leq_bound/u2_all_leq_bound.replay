@@ -1,0 +1,19 @@
+[ALL8(1)] <!(y,a).(!x.(x: s => x-y<=0) and a: s => -y+a<=0)>
+[AND3] <!x.(x: s => x-y<=0) and a: s => -y+a<=0>
+[STOP_1] <x-y<=0>
+[IMP4_1] <x: s => x-y<=0>
+[ALL7(1)] <!x.(x: s => x-y<=0) => (a: s => -y+a<=0)>
+[FIN(x: s => x-y<=0)] <FIN(x: s => x-y<=0 | (Hyp |- !x.(x: s => x-y<=0) => (a: s => -y+a<=0)) | (Hyp |- forall(x).(x: s => x-y<=0) => (a: s => -y+a<=0)) | 4)>
+[NRM13] <forall(x).(x: s => x-y<=0) => (a: s => -y+a<=0)>
+[AR3_F(x-y | 1-x+y)] <forall2(x).not(x: s and not(x-y<=0)) => (a: s => -y+a<=0)>
+[STOP_NORM] <forall2(x).not(x: s and 1-x+y<=0) => (a: s => -y+a<=0)>
+[NRM] <forall(x).(x: s => x-y<=0) => (a: s => -y+a<=0)>
+[FIN(forall2(x).not(x: s and 1-x+y<=0) => (a: s => -y+a<=0))] <FIN(forall2(x).not(x: s and 1-x+y<=0) => (a: s => -y+a<=0) | (Hyp |- forall(x).(x: s => x-y<=0) => (a: s => -y+a<=0)) | (Hyp |- forall2(x).not(x: s and 1-x+y<=0) => (a: s => -y+a<=0)) | 5)>
+[ALL9] <forall2(x).not(x: s and 1-x+y<=0) => (a: s => -y+a<=0)>
+[AR10(a: s)] <a: s => -y+a<=0>
+[IMP4] <a: s => -y+a<=0>
+[STOP] < -y+a<=0>
+[AR3(-y+a | 1+y-a)] <not(-y+a<=0) => FAUX>
+[IMP4] <1+y-a<=0 => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

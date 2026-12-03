@@ -1,0 +1,4 @@
+﻿ [AXM7] &
+ [OR4] &
+ [NOT2] &
+  (not(not(p or not(p))))

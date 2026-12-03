@@ -1,0 +1,18 @@
+﻿ [VR1] &
+ [VR1] &
+ [AND1] &
+ [FIN(not(VRAI and VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM25] &
+ [NRM24] &
+ [NRM20] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x = y))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [FIN(not(x = y))] &
+ [STOP_1] &
+ [XST8(1)] &
+ [XST4] &
+  (#x.#y.(x = y))

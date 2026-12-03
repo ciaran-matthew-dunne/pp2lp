@@ -1,0 +1,29 @@
+﻿ [AXM2] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [AND4] &
+ [FIN((not(p) => FAUX) and (!x.not(x: s) => FAUX))] &
+ [STOP_NORM] &
+ [NRM3] &
+ [NRM] &
+ [FIN(x: s => not(p))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x: s => not(p))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(p and a: s => #x.(x: s and p)))

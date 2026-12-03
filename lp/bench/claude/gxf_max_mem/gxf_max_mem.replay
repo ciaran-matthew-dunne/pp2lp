@@ -1,0 +1,21 @@
+[ALL8(1)] <!x.(s: FIN1(t) and x: s => #(x$2).(x$2: s and x-x$2<=0))>
+[AND3] <s: FIN1(t) and x: s => #(x$2).(x$2: s and x-x$2<=0)>
+[IMP4] <s: FIN1(t) => (x: s => #(x$2).(x$2: s and x-x$2<=0))>
+[AR10(x: s)] <x: s => #(x$2).(x$2: s and x-x$2<=0)>
+[IMP4] <x: s => #(x$2).(x$2: s and x-x$2<=0)>
+[STOP_1] <not(x-x$2<=0)>
+[IMP4_1] <x$2: s => not(x-x$2<=0)>
+[AND2_1] <not(x$2: s and x-x$2<=0)>
+[XST8(3)] <#(x$2).(x$2: s and x-x$2<=0)>
+[FIN(x$2: s => not(x-x$2<=0))] <FIN(x$2: s => not(x-x$2<=0) | (Hyp,(s: FIN1(t)),(x: s) |- #(x$2).(x$2: s and x-x$2<=0)) | (Hyp,(s: FIN1(t)),(x: s) |- !(x$2).(x$2: s => not(x-x$2<=0)) => FAUX) | 7)>
+[STOP_1] <not(x-x$2<=0)>
+[IMP4_1] <x$2: s => not(x-x$2<=0)>
+[ALL7(3)] <!(x$2).(x$2: s => not(x-x$2<=0)) => FAUX>
+[FIN(x$2: s => not(x-x$2<=0))] <FIN(x$2: s => not(x-x$2<=0) | (Hyp,(s: FIN1(t)),(x: s) |- !(x$2).(x$2: s => not(x-x$2<=0)) => FAUX) | (Hyp,(s: FIN1(t)),(x: s) |- forall(x$2).(x$2: s => not(x-x$2<=0)) => FAUX) | 8)>
+[NRM12] <forall(x$2).(x$2: s => not(x-x$2<=0)) => FAUX>
+[STOP_NORM] <forall2(x$2).not(x$2: s and x-x$2<=0) => FAUX>
+[NRM] <forall(x$2).(x$2: s => not(x-x$2<=0)) => FAUX>
+[FIN(forall2(x$2).not(x$2: s and x-x$2<=0) => FAUX)] <FIN(forall2(x$2).not(x$2: s and x-x$2<=0) => FAUX | (Hyp,(s: FIN1(t)),(x: s) |- forall(x$2).(x$2: s => not(x-x$2<=0)) => FAUX) | (Hyp,(s: FIN1(t)),(x: s) |- forall2(x$2).not(x$2: s and x-x$2<=0) => FAUX) | 9)>
+[ALL9] <forall2(x$2).not(x$2: s and x-x$2<=0) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

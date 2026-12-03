@@ -1,0 +1,598 @@
+[ALL8(1)] <!(z,x,y,x$2).(z-x$2<=0 and -z+x$2<=0 and ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0)) => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <z-x$2<=0 and -z+x$2<=0 and ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0)) => z-x$2<=0 and -z+x$2<=0>
+[AND3] <z-x$2<=0 and -z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <z-x$2<=0 => (-z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0))>
+[AR9(-z+x$2)] < -z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0)>
+[AR8] < -z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2 = z => (-z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0))>
+[AR12] < -z+x$2<=0 => ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <(-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0) => z-x$2<=0 and -z+x$2<=0>
+[AND3] <(-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <(-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] < -x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AND3] < -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AND3] < -x+y*x$2<=0 and 1+x-y-y*x$2<=0 => (-x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[IMP4] < -x+y*x$2<=0 => (1+x-y-y*x$2<=0 => (-x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))))>
+[AR9(1+x-y-y*x$2)] <1+x-y-y*x$2<=0 => (-x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[IMP4] <1+x-y-y*x$2<=0 => (-x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR9(-x$2)] < -x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] < -x$2<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP3] < -x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP5(1)] < -x+y*x$2<=0 => (1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[IMP4] <1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR6] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR12] <x$2<=0 => (x$2 = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR10(x$2 = 0)] <x$2 = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x$2 = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR7] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR12] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] < -x<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(-x<=0 and 1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR3(1+y | -y)] <not(1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] < -y<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR7] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR12] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR6] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR12] <x$2<=0 => (x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR10(x$2 = 0)] <x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR6] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR12] <y<=0 => (y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR10(y = 0)] <y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] < -x<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(-x | 1+x)] <not(-x<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1+x<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR7] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR12] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR6] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR12] <x$2<=0 => (x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR10(x$2 = 0)] <x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2 = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AXM2] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(-x<=0 and 1-y<=0) => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR3(1-y | y)] <not(1-y<=0) => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP3] < -x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] < -x+y*x$2<=0 => (1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR9(1+x+y-y*x$2)] <1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR7] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR12] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] < -x<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(-x<=0 and 1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR3(1+y | -y)] <not(1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR5] < -y<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR12] < -y<=0 => (y = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR10(y = 0)] <y = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y = 0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] < -x<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(1+x | -x)] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -x<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AR3(-x | 1+x)] <not(-x<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1+x<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AXM2] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(-x | 1+x)] <not(-x<=0) => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <1+x<=0 => (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP3] < -x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND3] < -x+y*x$2<=0 and 1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] < -x+y*x$2<=0 => (1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR9(1+x+y-y*x$2)] <1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <1+x+y-y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x$2<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR7] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))))>
+[AR12] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR7] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <y*x$2 = x => (x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR12] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AXM2] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND1] <not(-x<=0 and 1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR3(1+y | -y)] <not(1+y<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] < -y<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR6] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR12] <y<=0 => (y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR10(y = 0)] <y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y = 0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP5(1)] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AXM2] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(-x | 1+x)] <not(-x<=0) => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP5(1)] <1+x<=0 => (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP3] <1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AND3] <x-y*x$2<=0 and 1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <x-y*x$2<=0 => (1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)))>
+[AR9(1-x-y+y*x$2)] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x-y+y*x$2<=0 => (x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(x$2)] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x$2<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP5(1)] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -x$2<=0 => (x$2 = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(x$2 = 0)] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <x$2 = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AND1] <not(1+x<=0 and 1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR3(1-y | y)] <not(1-y<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <y<=0 => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP3] <1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND3] <x-y*x$2<=0 and 1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <x-y*x$2<=0 => (1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0))>
+[AR9(1-x+y+y*x$2)] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[IMP4] <1-x+y+y*x$2<=0 => (-x$2<=0 => z-x$2<=0 and -z+x$2<=0)>
+[AR9(-x$2)] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] < -x$2<=0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AND1] <not(1+x<=0 and 1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR3(1+y | -y)] <not(1+y<=0) => z-x$2<=0 and -z+x$2<=0>
+[AR5] < -y<=0 => z-x$2<=0 and -z+x$2<=0>
+[AR12] < -y<=0 => (y = 0 => z-x$2<=0 and -z+x$2<=0)>
+[AR10(y = 0)] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[IMP4] <y = 0 => z-x$2<=0 and -z+x$2<=0>
+[AND4] <z-x$2<=0 and -z+x$2<=0>
+[AXM3] < -z+x$2<=0>
+[AXM3] <z-x$2<=0>
+[AXM2] <not(1+x<=0) => z-x$2<=0 and -z+x$2<=0>
+[AXM2] <not(1+x<=0) => (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0 => z-x$2<=0 and -z+x$2<=0)>

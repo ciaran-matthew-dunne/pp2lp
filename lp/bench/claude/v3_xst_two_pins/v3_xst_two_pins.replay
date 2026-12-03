@@ -1,0 +1,15 @@
+[ALL8(1)] <!(a,b).(#x.#y.(x = a and y = b and x: s and y: t) => a: s and b: t)>
+[XST3] <#x.#y.(x = a and y = b and x: s and y: t) => a: s and b: t>
+[XST7(2)] <#(x,y).(x = a and y = b and x: s and y: t) => a: s and b: t>
+[ALL8(1)] <!(x,y).(x = a and y = b and x: s and y: t => a: s and b: t)>
+[AND3] <x = a and y = b and x: s and y: t => a: s and b: t>
+[AND3] <x = a and y = b and x: s => (y: t => a: s and b: t)>
+[AND3] <x = a and y = b => (x: s => (y: t => a: s and b: t))>
+[OPR1(1)] <x = a => (y = b => (x: s => (y: t => a: s and b: t)))>
+[OPR1(1)] <y = b => (a: s => (y: t => a: s and b: t))>
+[IMP4] <a: s => (b: t => a: s and b: t)>
+[AR10(b: t)] <b: t => a: s and b: t>
+[IMP4] <b: t => a: s and b: t>
+[AND4] <a: s and b: t>
+[AXM3] <b: t>
+[AXM3] <a: s>

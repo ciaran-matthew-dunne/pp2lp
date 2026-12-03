@@ -1,0 +1,3 @@
+[IMP4] <a4 => a1 or a2 or a3 or a4>
+[OR4] <a1 or a2 or a3 or a4>
+[AXM4] <not(a1 or a2 or a3) => a4>

@@ -1,0 +1,23 @@
+[ALL8(1)] <!(c,a,b).(!x.(x: s => x = c) and a: s and b: s => a = b)>
+[AND3] <!x.(x: s => x = c) and a: s and b: s => a = b>
+[AND3] <!x.(x: s => x = c) and a: s => (b: s => a = b)>
+[STOP_1] <x = c>
+[IMP4_1] <x: s => x = c>
+[ALL7(1)] <!x.(x: s => x = c) => (a: s => (b: s => a = b))>
+[FIN(x: s => x = c)] <FIN(x: s => x = c | (Hyp |- !x.(x: s => x = c) => (a: s => (b: s => a = b))) | (Hyp |- forall(x).(x: s => x = c) => (a: s => (b: s => a = b))) | 5)>
+[NRM13] <forall(x).(x: s => x = c) => (a: s => (b: s => a = b))>
+[STOP_NORM] <forall2(x).not(x: s and not(x = c)) => (a: s => (b: s => a = b))>
+[NRM] <forall(x).(x: s => x = c) => (a: s => (b: s => a = b))>
+[FIN(forall2(x).not(x: s and not(x = c)) => (a: s => (b: s => a = b)))] <FIN(forall2(x).not(x: s and not(x = c)) => (a: s => (b: s => a = b)) | (Hyp |- forall(x).(x: s => x = c) => (a: s => (b: s => a = b))) | (Hyp |- forall2(x).not(x: s and not(x = c)) => (a: s => (b: s => a = b))) | 6)>
+[ALL9] <forall2(x).not(x: s and not(x = c)) => (a: s => (b: s => a = b))>
+[AR10(a: s)] <a: s => (b: s => a = b)>
+[IMP4] <a: s => (b: s => a = b)>
+[AR10(b: s)] <b: s => a = b>
+[IMP4] <b: s => a = b>
+[STOP] <a = b>
+[IMP4] <not(a = b) => FAUX>
+[INS] <FAUX>
+[FIN_INS(b = c)] <__INSTANCIATION(b = c) => (__INSTANCIATION(a = c) => FAUX)>
+[IMP4] <b = c => (__INSTANCIATION(a = c) => FAUX)>
+[FIN_INS(a = c)] <__INSTANCIATION(a = c) => FAUX>
+[ECTR6] <a = c => FAUX>

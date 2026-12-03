@@ -1,0 +1,15 @@
+[ALL8(1)] <!(x,a,b,c).(x = a or x = b or x = c and not(x = a) and not(x = c) => x = b)>
+[AND3] <x = a or x = b or x = c and not(x = a) and not(x = c) => x = b>
+[AND3] <x = a or x = b or x = c and not(x = a) => (not(x = c) => x = b)>
+[OR3] <x = a or x = b or x = c => (not(x = a) => (not(x = c) => x = b))>
+[OPR1(1)] <x = c => (not(x = a) => (not(x = c) => x = b))>
+[IMP4] <not(c = a) => (not(c = c) => c = b)>
+[EVR1] <not(c = c) => c = b>
+[OR3] <x = a or x = b => (not(x = a) => (not(x = c) => x = b))>
+[OPR1(1)] <x = b => (not(x = a) => (not(x = c) => x = b))>
+[IMP4] <not(b = a) => (not(b = c) => b = b)>
+[AR10(not(b = c))] <not(b = c) => b = b>
+[IMP4] <not(b = c) => b = b>
+[EVR4] <b = b>
+[OPR1(1)] <x = a => (not(x = a) => (not(x = c) => x = b))>
+[EVR1] <not(a = a) => (not(a = c) => a = b)>

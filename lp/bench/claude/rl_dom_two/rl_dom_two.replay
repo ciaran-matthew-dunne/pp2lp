@@ -1,0 +1,31 @@
+[ALL8(1)] <!(a,b).(#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f))>
+[AND3] <#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f)>
+[XST7(2)] <#(x$2).(a,x$2: f) => (#(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f))>
+[ALL8(1)] <!(x$2).(a,x$2: f => (#(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f)))>
+[IMP4] <a,x$2: f => (#(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f))>
+[XST7(2)] <#(x$3).(b,x$3: f) => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f)>
+[ALL8(3)] <!(x$3).(b,x$3: f => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f))>
+[IMP4] <b,x$3: f => #(x$4).(b,x$4: f) and #(x$5).(a,x$5: f)>
+[AND4] <#(x$4).(b,x$4: f) and #(x$5).(a,x$5: f)>
+[STOP_1] <not(a,x$5: f)>
+[XST8(3)] <#(x$5).(a,x$5: f)>
+[FIN(not(a,x$5: f))] <FIN(not(a,x$5: f) | (Hyp,(a,x$2: f),(b,x$3: f) |- #(x$5).(a,x$5: f)) | (Hyp,(a,x$2: f),(b,x$3: f) |- !(x$5).not(a,x$5: f) => FAUX) | 11)>
+[STOP_1] <not(a,x$5: f)>
+[ALL7(3)] <!(x$5).not(a,x$5: f) => FAUX>
+[FIN(not(a,x$5: f))] <FIN(not(a,x$5: f) | (Hyp,(a,x$2: f),(b,x$3: f) |- !(x$5).not(a,x$5: f) => FAUX) | (Hyp,(a,x$2: f),(b,x$3: f) |- forall(x$5).not(a,x$5: f) => FAUX) | 12)>
+[NRM14] <forall(x$5).not(a,x$5: f) => FAUX>
+[NRM19] <forall2(x$5).not(VRAI and a,x$5: f) => FAUX>
+[NRM] <forall(x$5).not(a,x$5: f) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(a,x$2: f),(b,x$3: f) |- forall(x$5).not(a,x$5: f) => FAUX) | (Hyp,(a,x$2: f),(b,x$3: f) |- VRAI) | 13)>
+[VR4] <VRAI>
+[STOP_1] <not(b,x$4: f)>
+[XST8(3)] <#(x$4).(b,x$4: f)>
+[FIN(not(b,x$4: f))] <FIN(not(b,x$4: f) | (Hyp,(a,x$2: f),(b,x$3: f) |- #(x$4).(b,x$4: f)) | (Hyp,(a,x$2: f),(b,x$3: f) |- !(x$4).not(b,x$4: f) => FAUX) | 12)>
+[STOP_1] <not(b,x$4: f)>
+[ALL7(3)] <!(x$4).not(b,x$4: f) => FAUX>
+[FIN(not(b,x$4: f))] <FIN(not(b,x$4: f) | (Hyp,(a,x$2: f),(b,x$3: f) |- !(x$4).not(b,x$4: f) => FAUX) | (Hyp,(a,x$2: f),(b,x$3: f) |- forall(x$4).not(b,x$4: f) => FAUX) | 13)>
+[NRM14] <forall(x$4).not(b,x$4: f) => FAUX>
+[NRM19] <forall2(x$4).not(VRAI and b,x$4: f) => FAUX>
+[NRM] <forall(x$4).not(b,x$4: f) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(a,x$2: f),(b,x$3: f) |- forall(x$4).not(b,x$4: f) => FAUX) | (Hyp,(a,x$2: f),(b,x$3: f) |- VRAI) | 14)>
+[VR4] <VRAI>

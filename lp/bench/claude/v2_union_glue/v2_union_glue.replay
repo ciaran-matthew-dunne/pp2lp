@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(x: s or x: t => x: s or x: t)>
+[AXM7] <x: s or x: t => x: s or x: t>

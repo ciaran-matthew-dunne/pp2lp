@@ -1,0 +1,4 @@
+[ALL8(1)] <!x.(x = TRUE => x = TRUE or x = FALSE)>
+[OPR1(1)] <x = TRUE => x = TRUE or x = FALSE>
+[OR4] <TRUE = TRUE or TRUE = FALSE>
+[EVR1] <not(TRUE = TRUE) => TRUE = FALSE>

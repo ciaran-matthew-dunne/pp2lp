@@ -1,0 +1,24 @@
+﻿ [VR1] &
+ [AXM9] &
+ [AR3(x | 1-x)] &
+ [AND1] &
+ [FIN_INS(not(VRAI and x<=0))] &
+ [INST_FINAL(!x.not(VRAI and x<=0) | x | not(VRAI and x<=0))] &
+ [INSTANCIATION(!x.not(VRAI and x<=0) | x | not(VRAI and x<=0))] &
+ [INS_BIS] &
+ [INST_FINAL(!x.not(VRAI and x<=0) | x | not(VRAI and x<=0))] &
+ [INSTANCIATION(!x.not(VRAI and x<=0) | x | not(VRAI and x<=0))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x<=0) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x<=0))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [FIN(not(x<=0))] &
+ [STOP_1] &
+ [XST8(1)] &
+  (#x.(x<=0))

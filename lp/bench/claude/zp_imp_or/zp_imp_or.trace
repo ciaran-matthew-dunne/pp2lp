@@ -1,0 +1,9 @@
+﻿ [AXM1] &
+ [NOT1] &
+ [OR4] &
+ [IMP4] &
+ [AXM4] &
+ [OR4] &
+ [IMP4] &
+ [IMP3] &
+  (a => b => not(a) or b)

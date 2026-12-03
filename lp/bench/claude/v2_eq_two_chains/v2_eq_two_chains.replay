@@ -1,0 +1,11 @@
+[ALL8(1)] <!(a,b,c,w,v,u).(a = b and b = c and w = v and v = u => a = c and w = u)>
+[AND3] <a = b and b = c and w = v and v = u => a = c and w = u>
+[AND3] <a = b and b = c and w = v => (v = u => a = c and w = u)>
+[AND3] <a = b and b = c => (w = v => (v = u => a = c and w = u))>
+[OPR1(1)] <a = b => (b = c => (w = v => (v = u => a = c and w = u)))>
+[OPR1(1)] <b = c => (w = v => (v = u => b = c and w = u))>
+[OPR1(1)] <w = v => (v = u => c = c and w = u)>
+[OPR1(1)] <v = u => c = c and v = u>
+[AND4] <c = c and u = u>
+[EVR4] <u = u>
+[EVR4] <c = c>

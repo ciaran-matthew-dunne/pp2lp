@@ -1,0 +1,3 @@
+[XST61] <not(#x.not(x = x))>
+[ALL8(1)] <!x.(x = x)>
+[EVR4] <x = x>

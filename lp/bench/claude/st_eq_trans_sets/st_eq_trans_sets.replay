@@ -1,0 +1,4 @@
+[ALL8(1)] <!(s,t,u).(s = t and t = u => s = u)>
+[AND3] <s = t and t = u => s = u>
+[OPR1(1)] <s = t => (t = u => s = u)>
+[AXM7] <t = u => t = u>

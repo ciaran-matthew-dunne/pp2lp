@@ -1,0 +1,18 @@
+[XST7(2)] <#x.(x: s and not(x: t)) => not(!y.(y: s => y: t))>
+[ALL8(1)] <!x.(x: s and not(x: t) => not(!y.(y: s => y: t)))>
+[AND3] <x: s and not(x: t) => not(!y.(y: s => y: t))>
+[IMP4] <x: s => (not(x: t) => not(!y.(y: s => y: t)))>
+[AR10(not(x: t))] <not(x: t) => not(!y.(y: s => y: t))>
+[IMP4] <not(x: t) => not(!y.(y: s => y: t))>
+[ALL6] <not(!y.(y: s => y: t))>
+[STOP_1] <y: t>
+[IMP4_1] <y: s => y: t>
+[ALL7(3)] <!y.(y: s => y: t) => FAUX>
+[FIN(y: s => y: t)] <FIN(y: s => y: t | (Hyp,(x: s),not(x: t) |- !y.(y: s => y: t) => FAUX) | (Hyp,(x: s),not(x: t) |- forall(y).(y: s => y: t) => FAUX) | 9)>
+[NRM13] <forall(y).(y: s => y: t) => FAUX>
+[STOP_NORM] <forall2(y).not(y: s and not(y: t)) => FAUX>
+[NRM] <forall(y).(y: s => y: t) => FAUX>
+[FIN(forall2(y).not(y: s and not(y: t)) => FAUX)] <FIN(forall2(y).not(y: s and not(y: t)) => FAUX | (Hyp,(x: s),not(x: t) |- forall(y).(y: s => y: t) => FAUX) | (Hyp,(x: s),not(x: t) |- forall2(y).not(y: s and not(y: t)) => FAUX) | 10)>
+[ALL9] <forall2(y).not(y: s and not(y: t)) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

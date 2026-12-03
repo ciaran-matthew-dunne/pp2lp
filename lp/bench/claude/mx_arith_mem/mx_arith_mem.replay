@@ -1,0 +1,25 @@
+[ALL8(1)] <!(a,y).(!x.(x: s => -9+x<=0) and a: s and 9-y<=0 => -y+a<=0)>
+[AND3] <!x.(x: s => -9+x<=0) and a: s and 9-y<=0 => -y+a<=0>
+[AND3] <!x.(x: s => -9+x<=0) and a: s => (9-y<=0 => -y+a<=0)>
+[STOP_1] < -9+x<=0>
+[IMP4_1] <x: s => -9+x<=0>
+[ALL7(1)] <!x.(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))>
+[FIN(x: s => -9+x<=0)] <FIN(x: s => -9+x<=0 | (Hyp |- !x.(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))) | (Hyp |- forall(x).(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))) | 5)>
+[NRM13] <forall(x).(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))>
+[AR3_F(-9+x | 10-x)] <forall2(x).not(x: s and not(-9+x<=0)) => (a: s => (9-y<=0 => -y+a<=0))>
+[STOP_NORM] <forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0))>
+[NRM] <forall(x).(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))>
+[FIN(forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0)))] <FIN(forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0)) | (Hyp |- forall(x).(x: s => -9+x<=0) => (a: s => (9-y<=0 => -y+a<=0))) | (Hyp |- forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0))) | 6)>
+[ALL9] <forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0))>
+[AR10(a: s)] <a: s => (9-y<=0 => -y+a<=0)>
+[IMP4] <a: s => (9-y<=0 => -y+a<=0)>
+[AR9(9-y)] <9-y<=0 => -y+a<=0>
+[IMP4] <9-y<=0 => -y+a<=0>
+[STOP] < -y+a<=0>
+[AR3(-y+a | 1+y-a)] <not(-y+a<=0) => FAUX>
+[IMP4] <1+y-a<=0 => FAUX>
+[INS] <FAUX>
+[FIN_INS(not(10-a<=0))] <__INSTANCIATION(not(10-a<=0)) => FAUX>
+[AR3(10-a | -9+a)] <not(10-a<=0) => FAUX>
+[IMP4] < -9+a<=0 => FAUX>
+[ARITH] <FAUX>

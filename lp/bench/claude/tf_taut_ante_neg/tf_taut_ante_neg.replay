@@ -1,0 +1,1 @@
+[AXM8] <(not(p or not(p)) => q) and r => r>

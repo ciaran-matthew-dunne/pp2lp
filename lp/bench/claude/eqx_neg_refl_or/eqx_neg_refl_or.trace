@@ -1,0 +1,5 @@
+﻿ [EVR1] &
+ [AXM7] &
+ [OR3] &
+ [ALL8(1)] &
+  (!(x,a).(not(x = x) or a: s => a: s))

@@ -1,0 +1,4 @@
+[ALL8(1)] <!(x,a,y).(x = a and x,y: r => a,y: r)>
+[AND3] <x = a and x,y: r => a,y: r>
+[OPR1(1)] <x = a => (x,y: r => a,y: r)>
+[AXM7] <a,y: r => a,y: r>

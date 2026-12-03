@@ -1,0 +1,10 @@
+[NOT1] <not(not(a => b)) => (not(not(a)) => not(not(b)))>
+[IMP3] <a => b => (not(not(a)) => not(not(b)))>
+[IMP4] <b => (not(not(a)) => not(not(b)))>
+[NOT1] <not(not(a)) => not(not(b))>
+[IMP4] <a => not(not(b))>
+[NOT2] <not(not(b))>
+[AXM3] <b>
+[IMP4] <not(a) => (not(not(a)) => not(not(b)))>
+[NOT1] <not(not(a)) => not(not(b))>
+[AXM1] <a => not(not(b))>

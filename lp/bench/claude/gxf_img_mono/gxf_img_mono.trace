@@ -1,0 +1,37 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2).not(x$2: s and not(x$2: t)) | x$4 | FAUX)] &
+ [INSTANCIATION(!(x$2).not(x$2: s and not(x$2: t)) | x$4 | FAUX)] &
+ [INSTANCIATION(!(x$5).not(x$5: t and x$5,x$3: r) | x$4 | not(x$4: t))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x$5).not(x$5: t and x$5,x$3: r) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x$5: t => not(x$5,x$3: r))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x$5: t => not(x$5,x$3: r))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(x$4,x$3: r)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(3)] &
+ [XST7(2)] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$2).not(x$2: s and not(x$2: t)) => !(x$3).(#(x$4).(x$4: s and x$4,x$3: r) => #(x$5).(x$5: t and x$5,x$3: r)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$2: s => x$2: t)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+  (!(x$2).(x$2: s => x$2: t) => !(x$3).(#(x$4).(x$4: s and x$4,x$3: r) => #(x$5).(x$5: t and x$5,x$3: r)))

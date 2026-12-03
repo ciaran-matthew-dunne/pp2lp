@@ -1,0 +1,24 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x: s) => (forall(x).not(x: t) => FAUX))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM7] &
+ [NRM] &
+ [FIN(not(x: s) and not(x: t))] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(3)] &
+ [FIN(not(x: t) and not(x: s))] &
+ [STOP_1] &
+ [STOP_1] &
+ [OR2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!a.(a: t => #x.(x: s or x: t)))

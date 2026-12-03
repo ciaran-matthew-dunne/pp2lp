@@ -1,0 +1,21 @@
+﻿ [AXM3] &
+ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-d+x$2 | 1+d-x$2)] &
+ [STOP] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-b+x$2)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(3)] &
+ [IMP4] &
+ [AR9(b-c)] &
+ [IMP4] &
+ [AR9(c-d)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d).(a-b<=0 and c-d<=0 and b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)))

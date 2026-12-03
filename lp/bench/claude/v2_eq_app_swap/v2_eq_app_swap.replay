@@ -1,0 +1,18 @@
+[ALL8(1)] <!(x,y,c).(g(x,y) = c and x = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,x) = c)>
+[AND3] <g(x,y) = c and x = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,x) = c>
+[AND3] <g(x,y) = c and x = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,x) = c)>
+[OPR2(1)] <g(x,y) = c => (x = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,x) = c))>
+[OPR1(1)] <x = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,x) = g(x,y))>
+[STOP_1] <x$6,x$5,g(x$6,x$5): g>
+[IMP4_1] <x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g>
+[ALL8_1(1)] <!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g)>
+[XST7_1(2)] <#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g>
+[ALL7(1)] <!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)>
+[FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g))] <FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) | (Hyp |- !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)) | 7)>
+[NRM8(2)] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)>
+[NRM13] <forall(x$6,x$5,x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)>
+[STOP_NORM] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,y) = g(y,y)>
+[NRM] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)>
+[FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,y) = g(y,y))] <FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,y) = g(y,y) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,y) = g(y,y)) | (Hyp |- forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,y) = g(y,y)) | 8)>
+[ALL9] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,y) = g(y,y)>
+[EVR4] <g(y,y) = g(y,y)>

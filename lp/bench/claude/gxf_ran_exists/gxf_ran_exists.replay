@@ -1,0 +1,15 @@
+[ALL8(1)] <!b.(#(x$2).(x$2,b: r) => #x.(x,b: r))>
+[XST7(2)] <#(x$2).(x$2,b: r) => #x.(x,b: r)>
+[ALL8(1)] <!(x$2).(x$2,b: r => #x.(x,b: r))>
+[IMP4] <x$2,b: r => #x.(x,b: r)>
+[STOP_1] <not(x,b: r)>
+[XST8(3)] <#x.(x,b: r)>
+[FIN(not(x,b: r))] <FIN(not(x,b: r) | (Hyp,(x$2,b: r) |- #x.(x,b: r)) | (Hyp,(x$2,b: r) |- !x.not(x,b: r) => FAUX) | 6)>
+[STOP_1] <not(x,b: r)>
+[ALL7(3)] <!x.not(x,b: r) => FAUX>
+[FIN(not(x,b: r))] <FIN(not(x,b: r) | (Hyp,(x$2,b: r) |- !x.not(x,b: r) => FAUX) | (Hyp,(x$2,b: r) |- forall(x).not(x,b: r) => FAUX) | 7)>
+[NRM14] <forall(x).not(x,b: r) => FAUX>
+[NRM19] <forall2(x).not(VRAI and x,b: r) => FAUX>
+[NRM] <forall(x).not(x,b: r) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(x$2,b: r) |- forall(x).not(x,b: r) => FAUX) | (Hyp,(x$2,b: r) |- VRAI) | 8)>
+[VR4] <VRAI>

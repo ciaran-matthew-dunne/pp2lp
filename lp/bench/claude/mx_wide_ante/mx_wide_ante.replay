@@ -1,0 +1,31 @@
+[ALL8(1)] <!a.(!x.(x: s1 and x: s2 and x: s3 => x: s4) and a: s1 and a: s2 and a: s3 => a: s4)>
+[AND3] <!x.(x: s1 and x: s2 and x: s3 => x: s4) and a: s1 and a: s2 and a: s3 => a: s4>
+[AND3] <!x.(x: s1 and x: s2 and x: s3 => x: s4) and a: s1 and a: s2 => (a: s3 => a: s4)>
+[AND3] <!x.(x: s1 and x: s2 and x: s3 => x: s4) and a: s1 => (a: s2 => (a: s3 => a: s4))>
+[STOP_1] <x: s4>
+[IMP4_1] <x: s3 => x: s4>
+[AR10_1(x: s3)] <x: s3 => x: s4>
+[IMP4_1] <x: s2 => (x: s3 => x: s4)>
+[AR10_1(x: s2)] <x: s2 => (x: s3 => x: s4)>
+[IMP4_1] <x: s1 => (x: s2 => (x: s3 => x: s4))>
+[AND3_1] <x: s1 and x: s2 => (x: s3 => x: s4)>
+[AND3_1] <x: s1 and x: s2 and x: s3 => x: s4>
+[ALL7(1)] <!x.(x: s1 and x: s2 and x: s3 => x: s4) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[FIN(x: s1 => (x: s2 => (x: s3 => x: s4)))] <FIN(x: s1 => (x: s2 => (x: s3 => x: s4)) | (Hyp |- !x.(x: s1 and x: s2 and x: s3 => x: s4) => (a: s1 => (a: s2 => (a: s3 => a: s4)))) | (Hyp |- forall(x).(x: s1 => (x: s2 => (x: s3 => x: s4))) => (a: s1 => (a: s2 => (a: s3 => a: s4)))) | 6)>
+[NRM5] <forall(x).(x: s1 => (x: s2 => (x: s3 => x: s4))) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[NRM5] <forall(x).(x: s1 and x: s2 => (x: s3 => x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[NRM13] <forall(x).(x: s1 and x: s2 and x: s3 => x: s4) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[STOP_NORM] <forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[NRM] <forall(x).(x: s1 => (x: s2 => (x: s3 => x: s4))) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[FIN(forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4))))] <FIN(forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4))) | (Hyp |- forall(x).(x: s1 => (x: s2 => (x: s3 => x: s4))) => (a: s1 => (a: s2 => (a: s3 => a: s4)))) | (Hyp |- forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4)))) | 7)>
+[ALL9] <forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4)))>
+[AR10(a: s1)] <a: s1 => (a: s2 => (a: s3 => a: s4))>
+[IMP4] <a: s1 => (a: s2 => (a: s3 => a: s4))>
+[AR10(a: s2)] <a: s2 => (a: s3 => a: s4)>
+[IMP4] <a: s2 => (a: s3 => a: s4)>
+[AR10(a: s3)] <a: s3 => a: s4>
+[IMP4] <a: s3 => a: s4>
+[STOP] <a: s4>
+[IMP4] <not(a: s4) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

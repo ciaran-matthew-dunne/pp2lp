@@ -1,0 +1,19 @@
+[EVR4_1] <y = y>
+[NRM1] <forall(y).VRAI => FAUX>
+[STOP_NORM] <VRAI => FAUX>
+[NRM] <forall(y).VRAI => FAUX>
+[FIN(VRAI => FAUX)] <FIN(VRAI => FAUX | (Hyp |- forall(y).VRAI => FAUX) | (Hyp |- VRAI => FAUX) | 5)>
+[STOP_1] <FAUX>
+[VR3_1] <VRAI => FAUX>
+[ALL7_1(1)] <!y.(y = y) => FAUX>
+[ALL6_1] <not(!y.(y = y))>
+[XST8(1)] <#x.!y.(y = y)>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- #x.!y.(y = y)) | (Hyp |- !x.FAUX => FAUX) | 2)>
+[STOP_1] <FAUX>
+[ALL7(1)] <!x.FAUX => FAUX>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- !x.FAUX => FAUX) | (Hyp |- forall(x).FAUX => FAUX) | 3)>
+[NRM1] <forall(x).FAUX => FAUX>
+[STOP_NORM] <FAUX => FAUX>
+[NRM] <forall(x).FAUX => FAUX>
+[FIN(FAUX => FAUX)] <FIN(FAUX => FAUX | (Hyp |- forall(x).FAUX => FAUX) | (Hyp |- FAUX => FAUX) | 4)>
+[AXM7] <FAUX => FAUX>

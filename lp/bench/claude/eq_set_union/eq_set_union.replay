@@ -1,0 +1,5 @@
+[AND4] <!(x$2).(x$2: s or x$2: t => x$2: s or x$2: t) and !(x$3).(x$3: s or x$3: t => x$3: s or x$3: t)>
+[ALL8(1)] <!(x$3).(x$3: s or x$3: t => x$3: s or x$3: t)>
+[AXM7] <x$3: s or x$3: t => x$3: s or x$3: t>
+[ALL8(1)] <!(x$2).(x$2: s or x$2: t => x$2: s or x$2: t)>
+[AXM7] <x$2: s or x$2: t => x$2: s or x$2: t>

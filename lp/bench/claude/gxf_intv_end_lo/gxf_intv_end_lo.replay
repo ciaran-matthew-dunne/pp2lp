@@ -1,0 +1,6 @@
+[ALL8(1)] <!(c,d).(c-d<=0 => 0<=0 and c-d<=0)>
+[IMP4] <c-d<=0 => 0<=0 and c-d<=0>
+[AND4] <0<=0 and c-d<=0>
+[AXM3] <c-d<=0>
+[STOP] <0<=0>
+[AR11] <not(0<=0) => FAUX>

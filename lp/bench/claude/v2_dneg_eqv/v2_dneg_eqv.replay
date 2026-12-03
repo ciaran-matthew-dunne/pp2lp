@@ -1,0 +1,6 @@
+[EQV4] <not(not(a)) <=> a>
+[NOT1] <not(not(a)) => a>
+[AXM7] <a => a>
+[IMP4] <a => not(not(a))>
+[NOT2] <not(not(a))>
+[AXM3] <a>

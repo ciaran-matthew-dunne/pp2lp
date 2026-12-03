@@ -1,0 +1,16 @@
+[ALL8(1)] <!(a,b,c).(a,b: r and b,c: q => #x.(a,x: r))>
+[AND3] <a,b: r and b,c: q => #x.(a,x: r)>
+[IMP4] <a,b: r => (b,c: q => #x.(a,x: r))>
+[AR10(b,c: q)] <b,c: q => #x.(a,x: r)>
+[IMP4] <b,c: q => #x.(a,x: r)>
+[STOP_1] <not(a,x: r)>
+[XST8(3)] <#x.(a,x: r)>
+[FIN(not(a,x: r))] <FIN(not(a,x: r) | (Hyp,(a,b: r),(b,c: q) |- #x.(a,x: r)) | (Hyp,(a,b: r),(b,c: q) |- !x.not(a,x: r) => FAUX) | 7)>
+[STOP_1] <not(a,x: r)>
+[ALL7(3)] <!x.not(a,x: r) => FAUX>
+[FIN(not(a,x: r))] <FIN(not(a,x: r) | (Hyp,(a,b: r),(b,c: q) |- !x.not(a,x: r) => FAUX) | (Hyp,(a,b: r),(b,c: q) |- forall(x).not(a,x: r) => FAUX) | 8)>
+[NRM14] <forall(x).not(a,x: r) => FAUX>
+[NRM19] <forall2(x).not(VRAI and a,x: r) => FAUX>
+[NRM] <forall(x).not(a,x: r) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(a,b: r),(b,c: q) |- forall(x).not(a,x: r) => FAUX) | (Hyp,(a,b: r),(b,c: q) |- VRAI) | 9)>
+[VR4] <VRAI>

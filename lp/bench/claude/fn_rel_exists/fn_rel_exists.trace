@@ -1,0 +1,17 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(a,x: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(a,x: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(b,c: q)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c).(a,b: r and b,c: q => #x.(a,x: r)))

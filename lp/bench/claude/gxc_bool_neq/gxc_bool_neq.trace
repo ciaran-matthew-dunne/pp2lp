@@ -1,0 +1,23 @@
+﻿ [EVR1] &
+ [OPR1(1)] &
+ [EVR1] &
+ [EVR3] &
+ [BOOL41] &
+ [OPR1(1)] &
+ [OR3] &
+ [OPR1(1)] &
+ [AXM7] &
+ [BOOL42] &
+ [EVR3] &
+ [BOOL42] &
+ [OPR1(1)] &
+ [EVR1] &
+ [OPR1(1)] &
+ [OR3] &
+ [OPR1(1)] &
+ [OR3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x = TRUE or x = FALSE and (y = TRUE or y = FALSE) and not(x = y) and not(x = TRUE) => y = TRUE))

@@ -1,0 +1,14 @@
+﻿ [AXM2] &
+ [FIN(not(a: s) => FAUX)] &
+ [STOP_NORM] &
+ [NRM1] &
+ [NRM] &
+ [FIN(not(a: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(a: s))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!a.(a: s => #x.(a: s)))

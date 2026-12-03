@@ -1,0 +1,20 @@
+[OR3] <a or b or c or d => d or c or b or a>
+[IMP4] <d => d or c or b or a>
+[OR4] <d or c or b or a>
+[OR1] <not(d or c or b) => a>
+[OR1] <not(d or c) => (not(b) => a)>
+[AXM2] <not(d) => (not(c) => (not(b) => a))>
+[OR3] <a or b or c => d or c or b or a>
+[IMP4] <c => d or c or b or a>
+[OR4] <d or c or b or a>
+[OR1] <not(d or c or b) => a>
+[OR1] <not(d or c) => (not(b) => a)>
+[AXM6] <not(d) => (not(c) => (not(b) => a))>
+[OR3] <a or b => d or c or b or a>
+[IMP4] <b => d or c or b or a>
+[OR4] <d or c or b or a>
+[OR1] <not(d or c or b) => a>
+[AXM6] <not(d or c) => (not(b) => a)>
+[IMP4] <a => d or c or b or a>
+[OR4] <d or c or b or a>
+[AXM4] <not(d or c or b) => a>

@@ -1,0 +1,5 @@
+[ALL8(1)] <!(a,b).(a: s and b = a => b: s)>
+[AND3] <a: s and b = a => b: s>
+[IMP4] <a: s => (b = a => b: s)>
+[OPR1(2)] <b = a => b: s>
+[AXM3] <a: s>

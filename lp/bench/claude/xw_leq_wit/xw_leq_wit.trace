@@ -1,0 +1,14 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x<=0))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x<=0))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!a.(a<=0 => #x.(x<=0)))

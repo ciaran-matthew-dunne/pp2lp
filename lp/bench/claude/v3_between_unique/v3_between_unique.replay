@@ -1,0 +1,15 @@
+[ALL8(1)] <!(x,y).(x-y<=0 and -1-x+y<=0 and not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0)>
+[AND3] <x-y<=0 and -1-x+y<=0 and not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0>
+[AND3] <x-y<=0 and -1-x+y<=0 => (not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0)>
+[IMP4] <x-y<=0 => (-1-x+y<=0 => (not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0))>
+[AR9(-1-x+y)] < -1-x+y<=0 => (not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0)>
+[IMP4] < -1-x+y<=0 => (not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0)>
+[AND1] <not(-x+y<=0 and x-y<=0) => -1-x+y<=0 and 1+x-y<=0>
+[AXM2] <not(x-y<=0) => -1-x+y<=0 and 1+x-y<=0>
+[AR3(-x+y | 1+x-y)] <not(-x+y<=0) => -1-x+y<=0 and 1+x-y<=0>
+[AR7] <1+x-y<=0 => -1-x+y<=0 and 1+x-y<=0>
+[IMP4] <y = 1+x => (1+x-y<=0 => -1-x+y<=0 and 1+x-y<=0)>
+[AR12] <1+x-y<=0 => -1-x+y<=0 and 1+x-y<=0>
+[AND4] < -1-x+y<=0 and 1+x-y<=0>
+[AXM3] <1+x-y<=0>
+[AXM3] < -1-x+y<=0>

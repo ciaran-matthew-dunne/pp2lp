@@ -1,0 +1,20 @@
+﻿ [EVR4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x1,x2,x3,x4,x5,x6,x7,x8,x9,x10).(x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 => x10 = x1))

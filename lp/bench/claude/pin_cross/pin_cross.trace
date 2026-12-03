@@ -1,0 +1,23 @@
+﻿ [VR1] &
+ [FIN(not(VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM22(1)] &
+ [NRM24] &
+ [NRM20] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x = y => not(y = a))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [OPR1_1(2)] &
+ [ALL7(3)] &
+ [FIN(x = y => not(x = a))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [OPR2_1(2)] &
+ [AND2_1] &
+ [XST8(3)] &
+ [XST4] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!a.(a: s => #x.#y.(x = y and y = a)))

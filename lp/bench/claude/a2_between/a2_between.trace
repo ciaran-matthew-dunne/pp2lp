@@ -1,0 +1,22 @@
+﻿ [AXM3] &
+ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(-x+y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-x+y | 1+x-y)] &
+ [STOP] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+z)] &
+ [IMP4] &
+ [AND3] &
+ [IMP4] &
+ [AR9(y-z)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z).(x-y<=0 and y-z<=0 and (x-z<=0 and -x+z<=0) => x-y<=0 and -x+y<=0))

@@ -1,0 +1,16 @@
+[EQV4] <not(a and b) <=> (not(a) or not(b))>
+[AND1] <not(a and b) => not(a) or not(b)>
+[IMP4] <not(b) => not(a) or not(b)>
+[OR4] <not(a) or not(b)>
+[AXM4] <not(not(a)) => not(b)>
+[IMP4] <not(a) => not(a) or not(b)>
+[OR4] <not(a) or not(b)>
+[NOT1] <not(not(a)) => not(b)>
+[AXM1] <a => not(b)>
+[OR3] <not(a) or not(b) => not(a and b)>
+[IMP4] <not(b) => not(a and b)>
+[AND2] <not(a and b)>
+[AXM4] <a => not(b)>
+[IMP4] <not(a) => not(a and b)>
+[AND2] <not(a and b)>
+[AXM1] <a => not(b)>

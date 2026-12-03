@@ -1,0 +1,10 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(card(s)-card(t) | 1-card(s)+card(t))] &
+ [STOP] &
+ [IMP4] &
+ [AR9(5-card(t))] &
+ [IMP4] &
+ [AND3] &
+  (-5+card(s)<=0 and 5-card(t)<=0 => card(s)-card(t)<=0)

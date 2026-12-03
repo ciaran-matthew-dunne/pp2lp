@@ -1,0 +1,25 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(c)] &
+ [IMP4] &
+ [AND3] &
+ [IMP4] &
+ [AND3] &
+ [AXM3] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AND4] &
+ [IMP4] &
+ [AR10(c)] &
+ [IMP4] &
+ [AR10(b)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [EQV4] &
+  ((a and b and c) <=> (a and (b and c)))

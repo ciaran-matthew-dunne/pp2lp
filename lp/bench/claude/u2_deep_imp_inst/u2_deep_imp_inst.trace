@@ -1,0 +1,40 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x: c and not(x: d)) | a1 | FAUX)] &
+ [INSTANCIATION(!x.not(x: c and not(x: d)) | a1 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a1: c)] &
+ [IMP4] &
+ [AR10(a1: b)] &
+ [IMP4] &
+ [AR10(a1: a)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM7] &
+ [NRM] &
+ [FIN((x: c => x: d) and (x: a => (not(x: b) => x: d)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(not(x: b))] &
+ [IMP4_1] &
+ [IMP1_1] &
+ [STOP_1] &
+ [IMP4_1] &
+ [IMP3_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a1.(!x.(x: a => x: b => x: c => x: d) and a1: a and a1: b and a1: c => a1: d))

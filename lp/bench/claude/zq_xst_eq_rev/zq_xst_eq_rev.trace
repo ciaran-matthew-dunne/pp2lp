@@ -1,0 +1,14 @@
+﻿ [VR1] &
+ [FIN(not(VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM23(1)] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(a = x))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [FIN(not(a = x))] &
+ [STOP_1] &
+ [XST8(1)] &
+ [ALL8(1)] &
+  (!a.#x.(a = x))

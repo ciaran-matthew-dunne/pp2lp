@@ -1,0 +1,20 @@
+﻿ [AXM2] &
+ [FIN(not(b: s) => FAUX)] &
+ [STOP_NORM] &
+ [NRM22(1)] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x: s => not(x = b))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x: s => not(x = b))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a = b and a: s => #x.(x: s and x = b)))

@@ -1,0 +1,21 @@
+[ALL8(1)] <!(x1,x2,x3,x4,x5,x6,x7,x8,x9,x10,x11).(x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 => x11 = x1)>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 => x11 = x1>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 => (x10 = x11 => x11 = x1)>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1)))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1)))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1)))))))>
+[AND3] <x1 = x2 and x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1))))))))>
+[OPR1(1)] <x1 = x2 => (x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x1)))))))))>
+[OPR1(1)] <x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x2))))))))>
+[OPR1(1)] <x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x3)))))))>
+[OPR1(1)] <x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x4))))))>
+[OPR1(1)] <x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x5)))))>
+[OPR1(1)] <x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x6))))>
+[OPR1(1)] <x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x7)))>
+[OPR1(1)] <x8 = x9 => (x9 = x10 => (x10 = x11 => x11 = x8))>
+[OPR1(1)] <x9 = x10 => (x10 = x11 => x11 = x9)>
+[OPR1(1)] <x10 = x11 => x11 = x10>
+[EVR4] <x11 = x11>

@@ -1,0 +1,28 @@
+[EQV4] <not(a1 and a2 and a3) <=> (not(a1) or not(a2) or not(a3))>
+[AND1] <not(a1 and a2 and a3) => not(a1) or not(a2) or not(a3)>
+[IMP4] <not(a3) => not(a1) or not(a2) or not(a3)>
+[OR4] <not(a1) or not(a2) or not(a3)>
+[AXM4] <not(not(a1) or not(a2)) => not(a3)>
+[AND1] <not(a1 and a2) => not(a1) or not(a2) or not(a3)>
+[IMP4] <not(a2) => not(a1) or not(a2) or not(a3)>
+[OR4] <not(a1) or not(a2) or not(a3)>
+[OR1] <not(not(a1) or not(a2)) => not(a3)>
+[AXM6] <not(not(a1)) => (not(not(a2)) => not(a3))>
+[IMP4] <not(a1) => not(a1) or not(a2) or not(a3)>
+[OR4] <not(a1) or not(a2) or not(a3)>
+[OR1] <not(not(a1) or not(a2)) => not(a3)>
+[NOT1] <not(not(a1)) => (not(not(a2)) => not(a3))>
+[AXM1] <a1 => (not(not(a2)) => not(a3))>
+[OR3] <not(a1) or not(a2) or not(a3) => not(a1 and a2 and a3)>
+[IMP4] <not(a3) => not(a1 and a2 and a3)>
+[AND2] <not(a1 and a2 and a3)>
+[AXM4] <a1 and a2 => not(a3)>
+[OR3] <not(a1) or not(a2) => not(a1 and a2 and a3)>
+[IMP4] <not(a2) => not(a1 and a2 and a3)>
+[AND2] <not(a1 and a2 and a3)>
+[AND3] <a1 and a2 => not(a3)>
+[AXM5] <a1 => (a2 => not(a3))>
+[IMP4] <not(a1) => not(a1 and a2 and a3)>
+[AND2] <not(a1 and a2 and a3)>
+[AND3] <a1 and a2 => not(a3)>
+[AXM1] <a1 => (a2 => not(a3))>

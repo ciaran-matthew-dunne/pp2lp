@@ -1,0 +1,18 @@
+[AND3] < -2+card(s)<=0 and 2-card(s)<=0 and (-card(s)+card(t)<=0 and card(s)-card(t)<=0) => -2+card(t)<=0 and 2-card(t)<=0>
+[AND3] < -2+card(s)<=0 and 2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[IMP4] < -2+card(s)<=0 => (2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0))>
+[AR9(2-card(s))] <2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[AR7] <2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[IMP4] <card(s) = 2 => (2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0))>
+[AR12] <2-card(s)<=0 => (-card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[AND3] < -card(s)+card(t)<=0 and card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0>
+[IMP4] < -card(s)+card(t)<=0 => (card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[AR9(card(s)-card(t))] <card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0>
+[AR7] <card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0>
+[IMP4] <card(t) = card(s) => (card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0)>
+[AR12] <card(s)-card(t)<=0 => -2+card(t)<=0 and 2-card(t)<=0>
+[AND4] < -2+card(t)<=0 and 2-card(t)<=0>
+[STOP] <2-card(t)<=0>
+[ECTR3] <not(2-card(t)<=0) => FAUX>
+[STOP] < -2+card(t)<=0>
+[ECTR3] <not(-2+card(t)<=0) => FAUX>

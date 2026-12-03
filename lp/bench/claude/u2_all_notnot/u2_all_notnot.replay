@@ -1,0 +1,16 @@
+[STOP_1] <x$0: t>
+[NOT2_1] <not(not(x$0: t))>
+[IMP4_1] <x$0: s => not(not(x$0: t))>
+[ALL7(1)] <!(x$0).(x$0: s => not(not(x$0: t))) => !x.(x: s => x: t)>
+[FIN(x$0: s => x$0: t)] <FIN(x$0: s => x$0: t | (Hyp |- !(x$0).(x$0: s => not(not(x$0: t))) => !x.(x: s => x: t)) | (Hyp |- forall(x$0).(x$0: s => x$0: t) => !x.(x: s => x: t)) | 2)>
+[NRM13] <forall(x$0).(x$0: s => x$0: t) => !x.(x: s => x: t)>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s => x: t)>
+[NRM] <forall(x$0).(x$0: s => x$0: t) => !x.(x: s => x: t)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s => x: t))] <FIN(forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s => x: t) | (Hyp |- forall(x$0).(x$0: s => x$0: t) => !x.(x: s => x: t)) | (Hyp |- forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s => x: t)) | 3)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s => x: t)>
+[ALL8(3)] <!x.(x: s => x: t)>
+[IMP4] <x: s => x: t>
+[STOP] <x: t>
+[IMP4] <not(x: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

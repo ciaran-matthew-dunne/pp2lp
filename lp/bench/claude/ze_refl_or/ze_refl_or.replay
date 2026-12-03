@@ -1,0 +1,3 @@
+[ALL8(1)] <!x.(x = x or x: s)>
+[OR4] <x = x or x: s>
+[EVR1] <not(x = x) => x: s>

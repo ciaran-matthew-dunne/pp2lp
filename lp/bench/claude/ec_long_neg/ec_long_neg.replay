@@ -1,0 +1,8 @@
+[ALL8(1)] <!(a,b,c,d,e).(a = b and b = c and c = d and not(a = e) => not(d = e))>
+[AND3] <a = b and b = c and c = d and not(a = e) => not(d = e)>
+[AND3] <a = b and b = c and c = d => (not(a = e) => not(d = e))>
+[AND3] <a = b and b = c => (c = d => (not(a = e) => not(d = e)))>
+[OPR1(1)] <a = b => (b = c => (c = d => (not(a = e) => not(d = e))))>
+[OPR1(1)] <b = c => (c = d => (not(b = e) => not(d = e)))>
+[OPR1(1)] <c = d => (not(c = e) => not(d = e))>
+[AXM7] <not(d = e) => not(d = e)>

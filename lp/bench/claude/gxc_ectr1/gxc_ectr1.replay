@@ -1,0 +1,6 @@
+[ALL8(1)] <!(b,a).(b: s and not(a: s) => (a = b => FAUX))>
+[AND3] <b: s and not(a: s) => (a = b => FAUX)>
+[IMP4] <b: s => (not(a: s) => (a = b => FAUX))>
+[AR10(not(a: s))] <not(a: s) => (a = b => FAUX)>
+[IMP4] <not(a: s) => (a = b => FAUX)>
+[ECTR1] <a = b => FAUX>

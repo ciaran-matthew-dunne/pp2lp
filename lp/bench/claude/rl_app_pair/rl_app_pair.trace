@@ -1,0 +1,33 @@
+﻿ [EVR4] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x,x$3: f))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x,x$3: f))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [AND4] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(x) = f(x) and #(x$3).(x,x$3: f))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [OPR2(2)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(#(x$2).(x,x$2: f) and f(x) = y and !(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(x) = y and #(x$3).(x,x$3: f)))

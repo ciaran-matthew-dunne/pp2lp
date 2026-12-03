@@ -1,0 +1,4 @@
+[ALL8(1)] <!(a,b,c).(a: s and (a: s => b: t) and (b: t => c: u) => c: u)>
+[AND5] <a: s and (a: s => b: t) and (b: t => c: u) => c: u>
+[AND5] <a: s and (b: t => c: u) and b: t => c: u>
+[AXM8] <a: s and b: t and c: u => c: u>

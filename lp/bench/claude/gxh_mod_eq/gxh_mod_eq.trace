@@ -1,0 +1,599 @@
+﻿ [AXM2] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP5(1)] &
+ [AR3(-x | 1+x)] &
+ [AXM2] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR6] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x-y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1+x+y-y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(-x | 1+x)] &
+ [AXM2] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP5(1)] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(-x | 1+x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP5(1)] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP5(1)] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x-y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1+x+y-y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR6] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(-x | 1+x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR6] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR6] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [AR9(1-x-y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP5(1)] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR3(1+x | -x)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(y = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR3(1+y | -y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x+y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR3(1-y | y)] &
+ [AND1] &
+ [AR4] &
+ [AR9(1-x-y+y*x$2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(x$2 = 0)] &
+ [AR12] &
+ [AR6] &
+ [AR9(x$2)] &
+ [IMP4] &
+ [IMP5(1)] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [IMP4] &
+ [AR9(-x$2)] &
+ [IMP4] &
+ [AR9(1+x-y-y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [IMP3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(-z+x-y*x$2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(z,x,y,x$2).(z-x+y*x$2<=0 and -z+x-y*x$2<=0 and ((-x<=0 and 1-y<=0 => -x+y*x$2<=0 and 1+x-y-y*x$2<=0 and -x$2<=0) and (-x<=0 and 1+y<=0 => -x+y*x$2<=0 and 1+x+y-y*x$2<=0 and x$2<=0) and (1+x<=0 and 1-y<=0 => x-y*x$2<=0 and 1-x-y+y*x$2<=0 and x$2<=0) and (1+x<=0 and 1+y<=0 => x-y*x$2<=0 and 1-x+y+y*x$2<=0 and -x$2<=0)) => z-x+y*x$2<=0 and -z+x-y*x$2<=0))

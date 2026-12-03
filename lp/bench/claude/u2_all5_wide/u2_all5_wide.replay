@@ -1,0 +1,17 @@
+[ALL8(1)] <!(x,y,z,v,w).(x: a and y: b and z: c and v: d and w: e => x: a and w: e)>
+[AND3] <x: a and y: b and z: c and v: d and w: e => x: a and w: e>
+[AND3] <x: a and y: b and z: c and v: d => (w: e => x: a and w: e)>
+[AND3] <x: a and y: b and z: c => (v: d => (w: e => x: a and w: e))>
+[AND3] <x: a and y: b => (z: c => (v: d => (w: e => x: a and w: e)))>
+[IMP4] <x: a => (y: b => (z: c => (v: d => (w: e => x: a and w: e))))>
+[AR10(y: b)] <y: b => (z: c => (v: d => (w: e => x: a and w: e)))>
+[IMP4] <y: b => (z: c => (v: d => (w: e => x: a and w: e)))>
+[AR10(z: c)] <z: c => (v: d => (w: e => x: a and w: e))>
+[IMP4] <z: c => (v: d => (w: e => x: a and w: e))>
+[AR10(v: d)] <v: d => (w: e => x: a and w: e)>
+[IMP4] <v: d => (w: e => x: a and w: e)>
+[AR10(w: e)] <w: e => x: a and w: e>
+[IMP4] <w: e => x: a and w: e>
+[AND4] <x: a and w: e>
+[AXM3] <w: e>
+[AXM3] <x: a>

@@ -1,0 +1,46 @@
+[ALL3] <!(w$0).!(x$0).!(y$0).!(z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[ALL3] <!(w$0,x$0).!(y$0).!(z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[ALL3] <!(w$0,x$0,y$0).!(z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[STOP_1] <z$0: d>
+[IMP4_1] <y$0: c => z$0: d>
+[STOP_1] <z$0: d>
+[IMP4_1] <not(x$0: b) => z$0: d>
+[AR10_1(not(x$0: b))] <not(x$0: b) => z$0: d>
+[IMP4_1] <w$0: a => (not(x$0: b) => z$0: d)>
+[IMP1_1] <not(w$0: a => x$0: b) => z$0: d>
+[IMP3_1] <w$0: a => x$0: b => y$0: c => z$0: d>
+[ALL7(1)] <!(w$0,x$0,y$0,z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[FIN((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d)))] <FIN((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d)) | (Hyp |- !(w$0,x$0,y$0,z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | (Hyp |- forall(w$0,x$0,y$0,z$0).((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d))) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | 5)>
+[NRM7] <forall(w$0,x$0,y$0,z$0).((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d))) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[NRM13] <forall(w$0,x$0,y$0,z$0).(y$0: c => z$0: d) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))>
+[NRM26] <forall2(w$0,x$0,y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))>
+[NRM26] <forall2(x$0,y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))>
+[STOP_NORM] <forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))>
+[NRM] <forall(w$0,x$0,y$0,z$0).((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d))) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[FIN(forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)))] <FIN(forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | (Hyp |- forall(w$0,x$0,y$0,z$0).((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d))) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | (Hyp |- forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))) | 6)>
+[ALL9] <forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))>
+[NRM5] <forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[NRM13] <forall(w$0,x$0,y$0,z$0).(w$0: a and not(x$0: b) => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[NRM26] <forall2(w$0,x$0,y$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[STOP_NORM] <forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[NRM] <forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[FIN(forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))] <FIN(forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d) | (Hyp,!(y$0,z$0).not(y$0: c and not(z$0: d)) |- forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | (Hyp,!(y$0,z$0).not(y$0: c and not(z$0: d)) |- forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)) | 8)>
+[ALL9] <forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[ALL4] <!x.!y.!z.!w.(w: a => x: b => y: c => z: d)>
+[ALL4] <!(x,y).!z.!w.(w: a => x: b => y: c => z: d)>
+[ALL4] <!(x,y,z).!w.(w: a => x: b => y: c => z: d)>
+[ALL8(3)] <!(x,y,z,w).(w: a => x: b => y: c => z: d)>
+[IMP3] <w: a => x: b => y: c => z: d>
+[IMP4] <y: c => z: d>
+[STOP] <z: d>
+[IMP4] <not(z: d) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>
+[IMP1] <not(w: a => x: b) => z: d>
+[IMP4] <w: a => (not(x: b) => z: d)>
+[AR10(not(x: b))] <not(x: b) => z: d>
+[IMP4] <not(x: b) => z: d>
+[STOP] <z: d>
+[IMP4] <not(z: d) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

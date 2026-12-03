@@ -1,0 +1,33 @@
+﻿ [VR1] &
+ [VR1] &
+ [AND1] &
+ [FIN(not(VRAI and VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM25] &
+ [NRM24] &
+ [NRM21] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(f(x) = y))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(f(x) = y))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [XST4] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(f(x) = y))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+ [OPR2(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,c).(f(a) = c and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(f(x) = y)))

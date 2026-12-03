@@ -1,0 +1,4 @@
+[ALL8(1)] <!(x,y).(x,y: r => x,y: r or x,y: q)>
+[IMP4] <x,y: r => x,y: r or x,y: q>
+[OR4] <x,y: r or x,y: q>
+[AXM2] <not(x,y: r) => x,y: q>

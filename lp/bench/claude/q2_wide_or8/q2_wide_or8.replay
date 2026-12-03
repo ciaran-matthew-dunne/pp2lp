@@ -1,0 +1,9 @@
+[IMP4] <a => a or b or c or d or e or g or h or i>
+[OR4] <a or b or c or d or e or g or h or i>
+[OR1] <not(a or b or c or d or e or g or h) => i>
+[OR1] <not(a or b or c or d or e or g) => (not(h) => i)>
+[OR1] <not(a or b or c or d or e) => (not(g) => (not(h) => i))>
+[OR1] <not(a or b or c or d) => (not(e) => (not(g) => (not(h) => i)))>
+[OR1] <not(a or b or c) => (not(d) => (not(e) => (not(g) => (not(h) => i))))>
+[OR1] <not(a or b) => (not(c) => (not(d) => (not(e) => (not(g) => (not(h) => i)))))>
+[AXM2] <not(a) => (not(b) => (not(c) => (not(d) => (not(e) => (not(g) => (not(h) => i))))))>

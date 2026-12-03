@@ -1,0 +1,14 @@
+﻿ [AXM3] &
+ [EVR4] &
+ [AND4] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d,e,g,h,i).(a = b and c = d and e = g and h = i and a: s => b: s and c = d))

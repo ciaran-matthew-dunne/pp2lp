@@ -1,0 +1,16 @@
+[ALL8(1)] <!(x,y,c).(x = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,c) = g(y,c))>
+[AND3] <x = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,c) = g(y,c)>
+[OPR1(1)] <x = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,c) = g(y,c))>
+[STOP_1] <x$6,x$5,g(x$6,x$5): g>
+[IMP4_1] <x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g>
+[ALL8_1(1)] <!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g)>
+[XST7_1(2)] <#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g>
+[ALL7(1)] <!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)>
+[FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g))] <FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) | (Hyp |- !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)) | 5)>
+[NRM8(2)] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)>
+[NRM13] <forall(x$6,x$5,x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)>
+[STOP_NORM] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,c) = g(y,c)>
+[NRM] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)>
+[FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,c) = g(y,c))] <FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,c) = g(y,c) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(y,c) = g(y,c)) | (Hyp |- forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,c) = g(y,c)) | 6)>
+[ALL9] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(y,c) = g(y,c)>
+[EVR4] <g(y,c) = g(y,c)>

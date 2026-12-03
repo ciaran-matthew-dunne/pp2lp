@@ -1,0 +1,16 @@
+﻿ [EVR1] &
+ [OPR1(1)] &
+ [EVR4] &
+ [IMP4] &
+ [AR10(not(b = c))] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OR3] &
+ [EVR1] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OR3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,b,c).(x = a or x = b or x = c and not(x = a) and not(x = c) => x = b))

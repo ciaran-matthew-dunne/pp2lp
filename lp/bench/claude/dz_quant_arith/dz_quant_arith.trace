@@ -1,0 +1,44 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and 1+x$0<=0) | a | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and 1+x$0<=0) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s and 10-x<=0) | a | not(10-a<=0))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-a | 1+a)] &
+ [STOP] &
+ [AXM7] &
+ [INST_FINAL(!x.not(x: s and 10-x<=0) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s and 10-x<=0) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-9+a | 10-a)] &
+ [STOP] &
+ [AND4] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and 10-x<=0) => (a: s => -a<=0 and -9+a<=0))] &
+ [STOP_NORM] &
+ [AR3_F(-9+x | 10-x)] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x: s => -9+x<=0)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(x$0: s and 1+x$0<=0) => (!x.(x: s => -9+x<=0) => (a: s => -a<=0 and -9+a<=0)))] &
+ [STOP_NORM] &
+ [AR3_F(-x$0 | 1+x$0)] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0: s => -x$0<=0)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!(x$0).(x$0: s => -x$0<=0) and !x.(x: s => -9+x<=0) and a: s => -a<=0 and -9+a<=0))

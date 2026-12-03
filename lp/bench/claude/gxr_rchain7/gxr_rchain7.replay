@@ -1,0 +1,81 @@
+[ALL8(1)] <!(x0,x1,x2,x3,x4,x5,x6,x7).(x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 and x4,x5: r5 and x5,x6: r6 and x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))>
+[AND3] <x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 and x4,x5: r5 and x5,x6: r6 and x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)>
+[AND3] <x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 and x4,x5: r5 and x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))>
+[AND3] <x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 and x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))>
+[AND3] <x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))>
+[AND3] <x0,x1: r1 and x1,x2: r2 and x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))))>
+[AND3] <x0,x1: r1 and x1,x2: r2 => (x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))))>
+[IMP4] <x0,x1: r1 => (x1,x2: r2 => (x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))))))>
+[AR10(x1,x2: r2)] <x1,x2: r2 => (x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))))>
+[IMP4] <x1,x2: r2 => (x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))))>
+[AR10(x2,x3: r3)] <x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))))>
+[IMP4] <x2,x3: r3 => (x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))))>
+[AR10(x3,x4: r4)] <x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))>
+[IMP4] <x3,x4: r4 => (x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))))>
+[AR10(x4,x5: r5)] <x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))>
+[IMP4] <x4,x5: r5 => (x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)))>
+[AR10(x5,x6: r6)] <x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))>
+[IMP4] <x5,x6: r6 => (x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7))>
+[AR10(x6,x7: r7)] <x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)>
+[IMP4] <x6,x7: r7 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)>
+[STOP_1] <not(x$2,x7: r7)>
+[IMP4_1] <x$3,x$2: r6 => not(x$2,x7: r7)>
+[AR10_1(x$3,x$2: r6)] <x$3,x$2: r6 => not(x$2,x7: r7)>
+[IMP4_1] <x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[AR10_1(x$4,x$3: r5)] <x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[IMP4_1] <x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[AR10_1(x$5,x$4: r4)] <x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[IMP4_1] <x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[AR10_1(x$6,x$5: r3)] <x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[IMP4_1] <x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[AR10_1(x$7,x$6: r2)] <x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[IMP4_1] <x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))>
+[AND3_1] <x0,x$7: r1 and x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[ALL8_1(3)] <!(x$7).(x0,x$7: r1 and x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))>
+[XST7_1(2)] <#(x$7).(x0,x$7: r1 and x$7,x$6: r2) => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[AND3_1] <#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[ALL8_1(3)] <!(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[XST7_1(2)] <#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[AND3_1] <#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[ALL8_1(3)] <!(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[XST7_1(2)] <#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[AND3_1] <#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[ALL8_1(3)] <!(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[XST7_1(2)] <#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[AND3_1] <#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6 => not(x$2,x7: r7)>
+[ALL8_1(3)] <!(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6 => not(x$2,x7: r7))>
+[XST7_1(2)] <#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) => not(x$2,x7: r7)>
+[AND2_1] <not(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)>
+[XST8(3)] <#(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)>
+[FIN(!(x$3).!(x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))))] <FIN(!(x$3).!(x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(x0,x$7: r1 and x$7,x$6: r2) and x$6,x$5: r3) and x$5,x$4: r4) and x$4,x$3: r5) and x$3,x$2: r6) and x$2,x7: r7)) | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- !(x$2).!(x$3).!(x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX) | 22)>
+[ALL3] <!(x$2).!(x$3).!(x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[ALL3] <!(x$2,x$3).!(x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[ALL3] <!(x$2,x$3,x$4).!(x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[ALL3] <!(x$2,x$3,x$4,x$5).!(x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[ALL3] <!(x$2,x$3,x$4,x$5,x$6).!(x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[STOP_1] <not(x$2,x7: r7)>
+[IMP4_1] <x$3,x$2: r6 => not(x$2,x7: r7)>
+[AR10_1(x$3,x$2: r6)] <x$3,x$2: r6 => not(x$2,x7: r7)>
+[IMP4_1] <x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[AR10_1(x$4,x$3: r5)] <x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))>
+[IMP4_1] <x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[AR10_1(x$5,x$4: r4)] <x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))>
+[IMP4_1] <x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[AR10_1(x$6,x$5: r3)] <x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))>
+[IMP4_1] <x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[AR10_1(x$7,x$6: r2)] <x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))>
+[IMP4_1] <x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))>
+[ALL7(3)] <!(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[FIN(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))))] <FIN(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))) | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- !(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX) | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX) | 28)>
+[NRM5] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[NRM5] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 and x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))))) => FAUX>
+[NRM5] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))) => FAUX>
+[NRM5] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7)))) => FAUX>
+[NRM5] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))) => FAUX>
+[NRM12] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 => not(x$2,x7: r7)) => FAUX>
+[STOP_NORM] <forall2(x$2,x$3,x$4,x$5,x$6,x$7).not(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 and x$2,x7: r7) => FAUX>
+[NRM] <forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX>
+[FIN(forall2(x$2,x$3,x$4,x$5,x$6,x$7).not(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 and x$2,x7: r7) => FAUX)] <FIN(forall2(x$2,x$3,x$4,x$5,x$6,x$7).not(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 and x$2,x7: r7) => FAUX | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- forall(x$2,x$3,x$4,x$5,x$6,x$7).(x0,x$7: r1 => (x$7,x$6: r2 => (x$6,x$5: r3 => (x$5,x$4: r4 => (x$4,x$3: r5 => (x$3,x$2: r6 => not(x$2,x7: r7))))))) => FAUX) | (Hyp,(x0,x1: r1),(x1,x2: r2),(x2,x3: r3),(x3,x4: r4),(x4,x5: r5),(x5,x6: r6),(x6,x7: r7) |- forall2(x$2,x$3,x$4,x$5,x$6,x$7).not(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 and x$2,x7: r7) => FAUX) | 29)>
+[ALL9] <forall2(x$2,x$3,x$4,x$5,x$6,x$7).not(x0,x$7: r1 and x$7,x$6: r2 and x$6,x$5: r3 and x$5,x$4: r4 and x$4,x$3: r5 and x$3,x$2: r6 and x$2,x7: r7) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

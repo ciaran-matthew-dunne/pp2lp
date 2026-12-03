@@ -1,0 +1,2 @@
+[ALL8(1)] <!(x$2).(x$2: s1 and x$2: s2 and x$2: s3 => x$2: s3)>
+[AXM8] <x$2: s1 and x$2: s2 and x$2: s3 => x$2: s3>

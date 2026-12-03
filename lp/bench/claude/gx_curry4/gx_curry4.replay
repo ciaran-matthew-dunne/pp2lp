@@ -1,0 +1,50 @@
+[EQV4] <(a1 and a2 and a3 and a4 => c) <=> (a1 => (a2 => (a3 => (a4 => c))))>
+[IMP3] <a1 and a2 and a3 and a4 => c => (a1 => (a2 => (a3 => (a4 => c))))>
+[IMP4] <c => (a1 => (a2 => (a3 => (a4 => c))))>
+[AR10(a1)] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP4] <a1 => (a2 => (a3 => (a4 => c)))>
+[AR10(a2)] <a2 => (a3 => (a4 => c))>
+[IMP4] <a2 => (a3 => (a4 => c))>
+[AR10(a3)] <a3 => (a4 => c)>
+[IMP4] <a3 => (a4 => c)>
+[AXM4] <a4 => c>
+[AND1] <not(a1 and a2 and a3 and a4) => (a1 => (a2 => (a3 => (a4 => c))))>
+[IMP4] <not(a4) => (a1 => (a2 => (a3 => (a4 => c))))>
+[AR10(a1)] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP4] <a1 => (a2 => (a3 => (a4 => c)))>
+[AR10(a2)] <a2 => (a3 => (a4 => c))>
+[IMP4] <a2 => (a3 => (a4 => c))>
+[AXM5] <a3 => (a4 => c)>
+[AND1] <not(a1 and a2 and a3) => (a1 => (a2 => (a3 => (a4 => c))))>
+[IMP4] <not(a3) => (a1 => (a2 => (a3 => (a4 => c))))>
+[AR10(a1)] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP4] <a1 => (a2 => (a3 => (a4 => c)))>
+[AXM5] <a2 => (a3 => (a4 => c))>
+[AND1] <not(a1 and a2) => (a1 => (a2 => (a3 => (a4 => c))))>
+[IMP4] <not(a2) => (a1 => (a2 => (a3 => (a4 => c))))>
+[AXM5] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP4] <not(a1) => (a1 => (a2 => (a3 => (a4 => c))))>
+[AXM1] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP3] <a1 => (a2 => (a3 => (a4 => c))) => (a1 and a2 and a3 and a4 => c)>
+[IMP3] <a2 => (a3 => (a4 => c)) => (a1 and a2 and a3 and a4 => c)>
+[IMP3] <a3 => (a4 => c) => (a1 and a2 and a3 and a4 => c)>
+[IMP3] <a4 => c => (a1 and a2 and a3 and a4 => c)>
+[IMP4] <c => (a1 and a2 and a3 and a4 => c)>
+[AXM4] <a1 and a2 and a3 and a4 => c>
+[IMP4] <not(a4) => (a1 and a2 and a3 and a4 => c)>
+[AND3] <a1 and a2 and a3 and a4 => c>
+[AXM5] <a1 and a2 and a3 => (a4 => c)>
+[IMP4] <not(a3) => (a1 and a2 and a3 and a4 => c)>
+[AND3] <a1 and a2 and a3 and a4 => c>
+[AND3] <a1 and a2 and a3 => (a4 => c)>
+[AXM5] <a1 and a2 => (a3 => (a4 => c))>
+[IMP4] <not(a2) => (a1 and a2 and a3 and a4 => c)>
+[AND3] <a1 and a2 and a3 and a4 => c>
+[AND3] <a1 and a2 and a3 => (a4 => c)>
+[AND3] <a1 and a2 => (a3 => (a4 => c))>
+[AXM5] <a1 => (a2 => (a3 => (a4 => c)))>
+[IMP4] <not(a1) => (a1 and a2 and a3 and a4 => c)>
+[AND3] <a1 and a2 and a3 and a4 => c>
+[AND3] <a1 and a2 and a3 => (a4 => c)>
+[AND3] <a1 and a2 => (a3 => (a4 => c))>
+[AXM1] <a1 => (a2 => (a3 => (a4 => c)))>

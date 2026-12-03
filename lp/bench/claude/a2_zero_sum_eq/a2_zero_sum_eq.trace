@@ -1,0 +1,16 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(x+y | 1-x-y)] &
+ [STOP] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-x-y)] &
+ [IMP4] &
+ [AR9(y)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x<=0 and y<=0 and -x-y<=0 => x+y<=0 and -x-y<=0))

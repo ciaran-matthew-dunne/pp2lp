@@ -1,0 +1,19 @@
+[ALL8(1)] <!a.(a: s or !(x$0).(x$0: t) => !x.(a: s or x: t))>
+[OR3] <a: s or !(x$0).(x$0: t) => !x.(a: s or x: t)>
+[STOP_1] <x$0: t>
+[ALL7(1)] <!(x$0).(x$0: t) => !x.(a: s or x: t)>
+[FIN(x$0: t)] <FIN(x$0: t | (Hyp |- !(x$0).(x$0: t) => !x.(a: s or x: t)) | (Hyp |- forall(x$0).(x$0: t) => !x.(a: s or x: t)) | 4)>
+[NRM15] <forall(x$0).(x$0: t) => !x.(a: s or x: t)>
+[STOP_NORM] <forall2(x$0).not(VRAI and not(x$0: t)) => !x.(a: s or x: t)>
+[NRM] <forall(x$0).(x$0: t) => !x.(a: s or x: t)>
+[FIN(forall2(x$0).not(VRAI and not(x$0: t)) => !x.(a: s or x: t))] <FIN(forall2(x$0).not(VRAI and not(x$0: t)) => !x.(a: s or x: t) | (Hyp |- forall(x$0).(x$0: t) => !x.(a: s or x: t)) | (Hyp |- forall2(x$0).not(VRAI and not(x$0: t)) => !x.(a: s or x: t)) | 5)>
+[ALL9] <forall2(x$0).not(VRAI and not(x$0: t)) => !x.(a: s or x: t)>
+[ALL8(3)] <!x.(a: s or x: t)>
+[OR4] <a: s or x: t>
+[IMP4] <not(a: s) => x: t>
+[STOP] <x: t>
+[AXM9] <not(x: t) => FAUX>
+[IMP4] <a: s => !x.(a: s or x: t)>
+[ALL8(3)] <!x.(a: s or x: t)>
+[OR4] <a: s or x: t>
+[AXM2] <not(a: s) => x: t>

@@ -1,0 +1,24 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2,x$3).not(x$2,x$3: r and not(x$2: s)) | a,b | FAUX)] &
+ [INSTANCIATION(!(x$2,x$3).not(x$2,x$3: r and not(x$2: s)) | a,b | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a,b: r)] &
+ [ALL9] &
+ [FIN(forall2(x$2,x$3).not(x$2,x$3: r and not(x$2: s)) => (a,b: r => a: s))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$3).(x$2,x$3: r => x$2: s))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!(x$2).(#(x$3).(x$2,x$3: r) => x$2: s) and a,b: r => a: s))

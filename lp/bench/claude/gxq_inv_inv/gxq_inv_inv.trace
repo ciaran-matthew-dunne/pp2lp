@@ -1,0 +1,10 @@
+﻿ [AXM7] &
+ [ALL8(1)] &
+ [AXM7] &
+ [ALL8(1)] &
+ [AND4] &
+ [AXM7] &
+ [EQS2] &
+ [STOP] &
+ [AND4] &
+  (!(x$3,x$2).(x$3,x$2: r => x$3,x$2: r) and !(x$5,x$4).(x$5,x$4: r => x$5,x$4: r) and _eql_set(r,r~~))

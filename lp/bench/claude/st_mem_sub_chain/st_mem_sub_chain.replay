@@ -1,0 +1,41 @@
+[ALL8(1)] <!x.(x: m and !(x$2).(x$2: m => x$2: n) and !(x$3).(x$3: n => x$3: o) and !(x$4).(x$4: o => x$4: q) => x: q)>
+[AND3] <x: m and !(x$2).(x$2: m => x$2: n) and !(x$3).(x$3: n => x$3: o) and !(x$4).(x$4: o => x$4: q) => x: q>
+[AND3] <x: m and !(x$2).(x$2: m => x$2: n) and !(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[AND3] <x: m and !(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[IMP4] <x: m => (!(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)))>
+[STOP_1] <x$2: n>
+[IMP4_1] <x$2: m => x$2: n>
+[ALL7(3)] <!(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[FIN(x$2: m => x$2: n)] <FIN(x$2: m => x$2: n | (Hyp,(x: m) |- !(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))) | (Hyp,(x: m) |- forall(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))) | 7)>
+[NRM13] <forall(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[STOP_NORM] <forall2(x$2).not(x$2: m and not(x$2: n)) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[NRM] <forall(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[FIN(forall2(x$2).not(x$2: m and not(x$2: n)) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)))] <FIN(forall2(x$2).not(x$2: m and not(x$2: n)) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)) | (Hyp,(x: m) |- forall(x$2).(x$2: m => x$2: n) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))) | (Hyp,(x: m) |- forall2(x$2).not(x$2: m and not(x$2: n)) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))) | 8)>
+[ALL9] <forall2(x$2).not(x$2: m and not(x$2: n)) => (!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q))>
+[STOP_1] <x$3: o>
+[IMP4_1] <x$3: n => x$3: o>
+[ALL7(3)] <!(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[FIN(x$3: n => x$3: o)] <FIN(x$3: n => x$3: o | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)) |- !(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)) | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)) |- forall(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)) | 10)>
+[NRM13] <forall(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[STOP_NORM] <forall2(x$3).not(x$3: n and not(x$3: o)) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[NRM] <forall(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[FIN(forall2(x$3).not(x$3: n and not(x$3: o)) => (!(x$4).(x$4: o => x$4: q) => x: q))] <FIN(forall2(x$3).not(x$3: n and not(x$3: o)) => (!(x$4).(x$4: o => x$4: q) => x: q) | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)) |- forall(x$3).(x$3: n => x$3: o) => (!(x$4).(x$4: o => x$4: q) => x: q)) | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)) |- forall2(x$3).not(x$3: n and not(x$3: o)) => (!(x$4).(x$4: o => x$4: q) => x: q)) | 11)>
+[ALL9] <forall2(x$3).not(x$3: n and not(x$3: o)) => (!(x$4).(x$4: o => x$4: q) => x: q)>
+[STOP_1] <x$4: q>
+[IMP4_1] <x$4: o => x$4: q>
+[ALL7(3)] <!(x$4).(x$4: o => x$4: q) => x: q>
+[FIN(x$4: o => x$4: q)] <FIN(x$4: o => x$4: q | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)),!(x$3).not(x$3: n and not(x$3: o)) |- !(x$4).(x$4: o => x$4: q) => x: q) | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)),!(x$3).not(x$3: n and not(x$3: o)) |- forall(x$4).(x$4: o => x$4: q) => x: q) | 13)>
+[NRM13] <forall(x$4).(x$4: o => x$4: q) => x: q>
+[STOP_NORM] <forall2(x$4).not(x$4: o and not(x$4: q)) => x: q>
+[NRM] <forall(x$4).(x$4: o => x$4: q) => x: q>
+[FIN(forall2(x$4).not(x$4: o and not(x$4: q)) => x: q)] <FIN(forall2(x$4).not(x$4: o and not(x$4: q)) => x: q | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)),!(x$3).not(x$3: n and not(x$3: o)) |- forall(x$4).(x$4: o => x$4: q) => x: q) | (Hyp,(x: m),!(x$2).not(x$2: m and not(x$2: n)),!(x$3).not(x$3: n and not(x$3: o)) |- forall2(x$4).not(x$4: o and not(x$4: q)) => x: q) | 14)>
+[ALL9] <forall2(x$4).not(x$4: o and not(x$4: q)) => x: q>
+[STOP] <x: q>
+[IMP4] <not(x: q) => FAUX>
+[INS] <FAUX>
+[FIN_INS(not(x: o))] <__INSTANCIATION(not(x: o)) => (__INSTANCIATION(x: n) => FAUX)>
+[IMP4] <not(x: o) => (__INSTANCIATION(x: n) => FAUX)>
+[FIN_INS(x: n)] <__INSTANCIATION(x: n) => FAUX>
+[IMP4] <x: n => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

@@ -1,0 +1,15 @@
+﻿ [AXM9] &
+ [NOT1] &
+ [STOP] &
+ [ALL8(3)] &
+ [XST6] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and 1+x<=0) => not(#y.(1+y<=0)))] &
+ [STOP_NORM] &
+ [AR3_F(-x | 1+x)] &
+ [NRM15] &
+ [NRM] &
+ [FIN(-x<=0)] &
+ [STOP_1] &
+ [ALL7(1)] &
+  (!x.(-x<=0) => not(#y.(1+y<=0)))

@@ -1,0 +1,46 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,b,c | FAUX)] &
+ [INSTANCIATION(!(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) | a,b,c | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a,c: f)] &
+ [IMP4] &
+ [AR10(a,b: f)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$6,x$4: f)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$3,x$2: f => x$2: t and x$3: s)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c).(!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) and a,b: f and a,c: f => b = c))

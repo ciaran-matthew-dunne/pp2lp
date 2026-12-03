@@ -1,0 +1,119 @@
+[AND4] <!(x$2).(x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 or x$2: s6 or x$2: s7 or x$2: s8 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1) and !(x$3).(x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 or x$3: s3 or x$3: s2 or x$3: s1 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8)>
+[ALL8(1)] <!(x$3).(x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 or x$3: s3 or x$3: s2 or x$3: s1 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8)>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 or x$3: s3 or x$3: s2 or x$3: s1 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s1 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))>
+[OR1] <not(x$3: s1 or x$3: s2) => (not(x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))))>
+[AXM2] <not(x$3: s1) => (not(x$3: s2) => (not(x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))))>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 or x$3: s3 or x$3: s2 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s2 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))>
+[OR1] <not(x$3: s1 or x$3: s2) => (not(x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))))>
+[AXM6] <not(x$3: s1) => (not(x$3: s2) => (not(x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))))>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 or x$3: s3 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s3 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))>
+[AXM6] <not(x$3: s1 or x$3: s2) => (not(x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))))>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 or x$3: s4 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s4 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))>
+[AXM6] <not(x$3: s1 or x$3: s2 or x$3: s3) => (not(x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))))>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 or x$3: s5 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s5 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[AXM6] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4) => (not(x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8)))>
+[OR3] <x$3: s8 or x$3: s7 or x$3: s6 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s6 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[AXM6] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5) => (not(x$3: s6) => (not(x$3: s7) => x$3: s8))>
+[OR3] <x$3: s8 or x$3: s7 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[IMP4] <x$3: s7 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR1] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[AXM6] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6) => (not(x$3: s7) => x$3: s8)>
+[IMP4] <x$3: s8 => x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[OR4] <x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7 or x$3: s8>
+[AXM4] <not(x$3: s1 or x$3: s2 or x$3: s3 or x$3: s4 or x$3: s5 or x$3: s6 or x$3: s7) => x$3: s8>
+[ALL8(1)] <!(x$2).(x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 or x$2: s6 or x$2: s7 or x$2: s8 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1)>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 or x$2: s6 or x$2: s7 or x$2: s8 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s8 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))>
+[OR1] <not(x$2: s8 or x$2: s7) => (not(x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))))>
+[AXM2] <not(x$2: s8) => (not(x$2: s7) => (not(x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))))>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 or x$2: s6 or x$2: s7 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s7 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))>
+[OR1] <not(x$2: s8 or x$2: s7) => (not(x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))))>
+[AXM6] <not(x$2: s8) => (not(x$2: s7) => (not(x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))))>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 or x$2: s6 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s6 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))>
+[AXM6] <not(x$2: s8 or x$2: s7) => (not(x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))))>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 or x$2: s5 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s5 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))>
+[AXM6] <not(x$2: s8 or x$2: s7 or x$2: s6) => (not(x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))))>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 or x$2: s4 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s4 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[AXM6] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5) => (not(x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1)))>
+[OR3] <x$2: s1 or x$2: s2 or x$2: s3 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s3 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[AXM6] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4) => (not(x$2: s3) => (not(x$2: s2) => x$2: s1))>
+[OR3] <x$2: s1 or x$2: s2 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[IMP4] <x$2: s2 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR1] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>
+[AXM6] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3) => (not(x$2: s2) => x$2: s1)>
+[IMP4] <x$2: s1 => x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[OR4] <x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2 or x$2: s1>
+[AXM4] <not(x$2: s8 or x$2: s7 or x$2: s6 or x$2: s5 or x$2: s4 or x$2: s3 or x$2: s2) => x$2: s1>

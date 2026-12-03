@@ -1,0 +1,13 @@
+﻿ [ECTR3] &
+ [STOP] &
+ [IMP4] &
+ [AR9(x-y)] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+a)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,y).(x-a<=0 and -x+a<=0 and x-y<=0 => a-y<=0))

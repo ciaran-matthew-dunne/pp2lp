@@ -1,0 +1,6 @@
+[ALL8(1)] <!(a,b,c).(a = b and b = c and not(c = a) => FAUX)>
+[AND3] <a = b and b = c and not(c = a) => FAUX>
+[AND3] <a = b and b = c => (not(c = a) => FAUX)>
+[OPR1(1)] <a = b => (b = c => (not(c = a) => FAUX))>
+[OPR1(1)] <b = c => (not(c = b) => FAUX)>
+[EVR1] <not(c = c) => FAUX>

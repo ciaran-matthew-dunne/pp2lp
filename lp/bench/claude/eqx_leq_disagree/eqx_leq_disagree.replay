@@ -1,0 +1,14 @@
+[ALL8(1)] <!(x,z,y).(x-z<=0 and 1+z-y<=0 => not(x-y<=0 and -x+y<=0))>
+[AND3] <x-z<=0 and 1+z-y<=0 => not(x-y<=0 and -x+y<=0)>
+[IMP4] <x-z<=0 => (1+z-y<=0 => not(x-y<=0 and -x+y<=0))>
+[AR9(1+z-y)] <1+z-y<=0 => not(x-y<=0 and -x+y<=0)>
+[IMP4] <1+z-y<=0 => not(x-y<=0 and -x+y<=0)>
+[AND2] <not(x-y<=0 and -x+y<=0)>
+[IMP4] <x-y<=0 => not(-x+y<=0)>
+[STOP] <not(-x+y<=0)>
+[NOT1] <not(not(-x+y<=0)) => FAUX>
+[AR8] < -x+y<=0 => FAUX>
+[IMP4] <y = x => (-x+y<=0 => FAUX)>
+[AR12] < -x+y<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] <1-x+z<=0 => FAUX>

@@ -1,6 +1,6 @@
 # Builds the engine, checks the lp/ library from a cold cache, and runs the og
-# suite (the only suite whose replays are in the repository — the others need
-# Atelier B to generate them) on Linux and macOS.
+# and prv suites from the replays in the repository, on Linux and macOS.
+# (claude is left out: it has known failures, so it cannot gate a build.)
 name: ci
 on:
   push:
@@ -38,3 +38,6 @@ jobs:
       - run: opam exec -- python3 lp/bench/test_cli.py
       - run: opam exec -- ./pp2lp run og -q
       - run: opam exec -- ./pp2lp check og -q
+      # prv's heaviest replays take ~15 CPU-s to check on a laptop; allow slow runners.
+      - run: opam exec -- ./pp2lp run prv -q --timeout 120
+      - run: opam exec -- ./pp2lp check prv -q --timeout 120

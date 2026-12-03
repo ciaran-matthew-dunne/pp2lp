@@ -1,0 +1,22 @@
+[ALL8(1)] <!x.(x: s or x: t and (x: s or x: u) => x: s or (x: t and x: u))>
+[AND3] <x: s or x: t and (x: s or x: u) => x: s or (x: t and x: u)>
+[OR3] <x: s or x: t => (x: s or x: u => x: s or (x: t and x: u))>
+[IMP4] <x: t => (x: s or x: u => x: s or (x: t and x: u))>
+[OR3] <x: s or x: u => x: s or (x: t and x: u)>
+[IMP4] <x: u => x: s or (x: t and x: u)>
+[OR4] <x: s or (x: t and x: u)>
+[IMP4] <not(x: s) => x: t and x: u>
+[AND4] <x: t and x: u>
+[AXM3] <x: u>
+[AXM3] <x: t>
+[IMP4] <x: s => x: s or (x: t and x: u)>
+[OR4] <x: s or (x: t and x: u)>
+[AXM2] <not(x: s) => x: t and x: u>
+[IMP4] <x: s => (x: s or x: u => x: s or (x: t and x: u))>
+[OR3] <x: s or x: u => x: s or (x: t and x: u)>
+[IMP4] <x: u => x: s or (x: t and x: u)>
+[OR4] <x: s or (x: t and x: u)>
+[AXM2] <not(x: s) => x: t and x: u>
+[IMP5(1)] <x: s => x: s or (x: t and x: u)>
+[OR4] <x: s or (x: t and x: u)>
+[AXM2] <not(x: s) => x: t and x: u>

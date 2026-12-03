@@ -1,0 +1,20 @@
+[STOP_1] <x$0: t>
+[IMP4_1] <x$0: s => x$0: t>
+[ALL7(1)] <!(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)>
+[FIN(x$0: s => x$0: t)] <FIN(x$0: s => x$0: t | (Hyp |- !(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)) | (Hyp |- forall(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)) | 2)>
+[NRM13] <forall(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s and x: u => x: t and x: u)>
+[NRM] <forall(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s and x: u => x: t and x: u))] <FIN(forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s and x: u => x: t and x: u) | (Hyp |- forall(x$0).(x$0: s => x$0: t) => !x.(x: s and x: u => x: t and x: u)) | (Hyp |- forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s and x: u => x: t and x: u)) | 3)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: t)) => !x.(x: s and x: u => x: t and x: u)>
+[ALL8(3)] <!x.(x: s and x: u => x: t and x: u)>
+[AND3] <x: s and x: u => x: t and x: u>
+[IMP4] <x: s => (x: u => x: t and x: u)>
+[AR10(x: u)] <x: u => x: t and x: u>
+[IMP4] <x: u => x: t and x: u>
+[AND4] <x: t and x: u>
+[AXM3] <x: u>
+[STOP] <x: t>
+[IMP4] <not(x: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

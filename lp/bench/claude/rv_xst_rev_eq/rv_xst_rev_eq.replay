@@ -1,0 +1,13 @@
+[ALL8(1)] <!a.#x.(a = x)>
+[STOP_1] <not(a = x)>
+[XST8(1)] <#x.(a = x)>
+[FIN(not(a = x))] <FIN(not(a = x) | (Hyp |- #x.(a = x)) | (Hyp |- !x.not(a = x) => FAUX) | 3)>
+[STOP_1] <not(a = x)>
+[ALL7(1)] <!x.not(a = x) => FAUX>
+[FIN(not(a = x))] <FIN(not(a = x) | (Hyp |- !x.not(a = x) => FAUX) | (Hyp |- forall(x).not(a = x) => FAUX) | 4)>
+[NRM14] <forall(x).not(a = x) => FAUX>
+[NRM23(1)] <forall2(x).not(VRAI and a = x) => FAUX>
+[STOP_NORM] <not(VRAI) => FAUX>
+[NRM] <forall(x).not(a = x) => FAUX>
+[FIN(not(VRAI) => FAUX)] <FIN(not(VRAI) => FAUX | (Hyp |- forall(x).not(a = x) => FAUX) | (Hyp |- not(VRAI) => FAUX) | 5)>
+[VR1] <not(VRAI) => FAUX>

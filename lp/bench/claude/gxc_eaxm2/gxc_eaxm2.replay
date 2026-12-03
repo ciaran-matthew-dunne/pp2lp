@@ -1,0 +1,3 @@
+[ALL8(1)] <!(a,b).(a = b => (not(b = a) => p))>
+[OPR1(1)] <a = b => (not(b = a) => p)>
+[EVR1] <not(b = b) => p>

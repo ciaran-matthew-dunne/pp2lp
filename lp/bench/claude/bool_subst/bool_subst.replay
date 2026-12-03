@@ -1,0 +1,5 @@
+[ALL8(1)] <!(x,y).(x = TRUE and x = y => y = TRUE)>
+[AND3] <x = TRUE and x = y => y = TRUE>
+[OPR1(1)] <x = TRUE => (x = y => y = TRUE)>
+[OPR2(1)] <TRUE = y => y = TRUE>
+[EVR4] <TRUE = TRUE>

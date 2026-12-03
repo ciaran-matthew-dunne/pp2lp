@@ -1,0 +1,13 @@
+﻿ [AXM2] &
+ [IMP4] &
+ [AXM6] &
+ [IMP4] &
+ [OR3] &
+ [AXM4] &
+ [IMP4] &
+ [AR10(not(a1))] &
+ [IMP4] &
+ [OR3] &
+ [AND3] &
+ [AND3] &
+  (a1 or a2 or a3 and not(a1) and not(a2) => a3)

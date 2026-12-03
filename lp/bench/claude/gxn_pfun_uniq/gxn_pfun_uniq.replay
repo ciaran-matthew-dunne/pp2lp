@@ -1,0 +1,42 @@
+[ALL8(1)] <!(a,b,c).(!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) and a,b: f and a,c: f => b = c)>
+[AND3] <!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) and a,b: f and a,c: f => b = c>
+[AND3] <!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) and a,b: f => (a,c: f => b = c)>
+[AND3] <!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) and !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))>
+[STOP_1] <x$2: t>
+[STOP_1] <x$3: s>
+[AND4_1] <x$3: s and x$2: t>
+[IMP4_1] <x$3,x$2: f => x$3: s and x$2: t>
+[ALL7(1)] <!(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[FIN(x$3,x$2: f => x$2: t and x$3: s)] <FIN(x$3,x$2: f => x$2: t and x$3: s | (Hyp |- !(x$3,x$2).(x$3,x$2: f => x$3: s and x$2: t) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | (Hyp |- forall(x$3,x$2).(x$3,x$2: f => x$2: t and x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | 6)>
+[NRM6] <forall(x$3,x$2).(x$3,x$2: f => x$2: t and x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[NRM13] <forall(x$3,x$2).(x$3,x$2: f => x$2: t) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))>
+[STOP_NORM] <forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))>
+[NRM] <forall(x$3,x$2).(x$3,x$2: f => x$2: t and x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))))] <FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | (Hyp |- forall(x$3,x$2).(x$3,x$2: f => x$2: t and x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | (Hyp |- forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))) | 7)>
+[ALL9] <forall2(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) => (forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))>
+[NRM13] <forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[STOP_NORM] <forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[NRM] <forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))))] <FIN(forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) |- forall(x$3,x$2).(x$3,x$2: f => x$3: s) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)) |- forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))) | 9)>
+[ALL9] <forall2(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) => (!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c)))>
+[STOP_1] <x$5 = x$4>
+[IMP4_1] <x$6,x$4: f => x$5 = x$4>
+[AR10_1(x$6,x$4: f)] <x$6,x$4: f => x$5 = x$4>
+[IMP4_1] <x$6,x$5: f => (x$6,x$4: f => x$5 = x$4)>
+[AND3_1] <x$6,x$5: f and x$6,x$4: f => x$5 = x$4>
+[ALL7(3)] <!(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))>
+[FIN(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4))] <FIN(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)),!(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) |- !(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)),!(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) |- forall(x$6,x$5,x$4).(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4)) => (a,b: f => (a,c: f => b = c))) | 11)>
+[NRM5] <forall(x$6,x$5,x$4).(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4)) => (a,b: f => (a,c: f => b = c))>
+[NRM13] <forall(x$6,x$5,x$4).(x$6,x$5: f and x$6,x$4: f => x$5 = x$4) => (a,b: f => (a,c: f => b = c))>
+[STOP_NORM] <forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c))>
+[NRM] <forall(x$6,x$5,x$4).(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4)) => (a,b: f => (a,c: f => b = c))>
+[FIN(forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c)))] <FIN(forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c)) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)),!(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) |- forall(x$6,x$5,x$4).(x$6,x$5: f => (x$6,x$4: f => x$5 = x$4)) => (a,b: f => (a,c: f => b = c))) | (Hyp,!(x$3,x$2).not(x$3,x$2: f and not(x$2: t)),!(x$3,x$2).not(x$3,x$2: f and not(x$3: s)) |- forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c))) | 12)>
+[ALL9] <forall2(x$6,x$5,x$4).not(x$6,x$5: f and x$6,x$4: f and not(x$5 = x$4)) => (a,b: f => (a,c: f => b = c))>
+[AR10(a,b: f)] <a,b: f => (a,c: f => b = c)>
+[IMP4] <a,b: f => (a,c: f => b = c)>
+[AR10(a,c: f)] <a,c: f => b = c>
+[IMP4] <a,c: f => b = c>
+[STOP] <b = c>
+[IMP4] <not(b = c) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

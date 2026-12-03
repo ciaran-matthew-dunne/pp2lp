@@ -1,0 +1,2 @@
+[ALL8(1)] <!(x$2).(x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 and x$2: s5 and x$2: s6 and x$2: s7 and x$2: s8 and x$2: s9 and x$2: s10 and x$2: s11 and x$2: s12 and x$2: s13 and x$2: s14 and x$2: s15 and x$2: s16 and x$2: s17 => x$2: s9)>
+[AXM8] <x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 and x$2: s5 and x$2: s6 and x$2: s7 and x$2: s8 and x$2: s9 and x$2: s10 and x$2: s11 and x$2: s12 and x$2: s13 and x$2: s14 and x$2: s15 and x$2: s16 and x$2: s17 => x$2: s9>

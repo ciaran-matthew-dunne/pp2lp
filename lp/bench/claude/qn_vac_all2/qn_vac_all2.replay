@@ -1,0 +1,10 @@
+[ALL8(1)] <!a.(!x.!y.(a: s) => a: s)>
+[ALL3] <!x.!y.(a: s) => a: s>
+[STOP_1] <a: s>
+[ALL7(1)] <!(x,y).(a: s) => a: s>
+[FIN(a: s)] <FIN(a: s | (Hyp |- !(x,y).(a: s) => a: s) | (Hyp |- forall(x,y).(a: s) => a: s) | 4)>
+[NRM1] <forall(x,y).(a: s) => a: s>
+[STOP_NORM] <a: s => a: s>
+[NRM] <forall(x,y).(a: s) => a: s>
+[FIN(a: s => a: s)] <FIN(a: s => a: s | (Hyp |- forall(x,y).(a: s) => a: s) | (Hyp |- a: s => a: s) | 5)>
+[AXM7] <a: s => a: s>

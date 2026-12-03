@@ -1,0 +1,3 @@
+[ALL8(1)] <!(x,y).(x = y or not(x = y))>
+[OR4] <x = y or not(x = y)>
+[AXM7] <not(x = y) => not(x = y)>

@@ -1,0 +1,48 @@
+[ALL8(1)] <!(x,y).(!(x$2).(x$2 = x => x$2: s) and !(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[AND3] <!(x$2).(x$2 = x => x$2: s) and !(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[STOP_1] <x: s>
+[IMP4_1] <x$2 = x => x: s>
+[OPR1_1(1)] <x$2 = x => x$2: s>
+[ALL7(1)] <!(x$2).(x$2 = x => x$2: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[FIN(x$2 = x => x: s)] <FIN(x$2 = x => x: s | (Hyp |- !(x$2).(x$2 = x => x$2: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | (Hyp |- forall(x$2).(x$2 = x => x: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | 4)>
+[NRM3] <forall(x$2).(x$2 = x => x: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[STOP_NORM] <(x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) and (!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)))>
+[NRM] <forall(x$2).(x$2 = x => x: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[FIN((x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) and (!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))))] <FIN((x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) and (!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | (Hyp |- forall(x$2).(x$2 = x => x: s) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | (Hyp |- (x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) and (!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)))) | 5)>
+[AND4] <(x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) and (!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)))>
+[STOP_1] <not(x$2 = x)>
+[ALL7(1)] <!(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[FIN(not(x$2 = x))] <FIN(not(x$2 = x) | (Hyp |- !(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | (Hyp |- forall(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | 7)>
+[NRM14] <forall(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[NRM22(1)] <forall2(x$2).not(VRAI and x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[STOP_NORM] <not(VRAI) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[NRM] <forall(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[FIN(not(VRAI) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)))] <FIN(not(VRAI) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp |- forall(x$2).not(x$2 = x) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | (Hyp |- not(VRAI) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | 8)>
+[VR1] <not(VRAI) => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[IMP4] <x: s => (!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[STOP_1] <y: s>
+[IMP4_1] <x$3 = y => y: s>
+[OPR1_1(2)] <x$3 = y => x$3: s>
+[ALL7(3)] <!(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[FIN(x$3 = y => y: s)] <FIN(x$3 = y => y: s | (Hyp,(x: s) |- !(x$3).(x$3 = y => x$3: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp,(x: s) |- forall(x$3).(x$3 = y => y: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | 9)>
+[NRM3] <forall(x$3).(x$3 = y => y: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[STOP_NORM] <(y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)) and (!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[NRM] <forall(x$3).(x$3 = y => y: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[FIN((y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)) and (!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)))] <FIN((y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)) and (!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp,(x: s) |- forall(x$3).(x$3 = y => y: s) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp,(x: s) |- (y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)) and (!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s))) | 10)>
+[AND4] <(y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)) and (!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s))>
+[STOP_1] <not(x$3 = y)>
+[ALL7(3)] <!(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[FIN(not(x$3 = y))] <FIN(not(x$3 = y) | (Hyp,(x: s) |- !(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp,(x: s) |- forall(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | 12)>
+[NRM14] <forall(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[NRM22(1)] <forall2(x$3).not(VRAI and x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[STOP_NORM] <not(VRAI) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[NRM] <forall(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[FIN(not(VRAI) => !(x$4).(x$4 = x or x$4 = y => x$4: s))] <FIN(not(VRAI) => !(x$4).(x$4 = x or x$4 = y => x$4: s) | (Hyp,(x: s) |- forall(x$3).not(x$3 = y) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | (Hyp,(x: s) |- not(VRAI) => !(x$4).(x$4 = x or x$4 = y => x$4: s)) | 13)>
+[VR1] <not(VRAI) => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[IMP4] <y: s => !(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[ALL8(3)] <!(x$4).(x$4 = x or x$4 = y => x$4: s)>
+[OR3] <x$4 = x or x$4 = y => x$4: s>
+[OPR1(2)] <x$4 = y => x$4: s>
+[AXM3] <y: s>
+[OPR1(2)] <x$4 = x => x$4: s>
+[AXM3] <x: s>

@@ -1,0 +1,37 @@
+﻿ [AXM2] &
+ [AXM2] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+ [AXM3] &
+ [AXM2] &
+ [OR4] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$3: t)] &
+ [IMP4] &
+ [AND3] &
+ [AXM3] &
+ [AXM4] &
+ [OR4] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$3: u)] &
+ [IMP4] &
+ [AND3] &
+ [OR3] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(x$2: s and (x$2: t or x$2: u) => x$2: s and x$2: t or (x$2: s and x$2: u)) and !(x$3).(x$3: s and x$3: t or (x$3: s and x$3: u) => x$3: s and (x$3: t or x$3: u)))

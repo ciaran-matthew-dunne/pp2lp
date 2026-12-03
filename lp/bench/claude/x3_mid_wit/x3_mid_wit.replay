@@ -1,0 +1,41 @@
+[ALL8(1)] <!(a,c).(a: s and f(a) = c and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = c))>
+[AND3] <a: s and f(a) = c and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = c)>
+[AND3] <a: s and f(a) = c => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = c))>
+[IMP4] <a: s => (f(a) = c => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = c)))>
+[OPR2(2)] <f(a) = c => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = c))>
+[STOP_1] <x$4,f(x$4): f>
+[IMP4_1] <x$4,x$5: f => x$4,f(x$4): f>
+[ALL8_1(3)] <!(x$5).(x$4,x$5: f => x$4,f(x$4): f)>
+[XST7_1(2)] <#(x$5).(x$4,x$5: f) => x$4,f(x$4): f>
+[ALL7(3)] <!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] <FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f) | (Hyp,(a: s) |- !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))) | (Hyp,(a: s) |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))) | 7)>
+[NRM8(2)] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[NRM13] <forall(x$4,x$5).(x$4,x$5: f => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[STOP_NORM] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[NRM] <forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(x: s and f(x) = y and y = f(a)))] <FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(x: s and f(x) = y and y = f(a)) | (Hyp,(a: s) |- forall(x$4).!(x$5).(x$4,x$5: f => x$4,f(x$4): f) => #x.#y.(x: s and f(x) = y and y = f(a))) | (Hyp,(a: s) |- forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(x: s and f(x) = y and y = f(a))) | 8)>
+[ALL9] <forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.#y.(x: s and f(x) = y and y = f(a))>
+[XST4] <#x.#y.(x: s and f(x) = y and y = f(a))>
+[STOP_1] <not(f(x) = f(a))>
+[IMP4_1] <f(x) = y => not(f(x) = f(a))>
+[OPR2_1(2)] <f(x) = y => not(y = f(a))>
+[IMP4_1] <x: s => (f(x) = y => not(y = f(a)))>
+[AND3_1] <x: s and f(x) = y => not(y = f(a))>
+[AND2_1] <not(x: s and f(x) = y and y = f(a))>
+[XST8(3)] <#(x,y).(x: s and f(x) = y and y = f(a))>
+[FIN(x: s => (f(x) = y => not(f(x) = f(a))))] <FIN(x: s => (f(x) = y => not(f(x) = f(a))) | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- #(x,y).(x: s and f(x) = y and y = f(a))) | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- !(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX) | 11)>
+[STOP_1] <not(f(x) = f(a))>
+[IMP4_1] <f(x) = y => not(f(x) = f(a))>
+[AR10_1(f(x) = y)] <f(x) = y => not(f(x) = f(a))>
+[IMP4_1] <x: s => (f(x) = y => not(f(x) = f(a)))>
+[ALL7(3)] <!(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX>
+[FIN(x: s => (f(x) = y => not(f(x) = f(a))))] <FIN(x: s => (f(x) = y => not(f(x) = f(a))) | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- !(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX) | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- forall(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX) | 12)>
+[NRM5] <forall(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX>
+[NRM12] <forall(x,y).(x: s and f(x) = y => not(f(x) = f(a))) => FAUX>
+[NRM21] <forall2(x,y).not(x: s and f(x) = y and f(x) = f(a)) => FAUX>
+[STOP_NORM] <forall2(x).not(x: s and f(x) = f(a)) => FAUX>
+[NRM] <forall(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX>
+[FIN(forall2(x).not(x: s and f(x) = f(a)) => FAUX)] <FIN(forall2(x).not(x: s and f(x) = f(a)) => FAUX | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- forall(x,y).(x: s => (f(x) = y => not(f(x) = f(a)))) => FAUX) | (Hyp,(a: s),!(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) |- forall2(x).not(x: s and f(x) = f(a)) => FAUX) | 13)>
+[ALL9] <forall2(x).not(x: s and f(x) = f(a)) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

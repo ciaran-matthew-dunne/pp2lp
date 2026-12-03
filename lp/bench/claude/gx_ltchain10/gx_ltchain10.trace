@@ -1,0 +1,32 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(1+x1-x10 | -x1+x10)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(1+x9-x10)] &
+ [IMP4] &
+ [AR9(1+x8-x9)] &
+ [IMP4] &
+ [AR9(1+x7-x8)] &
+ [IMP4] &
+ [AR9(1+x6-x7)] &
+ [IMP4] &
+ [AR9(1+x5-x6)] &
+ [IMP4] &
+ [AR9(1+x4-x5)] &
+ [IMP4] &
+ [AR9(1+x3-x4)] &
+ [IMP4] &
+ [AR9(1+x2-x3)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x1,x2,x3,x4,x5,x6,x7,x8,x9,x10).(1+x1-x2<=0 and 1+x2-x3<=0 and 1+x3-x4<=0 and 1+x4-x5<=0 and 1+x5-x6<=0 and 1+x6-x7<=0 and 1+x7-x8<=0 and 1+x8-x9<=0 and 1+x9-x10<=0 => 1+x1-x10<=0))

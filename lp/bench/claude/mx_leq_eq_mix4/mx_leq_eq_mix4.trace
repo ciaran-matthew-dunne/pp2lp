@@ -1,0 +1,22 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x-z<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(w-z | 1-w+z)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(y-z)] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+y)] &
+ [IMP4] &
+ [AND3] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(w,x,y,z).(w-x<=0 and (x-y<=0 and -x+y<=0) and y-z<=0 => w-z<=0))

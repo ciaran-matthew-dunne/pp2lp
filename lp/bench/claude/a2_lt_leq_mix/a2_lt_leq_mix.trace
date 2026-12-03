@@ -1,0 +1,11 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(1+x-z | -x+z)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(y-z)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z).(1+x-y<=0 and y-z<=0 => 1+x-z<=0))

@@ -1,0 +1,21 @@
+[ALL3] <!(w$0).!x.!y.!(z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[ALL3] <!(w$0,x).!y.!(z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[ALL3] <!(w$0,x,y).!(z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[STOP_1] <z$0: d>
+[IMP4_1] <w$0: a => z$0: d>
+[ALL7(1)] <!(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[FIN(w$0: a => z$0: d)] <FIN(w$0: a => z$0: d | (Hyp |- !(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)) | (Hyp |- forall(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)) | 5)>
+[NRM13] <forall(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[NRM26] <forall2(w$0,x,y,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d)>
+[NRM26] <forall2(w$0,y,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d)>
+[STOP_NORM] <forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d)>
+[NRM] <forall(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)>
+[FIN(forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d))] <FIN(forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d) | (Hyp |- forall(w$0,x,y,z$0).(w$0: a => z$0: d) => !z.!w.(w: a => z: d)) | (Hyp |- forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d)) | 6)>
+[ALL9] <forall2(w$0,z$0).not(w$0: a and not(z$0: d)) => !z.!w.(w: a => z: d)>
+[ALL4] <!z.!w.(w: a => z: d)>
+[ALL8(3)] <!(z,w).(w: a => z: d)>
+[IMP4] <w: a => z: d>
+[STOP] <z: d>
+[IMP4] <not(z: d) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

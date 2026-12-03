@@ -1,0 +1,102 @@
+[AND3] <a or b or c or d and (a => z) and (b => z) and (c => z) and (d => z) => z>
+[AND3] <a or b or c or d and (a => z) and (b => z) and (c => z) => (d => z => z)>
+[AND3] <a or b or c or d and (a => z) and (b => z) => (c => z => (d => z => z))>
+[AND3] <a or b or c or d and (a => z) => (b => z => (c => z => (d => z => z)))>
+[OR3] <a or b or c or d => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP4] <d => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP3] <a => z => (b => z => (c => z => (d => z => z)))>
+[IMP4] <z => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP5(1)] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(b) => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(a) => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP4] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(b) => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP4] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[IMP3] <d => z => z>
+[AXM7] <z => z>
+[AXM2] <not(d) => z>
+[OR3] <a or b or c => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP4] <c => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP3] <a => z => (b => z => (c => z => (d => z => z)))>
+[IMP4] <z => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP5(1)] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(c) => (d => z => z)>
+[IMP4] <not(b) => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(c) => (d => z => z)>
+[IMP4] <not(a) => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP4] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(c) => (d => z => z)>
+[IMP4] <not(b) => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP4] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(c) => (d => z => z)>
+[OR3] <a or b => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP4] <b => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP3] <a => z => (b => z => (c => z => (d => z => z)))>
+[IMP4] <z => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP5(1)] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(b) => (c => z => (d => z => z))>
+[IMP4] <not(a) => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP4] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(b) => (c => z => (d => z => z))>
+[IMP4] <a => (a => z => (b => z => (c => z => (d => z => z))))>
+[IMP3] <a => z => (b => z => (c => z => (d => z => z)))>
+[IMP4] <z => (b => z => (c => z => (d => z => z)))>
+[IMP3] <b => z => (c => z => (d => z => z))>
+[IMP5(1)] <z => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(b) => (c => z => (d => z => z))>
+[IMP3] <c => z => (d => z => z)>
+[IMP5(1)] <z => (d => z => z)>
+[AXM4] <d => z => z>
+[IMP4] <not(c) => (d => z => z)>
+[AXM4] <d => z => z>
+[AXM2] <not(a) => (b => z => (c => z => (d => z => z)))>

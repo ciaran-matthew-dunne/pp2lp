@@ -1,0 +1,8 @@
+[ALL8(1)] <!(x,a,b).(x = a or x = b and not(x = b) => x = a)>
+[AND3] <x = a or x = b and not(x = b) => x = a>
+[OR3] <x = a or x = b => (not(x = b) => x = a)>
+[OPR1(1)] <x = b => (not(x = b) => x = a)>
+[EVR1] <not(b = b) => b = a>
+[OPR1(1)] <x = a => (not(x = b) => x = a)>
+[IMP4] <not(a = b) => a = a>
+[EVR4] <a = a>

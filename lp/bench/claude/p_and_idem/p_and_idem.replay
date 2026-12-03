@@ -1,0 +1,6 @@
+[EQV4] <(a and a) <=> a>
+[AXM8] <a and a => a>
+[IMP4] <a => a and a>
+[AND4] <a and a>
+[AXM3] <a>
+[AXM3] <a>

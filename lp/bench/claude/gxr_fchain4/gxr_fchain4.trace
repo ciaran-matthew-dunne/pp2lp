@@ -1,0 +1,976 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),f4(f3(f2(f1(a)))),x$29 | FAUX)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),f4(f3(f2(f1(a)))),x$29 | FAUX)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,f4(f3(f2(f1(a)))) | x$31 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$32,f4(f3(f2(f1(a)))) | x$32 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$33,f4(f3(f2(f1(a)))) | x$33 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$34,f4(f3(f2(f1(a)))) | x$34 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$35,f4(f3(f2(f1(a)))) | x$35 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$30,f4(f3(f2(f1(a)))) | x$30 = f4(f3(f2(f1(a)))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(x$8)),x$32,f4(f3(f2(x$8))) | x$32 = f4(f3(f2(x$8))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(x$8)),x$34,f4(f3(f2(x$8))) | x$34 = f4(f3(f2(x$8))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(x$8)),x$35,f4(f3(f2(x$8))) | x$35 = f4(f3(f2(x$8))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(x$8)),x$33,f4(f3(f2(x$8))) | x$33 = f4(f3(f2(x$8))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(x$8)),x$31,f4(f3(f2(x$8))) | x$31 = f4(f3(f2(x$8))))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$15),x$34,f4(f3(x$15)) | x$34 = f4(f3(x$15)))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$15),x$33,f4(f3(x$15)) | x$33 = f4(f3(x$15)))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$15),x$35,f4(f3(x$15)) | x$35 = f4(f3(x$15)))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$15),x$32,f4(f3(x$15)) | x$32 = f4(f3(x$15)))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | x$22,x$33,f4(x$22) | x$33 = f4(x$22))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | x$22,x$34,f4(x$22) | x$34 = f4(x$22))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | x$22,x$35,f4(x$22) | x$35 = f4(x$22))] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,x$30 | x$31 = x$30)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$32,x$30 | x$32 = x$30)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$33,x$30 | x$33 = x$30)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$34,x$30 | x$34 = x$30)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$35,x$30 | x$35 = x$30)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),f4(f3(x$16)),x$34 | f4(f3(x$16)) = x$34)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),x$29,x$34 | x$29 = x$34)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),f4(f3(x$16)),x$35 | f4(f3(x$16)) = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),x$29,x$35 | x$29 = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),f4(f3(x$16)),x$33 | f4(f3(x$16)) = x$33)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),x$29,x$33 | x$29 = x$33)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(x$16),f4(f3(x$16)),x$29 | f4(f3(x$16)) = x$29)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,x$35 | x$31 = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$32,x$35 | x$32 = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$33,x$35 | x$33 = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,x$34 | x$31 = x$34)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$32,x$34 | x$32 = x$34)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$33,x$34 | x$33 = x$34)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,x$33 | x$31 = x$33)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$32,x$33 | x$32 = x$33)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | x$23,x$34,x$35 | x$34 = x$35)] &
+ [INSTANCIATION(!(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) | f3(f2(f1(a))),x$31,x$32 | x$31 = x$32)] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(x$16) | not(!(x$29).not(f3(x$16),x$29: f4)))] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | x$24,x$35 | x$24,f4(x$24): f4)] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | x$23,x$34 | x$23,f4(x$23): f4)] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | x$25,x$35 | x$25,f4(x$25): f4)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(f1(a))),x$31: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(f1(a))),x$32: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(x$8)),x$32: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$25,x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$23,x$34: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$23,x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(f3(f2(f1(a))),x$33: f4)] &
+ [IMP4] &
+ [AR10(f3(f2(f1(a))),x$34: f4)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(f1(a))),x$35: f4)] &
+ [NEWHYP(f3(f2(f1(a))),x$34: f4)] &
+ [NEWHYP(f3(f2(f1(a))),x$33: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$22,x$33: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(x$8)),x$34: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$15),x$34: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$22,x$34: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(x$8)),x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$22,x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$15),x$33: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$15),x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(f2(x$8)),x$33: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(f3(x$16),f4(f3(x$16)): f4)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$16),x$29: f4)] &
+ [NEWHYP(f3(x$16),f4(f3(x$16)): f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$16),x$33: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f3(x$16),x$35: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(f3(x$16),x$34: f4)] &
+ [IMP4] &
+ [AR10(x$24 = f3(x$16))] &
+ [IMP4] &
+ [AR10(f2(f1(a)),f3(x$16): f3)] &
+ [IMP4] &
+ [AR10(x$15,f3(x$16): f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(x$8),f3(x$16): f3)] &
+ [NEWHYP(x$15,f3(x$16): f3)] &
+ [NEWHYP(f2(f1(a)),f3(x$16): f3)] &
+ [NEWHYP(x$24 = f3(x$16))] &
+ [NEWHYP(f3(x$16),x$34: f4)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(f3(x$16): s3)] &
+ [EIMP52] &
+ [FIN_INS(x$22 = x$24)] &
+ [EIMP52] &
+ [FIN_INS(x$23 = x$24)] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(f1(a))) = x$24)] &
+ [EIMP52] &
+ [FIN_INS(x$22 = x$25)] &
+ [IMP4] &
+ [FIN_INS(f3(x$16) = x$25)] &
+ [EIMP52] &
+ [FIN_INS(x$23 = x$25)] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(f1(a))) = x$25)] &
+ [EIMP52] &
+ [FIN_INS(x$25 = x$24)] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(x$8)) = x$25)] &
+ [EIMP52] &
+ [FIN_INS(f3(x$15) = x$25)] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(x$8)) = x$24)] &
+ [EIMP52] &
+ [FIN_INS(f3(x$15) = x$24)] &
+ [IMP4] &
+ [FIN_INS(x$23 = f3(x$16))] &
+ [IMP4] &
+ [FIN_INS(f3(f2(f1(a))) = f3(x$16))] &
+ [IMP4] &
+ [FIN_INS(f3(f2(x$8)) = f3(x$16))] &
+ [IMP4] &
+ [FIN_INS(f3(x$15) = f3(x$16))] &
+ [IMP4] &
+ [FIN_INS(x$22 = f3(x$16))] &
+ [EIMP52] &
+ [FIN_INS(x$22 = x$23)] &
+ [EIMP52] &
+ [FIN_INS(x$22 = f3(f2(f1(a))))] &
+ [EIMP52] &
+ [FIN_INS(x$22 = f3(f2(x$8)))] &
+ [EIMP52] &
+ [FIN_INS(x$22 = f3(x$15))] &
+ [EIMP52] &
+ [FIN_INS(f3(x$15) = x$23)] &
+ [EIMP52] &
+ [FIN_INS(f3(x$15) = f3(f2(f1(a))))] &
+ [EIMP52] &
+ [FIN_INS(f3(x$15) = f3(f2(x$8)))] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(x$8)) = x$23)] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(x$8)) = f3(f2(f1(a))))] &
+ [EIMP52] &
+ [FIN_INS(f3(f2(f1(a))) = x$23)] &
+ [IMP4] &
+ [FIN_INS(x$29: s4)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(x$24,x$29: f4)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(x$25,x$29: f4)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(x$23,x$29: f4)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(f3(x$15),x$29: f4)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(f3(f2(x$8)),x$29: f4)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$29).not(f3(f2(f1(a))),x$29: f4)))] &
+ [IMP4] &
+ [FIN_INS(x$22,f4(x$22): f4)] &
+ [IMP4] &
+ [FIN_INS(f3(x$15),f4(f3(x$15)): f4)] &
+ [IMP4] &
+ [FIN_INS(f3(f2(x$8)),f4(f3(f2(x$8))): f4)] &
+ [IMP4] &
+ [FIN_INS(f3(f2(f1(a))),f4(f3(f2(f1(a)))): f4)] &
+ [INST_FINAL(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(f2(f1(a))),x$29 | f3(f2(f1(a))),f4(f3(f2(f1(a)))): f4)] &
+ [INST_FINAL(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(f2(x$8)),x$29 | f3(f2(x$8)),f4(f3(f2(x$8))): f4)] &
+ [INST_FINAL(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(x$15),x$29 | f3(x$15),f4(f3(x$15)): f4)] &
+ [INST_FINAL(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | x$22,x$29 | x$22,f4(x$22): f4)] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(f2(f1(a))) | not(!(x$29).not(f3(f2(f1(a))),x$29: f4)))] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(f2(x$8)) | not(!(x$29).not(f3(f2(x$8)),x$29: f4)))] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(x$15) | not(!(x$29).not(f3(x$15),x$29: f4)))] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$23 | not(!(x$29).not(x$23,x$29: f4)))] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$25 | not(!(x$29).not(x$25,x$29: f4)))] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$24 | not(!(x$29).not(x$24,x$29: f4)))] &
+ [INST_FINAL(!(x$24,x$23).not(x$24,x$23: f4 and not(x$23: s4)) | f3(f2(f1(a))),x$29 | x$29: s4)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(f1(a))),x$23 | f3(f2(f1(a))) = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),f3(f2(f1(a))) | f3(f2(x$8)) = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),x$23 | f3(f2(x$8)) = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(f2(x$8)) | f3(x$15) = f3(f2(x$8)))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(f2(f1(a))) | f3(x$15) = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),x$23 | f3(x$15) = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(x$15) | x$22 = f3(x$15))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(f2(x$8)) | x$22 = f3(f2(x$8)))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(f2(f1(a))) | x$22 = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,x$23 | x$22 = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(x$16) | x$22 = f3(x$16))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(x$16) | f3(x$15) = f3(x$16))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),f3(x$16) | f3(f2(x$8)) = f3(x$16))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(f1(a))),f3(x$16) | f3(f2(f1(a))) = f3(x$16))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$23,f3(x$16) | x$23 = f3(x$16))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(x$15),x$24 | f3(x$15) = x$24)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(x$8)),x$24 | f3(f2(x$8)) = x$24)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(x$15),x$25 | f3(x$15) = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(x$8)),x$25 | f3(f2(x$8)) = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$24 | x$25 = x$24)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,f3(f2(f1(a))),x$25 | f3(f2(f1(a))) = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,x$23,x$25 | x$23 = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$16),x$25 | f3(x$16) = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,x$25 | x$22 = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),f3(f2(f1(a))),x$24 | f3(f2(f1(a))) = x$24)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$23,x$24 | x$23 = x$24)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$22,x$24 | x$22 = x$24)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | x$16,f3(x$16) | f3(x$16): s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | x$16,f3(x$16) | f3(x$16): s3)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$22,x$24 | x$22 = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$23,x$24 | x$23 = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),f3(f2(f1(a))),x$24 | f3(f2(f1(a))) = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,x$25 | x$22 = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$16),x$25 | f3(x$16) = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,x$23,x$25 | x$23 = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,f3(f2(f1(a))),x$25 | f3(f2(f1(a))) = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$24 | x$25 = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(x$8)),x$25 | f3(f2(x$8)) = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(x$15),x$25 | f3(x$15) = x$25)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(x$8)),x$24 | f3(f2(x$8)) = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(x$15),x$24 | f3(x$15) = x$24)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$23,f3(x$16) | x$23 = f3(x$16))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(f1(a))),f3(x$16) | f3(f2(f1(a))) = f3(x$16))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),f3(x$16) | f3(f2(x$8)) = f3(x$16))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(x$16) | f3(x$15) = f3(x$16))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(x$16) | x$22 = f3(x$16))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,x$23 | x$22 = x$23)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(f2(f1(a))) | x$22 = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(f2(x$8)) | x$22 = f3(f2(x$8)))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,x$22,f3(x$15) | x$22 = f3(x$15))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),x$23 | f3(x$15) = x$23)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(f2(f1(a))) | f3(x$15) = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(x$15),f3(f2(x$8)) | f3(x$15) = f3(f2(x$8)))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),x$23 | f3(f2(x$8)) = x$23)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(x$8)),f3(f2(f1(a))) | f3(f2(x$8)) = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$16,f3(f2(f1(a))),x$23 | f3(f2(f1(a))) = x$23)] &
+ [INSTANCIATION(!(x$24,x$23).not(x$24,x$23: f4 and not(x$23: s4)) | f3(f2(f1(a))),x$29 | x$29: s4)] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$24 | not(!(x$29).not(x$24,x$29: f4)))] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$25 | not(!(x$29).not(x$25,x$29: f4)))] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$23 | not(!(x$29).not(x$23,x$29: f4)))] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(x$15) | not(!(x$29).not(f3(x$15),x$29: f4)))] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(f2(x$8)) | not(!(x$29).not(f3(f2(x$8)),x$29: f4)))] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | f3(f2(f1(a))) | not(!(x$29).not(f3(f2(f1(a))),x$29: f4)))] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | x$22,x$29 | x$22,f4(x$22): f4)] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(x$15),x$29 | f3(x$15),f4(f3(x$15)): f4)] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(f2(x$8)),x$29 | f3(f2(x$8)),f4(f3(f2(x$8))): f4)] &
+ [INSTANCIATION(!(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) | f3(f2(f1(a))),x$29 | f3(f2(f1(a))),f4(f3(f2(f1(a)))): f4)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(x$15,x$23: f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$16,x$23: f3)] &
+ [NEWHYP(x$15,x$23: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(x$8),x$23: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(x$16,f3(f2(f1(a))): f3)] &
+ [IMP4] &
+ [AR10(f3(f2(f1(a))),x$29: f4)] &
+ [IMP4] &
+ [AR10(f2(x$8),f3(f2(f1(a))): f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$15,f3(f2(f1(a))): f3)] &
+ [NEWHYP(f2(x$8),f3(f2(f1(a))): f3)] &
+ [NEWHYP(f3(f2(f1(a))),x$29: f4)] &
+ [NEWHYP(x$16,f3(f2(f1(a))): f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$16,f3(f2(x$8)): f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$16,f3(x$15): f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$16,x$22: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(x$23 = f3(f2(x$8)))] &
+ [IMP4] &
+ [AR10(f3(f2(f1(a))) = f3(f2(x$8)))] &
+ [IMP4] &
+ [AR10(f3(f2(x$8)),x$29: f4)] &
+ [IMP4] &
+ [AR10(f2(f1(a)),f3(f2(x$8)): f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$15,f3(f2(x$8)): f3)] &
+ [NEWHYP(f2(f1(a)),f3(f2(x$8)): f3)] &
+ [NEWHYP(f3(f2(x$8)),x$29: f4)] &
+ [NEWHYP(f3(f2(f1(a))) = f3(f2(x$8)))] &
+ [NEWHYP(x$23 = f3(f2(x$8)))] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(f3(f2(x$8)) = f3(x$15))] &
+ [IMP4] &
+ [AR10(x$24 = f3(x$15))] &
+ [IMP4] &
+ [AR10(x$23 = f3(x$15))] &
+ [IMP4] &
+ [AR10(f3(f2(f1(a))) = f3(x$15))] &
+ [IMP4] &
+ [AR10(f3(x$15),x$29: f4)] &
+ [IMP4] &
+ [AR10(f2(f1(a)),f3(x$15): f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(x$8),f3(x$15): f3)] &
+ [NEWHYP(f2(f1(a)),f3(x$15): f3)] &
+ [NEWHYP(f3(x$15),x$29: f4)] &
+ [NEWHYP(f3(f2(f1(a))) = f3(x$15))] &
+ [NEWHYP(x$23 = f3(x$15))] &
+ [NEWHYP(x$24 = f3(x$15))] &
+ [NEWHYP(f3(f2(x$8)) = f3(x$15))] &
+ [EGALITE] &
+ [EIMP52] &
+ [FIN_INS(x$15 = f2(f1(a)))] &
+ [EIMP52] &
+ [FIN_INS(x$15 = f2(x$8))] &
+ [EIMP52] &
+ [FIN_INS(f2(x$8) = f2(f1(a)))] &
+ [IMP4] &
+ [FIN_INS(f3(f2(f1(a))): s3)] &
+ [IMP4] &
+ [FIN_INS(f3(f2(x$8)): s3)] &
+ [IMP4] &
+ [FIN_INS(f3(x$15): s3)] &
+ [IMP4] &
+ [FIN_INS(x$23: s3)] &
+ [IMP4] &
+ [FIN_INS(x$25: s3)] &
+ [IMP4] &
+ [FIN_INS(x$24: s3)] &
+ [IMP4] &
+ [FIN_INS(f3(x$15) = x$22)] &
+ [IMP4] &
+ [FIN_INS(f3(f2(x$8)) = x$22)] &
+ [IMP4] &
+ [FIN_INS(x$24 = x$22)] &
+ [IMP4] &
+ [FIN_INS(x$25 = x$22)] &
+ [IMP4] &
+ [FIN_INS(x$23 = x$22)] &
+ [IMP4] &
+ [FIN_INS(f3(f2(f1(a))) = x$22)] &
+ [IMP4] &
+ [FIN_INS(x$24 = f3(f2(f1(a))))] &
+ [IMP4] &
+ [FIN_INS(x$25 = f3(f2(f1(a))))] &
+ [IMP4] &
+ [FIN_INS(x$23 = f3(f2(f1(a))))] &
+ [IMP4] &
+ [FIN_INS(x$25 = f3(f2(x$8)))] &
+ [IMP4] &
+ [FIN_INS(x$24 = f3(f2(x$8)))] &
+ [IMP4] &
+ [FIN_INS(x$25 = f3(x$15))] &
+ [IMP4] &
+ [FIN_INS(x$24 = x$23)] &
+ [IMP4] &
+ [FIN_INS(x$25 = x$23)] &
+ [IMP4] &
+ [FIN_INS(x$24 = x$25)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$29).not(x$22,x$29: f4)))] &
+ [IMP4] &
+ [FIN_INS(x$16,f3(x$16): f3)] &
+ [INST_FINAL(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | x$16,x$25 | x$16,f3(x$16): f3)] &
+ [INST_FINAL(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$22 | not(!(x$29).not(x$22,x$29: f4)))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$25 | x$24 = x$25)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$23 | x$25 = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$23 | x$24 = x$23)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,x$25,f3(x$15) | x$25 = f3(x$15))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$24,f3(f2(x$8)) | x$24 = f3(f2(x$8)))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$25,f3(f2(x$8)) | x$25 = f3(f2(x$8)))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$23,f3(f2(f1(a))) | x$23 = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,f3(f2(f1(a))) | x$25 = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,f3(f2(f1(a))) | x$24 = f3(f2(f1(a))))] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(f1(a))),x$22 | f3(f2(f1(a))) = x$22)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$23,x$22 | x$23 = x$22)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$22 | x$25 = x$22)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$22 | x$24 = x$22)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),f3(f2(x$8)),x$22 | f3(f2(x$8)) = x$22)] &
+ [INST_FINAL(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,f3(x$15),x$22 | f3(x$15) = x$22)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$24 | x$24: s3)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$25 | x$25: s3)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$23 | x$23: s3)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | x$15,f3(x$15) | f3(x$15): s3)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(x$8),f3(f2(x$8)) | f3(f2(x$8)): s3)] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),f3(f2(f1(a))) | f3(f2(f1(a))): s3)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(x$8),f2(f1(a)) | f2(x$8) = f2(f1(a)))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,x$15,f2(x$8) | x$15 = f2(x$8))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,x$15,f2(f1(a)) | x$15 = f2(f1(a)))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,x$15,f2(f1(a)) | x$15 = f2(f1(a)))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,x$15,f2(x$8) | x$15 = f2(x$8))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(x$8),f2(f1(a)) | f2(x$8) = f2(f1(a)))] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),f3(f2(f1(a))) | f3(f2(f1(a))): s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(x$8),f3(f2(x$8)) | f3(f2(x$8)): s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | x$15,f3(x$15) | f3(x$15): s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$23 | x$23: s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$25 | x$25: s3)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$24 | x$24: s3)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,f3(x$15),x$22 | f3(x$15) = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),f3(f2(x$8)),x$22 | f3(f2(x$8)) = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$22 | x$24 = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$22 | x$25 = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$23,x$22 | x$23 = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),f3(f2(f1(a))),x$22 | f3(f2(f1(a))) = x$22)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,f3(f2(f1(a))) | x$24 = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,f3(f2(f1(a))) | x$25 = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$23,f3(f2(f1(a))) | x$23 = f3(f2(f1(a))))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$25,f3(f2(x$8)) | x$25 = f3(f2(x$8)))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(x$8),x$24,f3(f2(x$8)) | x$24 = f3(f2(x$8)))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | x$15,x$25,f3(x$15) | x$25 = f3(x$15))] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$23 | x$24 = x$23)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$25,x$23 | x$25 = x$23)] &
+ [INSTANCIATION(!(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) | f2(f1(a)),x$24,x$25 | x$24 = x$25)] &
+ [INSTANCIATION(!(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) | x$22 | not(!(x$29).not(x$22,x$29: f4)))] &
+ [INSTANCIATION(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | x$16,x$25 | x$16,f3(x$16): f3)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(f1(a)),x$24: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(f1(a)),x$25: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$15,x$25: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f2(x$8),x$25: f3)] &
+ [EGALITE] &
+ [EIMP52] &
+ [FIN_INS(x$15 = f2(x$8))] &
+ [EIMP52] &
+ [FIN_INS(x$15 = x$16)] &
+ [EIMP52] &
+ [FIN_INS(x$15 = f2(f1(a)))] &
+ [EIMP52] &
+ [FIN_INS(f2(f1(a)) = x$16)] &
+ [EIMP52] &
+ [FIN_INS(f2(x$8) = f2(f1(a)))] &
+ [EIMP52] &
+ [FIN_INS(f2(x$8) = x$16)] &
+ [IMP4] &
+ [FIN_INS(x$22: s3)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$22).not(x$16,x$22: f3)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(2)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$22).not(f2(x$8),x$22: f3)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$22).not(f2(f1(a)),x$22: f3)))] &
+ [IMP4] &
+ [FIN_INS(x$15,f3(x$15): f3)] &
+ [IMP4] &
+ [FIN_INS(f2(x$8),f3(f2(x$8)): f3)] &
+ [IMP4] &
+ [FIN_INS(f2(f1(a)),f3(f2(f1(a))): f3)] &
+ [INST_FINAL(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | f2(f1(a)),x$22 | f2(f1(a)),f3(f2(f1(a))): f3)] &
+ [INST_FINAL(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | f2(x$8),x$22 | f2(x$8),f3(f2(x$8)): f3)] &
+ [INST_FINAL(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | x$15,x$22 | x$15,f3(x$15): f3)] &
+ [INST_FINAL(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | f2(f1(a)) | not(!(x$22).not(f2(f1(a)),x$22: f3)))] &
+ [INST_FINAL(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | f2(x$8) | not(!(x$22).not(f2(x$8),x$22: f3)))] &
+ [INST_FINAL(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | x$16 | not(!(x$22).not(x$16,x$22: f3)))] &
+ [INST_FINAL(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$22 | x$22: s3)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(x$8),x$16 | f2(x$8) = x$16)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,f2(x$8),f2(f1(a)) | f2(x$8) = f2(f1(a)))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(f1(a)),x$16 | f2(f1(a)) = x$16)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,f2(f1(a)) | x$15 = f2(f1(a)))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,x$16 | x$15 = x$16)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,f2(x$8) | x$15 = f2(x$8))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,f2(x$8) | x$15 = f2(x$8))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,x$16 | x$15 = x$16)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$15,f2(f1(a)) | x$15 = f2(f1(a)))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(f1(a)),x$16 | f2(f1(a)) = x$16)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,f2(x$8),f2(f1(a)) | f2(x$8) = f2(f1(a)))] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(x$8),x$16 | f2(x$8) = x$16)] &
+ [INSTANCIATION(!(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) | f2(f1(a)),x$22 | x$22: s3)] &
+ [INSTANCIATION(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | x$16 | not(!(x$22).not(x$16,x$22: f3)))] &
+ [INSTANCIATION(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | f2(x$8) | not(!(x$22).not(f2(x$8),x$22: f3)))] &
+ [INSTANCIATION(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | f2(f1(a)) | not(!(x$22).not(f2(f1(a)),x$22: f3)))] &
+ [INSTANCIATION(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | x$15,x$22 | x$15,f3(x$15): f3)] &
+ [INSTANCIATION(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | f2(x$8),x$22 | f2(x$8),f3(f2(x$8)): f3)] &
+ [INSTANCIATION(!(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) | f2(f1(a)),x$22 | f2(f1(a)),f3(f2(f1(a))): f3)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(f2(f1(a)),x$22: f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(x$8,f2(f1(a)): f2)] &
+ [NEWHYP(f2(f1(a)),x$22: f3)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR10(x$16 = f2(x$8))] &
+ [IMP4] &
+ [AR10(f2(f1(a)) = f2(x$8))] &
+ [IMP4] &
+ [AR10(f2(x$8),x$22: f3)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f1(a),f2(x$8): f2)] &
+ [NEWHYP(f2(x$8),x$22: f3)] &
+ [NEWHYP(f2(f1(a)) = f2(x$8))] &
+ [NEWHYP(x$16 = f2(x$8))] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(f2(f1(a)): s2)] &
+ [IMP4] &
+ [FIN_INS(f2(x$8): s2)] &
+ [IMP4] &
+ [FIN_INS(x$16: s2)] &
+ [IMP4] &
+ [FIN_INS(f2(x$8) = x$15)] &
+ [IMP4] &
+ [FIN_INS(x$16 = x$15)] &
+ [IMP4] &
+ [FIN_INS(f2(f1(a)) = x$15)] &
+ [IMP4] &
+ [FIN_INS(x$16 = f2(f1(a)))] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$22).not(x$15,x$22: f3)))] &
+ [INST_FINAL(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | x$15 | not(!(x$22).not(x$15,x$22: f3)))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$16,f2(f1(a)) | x$16 = f2(f1(a)))] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(f1(a)),x$15 | f2(f1(a)) = x$15)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$16,x$15 | x$16 = x$15)] &
+ [INST_FINAL(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,f2(x$8),x$15 | f2(x$8) = x$15)] &
+ [INST_FINAL(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),x$16 | x$16: s2)] &
+ [INST_FINAL(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | x$8,f2(x$8) | f2(x$8): s2)] &
+ [INST_FINAL(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),f2(f1(a)) | f2(f1(a)): s2)] &
+ [INSTANCIATION(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),f2(f1(a)) | f2(f1(a)): s2)] &
+ [INSTANCIATION(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | x$8,f2(x$8) | f2(x$8): s2)] &
+ [INSTANCIATION(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),x$16 | x$16: s2)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | x$8,f2(x$8),x$15 | f2(x$8) = x$15)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$16,x$15 | x$16 = x$15)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),f2(f1(a)),x$15 | f2(f1(a)) = x$15)] &
+ [INSTANCIATION(!(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) | f1(a),x$16,f2(f1(a)) | x$16 = f2(f1(a)))] &
+ [INSTANCIATION(!(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) | x$15 | not(!(x$22).not(x$15,x$22: f3)))] &
+ [INS] &
+ [EGALITE] &
+ [EIMP52] &
+ [FIN_INS(x$8 = f1(a))] &
+ [IMP4] &
+ [FIN_INS(x$15: s2)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(1)] &
+ [FIN_INS(not(!(x$15).not(f1(a),x$15: f2)))] &
+ [IMP4] &
+ [FIN_INS(x$8,f2(x$8): f2)] &
+ [IMP4] &
+ [FIN_INS(f1(a),f2(f1(a)): f2)] &
+ [INST_FINAL(!(x$40,x$41).not(x$40,x$41: f2 and not(x$40,f2(x$40): f2)) | f1(a),x$15 | f1(a),f2(f1(a)): f2)] &
+ [INST_FINAL(!(x$40,x$41).not(x$40,x$41: f2 and not(x$40,f2(x$40): f2)) | x$8,x$15 | x$8,f2(x$8): f2)] &
+ [INST_FINAL(!(x$14).not(x$14: s1 and !(x$15).not(VRAI and x$14,x$15: f2)) | f1(a) | not(!(x$15).not(f1(a),x$15: f2)))] &
+ [INST_FINAL(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),x$15 | x$15: s2)] &
+ [INST_FINAL(!(x$6,x$5,x$4).not(x$6,x$5: f1 and x$6,x$4: f1 and not(x$5 = x$4)) | a,x$8,f1(a) | x$8 = f1(a))] &
+ [INSTANCIATION(!(x$6,x$5,x$4).not(x$6,x$5: f1 and x$6,x$4: f1 and not(x$5 = x$4)) | a,x$8,f1(a) | x$8 = f1(a))] &
+ [INSTANCIATION(!(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) | f1(a),x$15 | x$15: s2)] &
+ [INSTANCIATION(!(x$14).not(x$14: s1 and !(x$15).not(VRAI and x$14,x$15: f2)) | f1(a) | not(!(x$15).not(f1(a),x$15: f2)))] &
+ [INSTANCIATION(!(x$40,x$41).not(x$40,x$41: f2 and not(x$40,f2(x$40): f2)) | x$8,x$15 | x$8,f2(x$8): f2)] &
+ [INSTANCIATION(!(x$40,x$41).not(x$40,x$41: f2 and not(x$40,f2(x$40): f2)) | f1(a),x$15 | f1(a),f2(f1(a)): f2)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(f1(a),x$15: f2)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(f1(a): s1)] &
+ [IMP4] &
+ [FIN_INS(f1(a) = x$8)] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$15).not(x$8,x$15: f2)))] &
+ [INST_FINAL(!(x$14).not(x$14: s1 and !(x$15).not(VRAI and x$14,x$15: f2)) | x$8 | not(!(x$15).not(x$8,x$15: f2)))] &
+ [INST_FINAL(!(x$6,x$5,x$4).not(x$6,x$5: f1 and x$6,x$4: f1 and not(x$5 = x$4)) | a,f1(a),x$8 | f1(a) = x$8)] &
+ [INST_FINAL(!(x$3,x$2).not(x$3,x$2: f1 and not(x$2: s1)) | a,f1(a) | f1(a): s1)] &
+ [INSTANCIATION(!(x$3,x$2).not(x$3,x$2: f1 and not(x$2: s1)) | a,f1(a) | f1(a): s1)] &
+ [INSTANCIATION(!(x$6,x$5,x$4).not(x$6,x$5: f1 and x$6,x$4: f1 and not(x$5 = x$4)) | a,f1(a),x$8 | f1(a) = x$8)] &
+ [INSTANCIATION(!(x$14).not(x$14: s1 and !(x$15).not(VRAI and x$14,x$15: f2)) | x$8 | not(!(x$15).not(x$8,x$15: f2)))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_INS(x$8: s1)] &
+ [IMP4] &
+ [FIN_INS(a,f1(a): f1)] &
+ [INST_FINAL(!(x$38,x$39).not(x$38,x$39: f1 and not(x$38,f1(x$38): f1)) | a,x$8 | a,f1(a): f1)] &
+ [INST_FINAL(!(x$3,x$2).not(x$3,x$2: f1 and not(x$2: s1)) | a,x$8 | x$8: s1)] &
+ [INSTANCIATION(!(x$3,x$2).not(x$3,x$2: f1 and not(x$2: s1)) | a,x$8 | x$8: s1)] &
+ [INSTANCIATION(!(x$38,x$39).not(x$38,x$39: f1 and not(x$38,f1(x$38): f1)) | a,x$8 | a,f1(a): f1)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [FIN_INS(not(!(x$8).not(a,x$8: f1)))] &
+ [INST_FINAL(!(x$7).not(x$7: s0 and !(x$8).not(VRAI and x$7,x$8: f1)) | a | not(!(x$8).not(a,x$8: f1)))] &
+ [INSTANCIATION(!(x$7).not(x$7: s0 and !(x$8).not(VRAI and x$7,x$8: f1)) | a | not(!(x$8).not(a,x$8: f1)))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$44,x$45).not(x$44,x$45: f4 and not(x$44,f4(x$44): f4)) => f4(f3(f2(f1(a)))): s4)] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$45).(x$44,x$45: f4 => x$44,f4(x$44): f4))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$42,x$43).not(x$42,x$43: f3 and not(x$42,f3(x$42): f3)) => (!(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$43).(x$42,x$43: f3 => x$42,f3(x$42): f3))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$40,x$41).not(x$40,x$41: f2 and not(x$40,f2(x$40): f2)) => (!(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) => (!(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$41).(x$40,x$41: f2 => x$40,f2(x$40): f2))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$38,x$39).not(x$38,x$39: f1 and not(x$38,f1(x$38): f1)) => (!(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) => (!(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) => (!(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$39).(x$38,x$39: f1 => x$38,f1(x$38): f1))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [IMP4] &
+ [AR10(a: s0)] &
+ [ALL9] &
+ [FIN(forall2(x$28).not(x$28: s3 and !(x$29).not(VRAI and x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$28: s3 => (!(x$29).not(VRAI and x$28,x$29: f4) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$29).not(VRAI and x$28,x$29: f4) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$27,x$26,x$25).not(x$27,x$26: f4 and x$27,x$25: f4 and not(x$26 = x$25)) => (!(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$27,x$26: f4 => (x$27,x$25: f4 => x$26 = x$25))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$27,x$25: f4)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$24,x$23).not(x$24,x$23: f4 and not(x$24: s3)) => (!(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) => (!(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$24,x$23).not(x$24,x$23: f4 and not(x$23: s4)) => (forall(x$24,x$23).(x$24,x$23: f4 => x$24: s3) => (!(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) => (!(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$24,x$23: f4 => x$23: s4 and x$24: s3)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(x$21).not(x$21: s2 and !(x$22).not(VRAI and x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$21: s2 => (!(x$22).not(VRAI and x$21,x$22: f3) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$22).not(VRAI and x$21,x$22: f3) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$20,x$19,x$18).not(x$20,x$19: f3 and x$20,x$18: f3 and not(x$19 = x$18)) => (!(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$20,x$19: f3 => (x$20,x$18: f3 => x$19 = x$18))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$20,x$18: f3)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$17,x$16).not(x$17,x$16: f3 and not(x$17: s2)) => (!(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) => (!(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$17,x$16).not(x$17,x$16: f3 and not(x$16: s3)) => (forall(x$17,x$16).(x$17,x$16: f3 => x$17: s2) => (!(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) => (!(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$17,x$16: f3 => x$16: s3 and x$17: s2)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(x$14).not(x$14: s1 and !(x$15).not(VRAI and x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$14: s1 => (!(x$15).not(VRAI and x$14,x$15: f2) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$15).not(VRAI and x$14,x$15: f2) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$13,x$12,x$11).not(x$13,x$12: f2 and x$13,x$11: f2 and not(x$12 = x$11)) => (!(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$13,x$12: f2 => (x$13,x$11: f2 => x$12 = x$11))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$13,x$11: f2)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$10,x$9).not(x$10,x$9: f2 and not(x$10: s1)) => (!(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) => (!(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$10,x$9).not(x$10,x$9: f2 and not(x$9: s2)) => (forall(x$10,x$9).(x$10,x$9: f2 => x$10: s1) => (!(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) => (!(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$10,x$9: f2 => x$9: s2 and x$10: s1)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(x$7).not(x$7: s0 and !(x$8).not(VRAI and x$7,x$8: f1)) => (!(x$10,x$9).(x$10,x$9: f2 => x$10: s1 and x$9: s2) and !(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) and !(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$7: s0 => (!(x$8).not(VRAI and x$7,x$8: f1) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$8).not(VRAI and x$7,x$8: f1) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$5,x$4).not(x$6,x$5: f1 and x$6,x$4: f1 and not(x$5 = x$4)) => (!(x$7).(x$7: s0 => #(x$8).(x$7,x$8: f1)) => (!(x$10,x$9).(x$10,x$9: f2 => x$10: s1 and x$9: s2) and !(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) and !(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$6,x$5: f1 => (x$6,x$4: f1 => x$5 = x$4))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$6,x$4: f1)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f1 and not(x$3: s0)) => (!(x$6,x$5,x$4).(x$6,x$5: f1 and x$6,x$4: f1 => x$5 = x$4) => (!(x$7).(x$7: s0 => #(x$8).(x$7,x$8: f1)) => (!(x$10,x$9).(x$10,x$9: f2 => x$10: s1 and x$9: s2) and !(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) and !(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4))))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$3,x$2).not(x$3,x$2: f1 and not(x$2: s1)) => (forall(x$3,x$2).(x$3,x$2: f1 => x$3: s0) => (!(x$6,x$5,x$4).(x$6,x$5: f1 and x$6,x$4: f1 => x$5 = x$4) => (!(x$7).(x$7: s0 => #(x$8).(x$7,x$8: f1)) => (!(x$10,x$9).(x$10,x$9: f2 => x$10: s1 and x$9: s2) and !(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) and !(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2)) => (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3)) => (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4)) => (a: s0 => (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4) => f4(f3(f2(f1(a)))): s4)))))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM6] &
+ [NRM] &
+ [FIN(x$3,x$2: f1 => x$2: s1 and x$3: s0)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!(x$3,x$2).(x$3,x$2: f1 => x$3: s0 and x$2: s1) and !(x$6,x$5,x$4).(x$6,x$5: f1 and x$6,x$4: f1 => x$5 = x$4) and !(x$7).(x$7: s0 => #(x$8).(x$7,x$8: f1)) and (!(x$10,x$9).(x$10,x$9: f2 => x$10: s1 and x$9: s2) and !(x$13,x$12,x$11).(x$13,x$12: f2 and x$13,x$11: f2 => x$12 = x$11) and !(x$14).(x$14: s1 => #(x$15).(x$14,x$15: f2))) and (!(x$17,x$16).(x$17,x$16: f3 => x$17: s2 and x$16: s3) and !(x$20,x$19,x$18).(x$20,x$19: f3 and x$20,x$18: f3 => x$19 = x$18) and !(x$21).(x$21: s2 => #(x$22).(x$21,x$22: f3))) and (!(x$24,x$23).(x$24,x$23: f4 => x$24: s3 and x$23: s4) and !(x$27,x$26,x$25).(x$27,x$26: f4 and x$27,x$25: f4 => x$26 = x$25) and !(x$28).(x$28: s3 => #(x$29).(x$28,x$29: f4))) and a: s0 and (!(x$38).(#(x$39).(x$38,x$39: f1) => x$38,f1(x$38): f1) and !(x$40).(#(x$41).(x$40,x$41: f2) => x$40,f2(x$40): f2) and !(x$42).(#(x$43).(x$42,x$43: f3) => x$42,f3(x$42): f3) and !(x$44).(#(x$45).(x$44,x$45: f4) => x$44,f4(x$44): f4)) => f4(f3(f2(f1(a)))): s4))

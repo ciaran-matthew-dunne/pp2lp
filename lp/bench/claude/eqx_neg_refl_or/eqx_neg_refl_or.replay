@@ -1,0 +1,4 @@
+[ALL8(1)] <!(x,a).(not(x = x) or a: s => a: s)>
+[OR3] <not(x = x) or a: s => a: s>
+[AXM7] <a: s => a: s>
+[EVR1] <not(x = x) => a: s>

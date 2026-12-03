@@ -1,0 +1,8 @@
+[IMP3] <a or b => c => (b => c)>
+[IMP4] <c => (b => c)>
+[AXM4] <b => c>
+[OR1] <not(a or b) => (b => c)>
+[IMP4] <not(a) => (not(b) => (b => c))>
+[AR10(not(b))] <not(b) => (b => c)>
+[IMP4] <not(b) => (b => c)>
+[AXM1] <b => c>

@@ -1,0 +1,14 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(2*x+y+z | 1-2*x-y-z)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(z)] &
+ [IMP4] &
+ [AR9(y)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z).(x<=0 and y<=0 and z<=0 => 2*x+y+z<=0))

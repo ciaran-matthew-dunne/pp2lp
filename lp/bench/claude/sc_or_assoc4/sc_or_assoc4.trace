@@ -1,0 +1,18 @@
+﻿ [AXM5] &
+ [AXM4] &
+ [OR4] &
+ [IMP5(1)] &
+ [OR4] &
+ [IMP5(1)] &
+ [IMP4] &
+ [EQV1] &
+ [IMP4] &
+ [AR10(not(c))] &
+ [IMP4] &
+ [AR10(not(b))] &
+ [IMP4] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR4] &
+  (a or b or c or d <=> a or (b or (c or d)))

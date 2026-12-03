@@ -1,0 +1,4 @@
+[IMP3] <not(a) => a => a>
+[AXM7] <a => a>
+[NOT1] <not(not(a)) => a>
+[AXM7] <a => a>

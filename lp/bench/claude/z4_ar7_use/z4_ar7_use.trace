@@ -1,0 +1,13 @@
+﻿ [ECTR4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(x: s)] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-y+x)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(y,x).(y-x<=0 and -y+x<=0 and x: s => y: s))

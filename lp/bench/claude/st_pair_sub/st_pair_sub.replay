@@ -1,0 +1,11 @@
+[ALL8(1)] <!(a,b).(a: s and b: s => !(x$2).(x$2 = a or x$2 = b => x$2: s))>
+[AND3] <a: s and b: s => !(x$2).(x$2 = a or x$2 = b => x$2: s)>
+[IMP4] <a: s => (b: s => !(x$2).(x$2 = a or x$2 = b => x$2: s))>
+[AR10(b: s)] <b: s => !(x$2).(x$2 = a or x$2 = b => x$2: s)>
+[IMP4] <b: s => !(x$2).(x$2 = a or x$2 = b => x$2: s)>
+[ALL8(3)] <!(x$2).(x$2 = a or x$2 = b => x$2: s)>
+[OR3] <x$2 = a or x$2 = b => x$2: s>
+[OPR1(2)] <x$2 = b => x$2: s>
+[AXM3] <b: s>
+[OPR1(2)] <x$2 = a => x$2: s>
+[AXM3] <a: s>

@@ -1,0 +1,19 @@
+﻿ [EVR4] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(z,z) = g(z,z))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z).(x = y and y = z and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,z) = g(y,y)))

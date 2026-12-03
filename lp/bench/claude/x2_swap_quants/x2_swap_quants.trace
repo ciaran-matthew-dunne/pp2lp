@@ -1,0 +1,29 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(VRAI and x,y: r) | x$0 | FAUX)] &
+ [INSTANCIATION(!x.not(VRAI and x,y: r) | x$0 | FAUX)] &
+ [INSTANCIATION(!x.not(VRAI and x,y: r) | y | not(y,y: r))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x,y: r) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x,y: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x,y: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(y$0).not(VRAI and not(x$0,y$0: r)) => !y.#x.(x,y: r))] &
+ [STOP_NORM] &
+ [NRM15] &
+ [NRM] &
+ [FIN(x$0,y$0: r)] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [ALL8(1)] &
+ [XST7(2)] &
+  (#(x$0).!(y$0).(x$0,y$0: r) => !y.#x.(x,y: r))

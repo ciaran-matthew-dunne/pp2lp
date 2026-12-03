@@ -1,0 +1,10 @@
+[ALL8(1)] <!(x,a,b).(x = a or x = b and a: s and b: s => x: s)>
+[AND3] <x = a or x = b and a: s and b: s => x: s>
+[AND3] <x = a or x = b and a: s => (b: s => x: s)>
+[OR3] <x = a or x = b => (a: s => (b: s => x: s))>
+[OPR1(1)] <x = b => (a: s => (b: s => x: s))>
+[IMP4] <a: s => (b: s => b: s)>
+[AXM7] <b: s => b: s>
+[OPR1(1)] <x = a => (a: s => (b: s => x: s))>
+[IMP4] <a: s => (b: s => a: s)>
+[AXM4] <b: s => a: s>

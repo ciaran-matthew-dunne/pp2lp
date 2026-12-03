@@ -1,0 +1,14 @@
+﻿ [AXM7] &
+ [AXM8] &
+ [OR3] &
+ [ALL8(1)] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [ALL8(1)] &
+ [AND4] &
+ [AXM7] &
+ [EQS2] &
+ [STOP] &
+ [AND4] &
+  (!(x$2).(x$2: s or (x$2: s and x$2: t) => x$2: s) and !(x$3).(x$3: s => x$3: s or (x$3: s and x$3: t)) and _eql_set(s,s \/ (s /\ t)))

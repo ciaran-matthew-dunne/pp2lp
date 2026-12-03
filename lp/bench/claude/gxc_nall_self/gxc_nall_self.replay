@@ -1,0 +1,10 @@
+[ALL6] <not(!x.not(x = x))>
+[STOP_1] <FAUX>
+[EVR2_1] <not(x = x)>
+[ALL7(1)] <!x.not(x = x) => FAUX>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- !x.not(x = x) => FAUX) | (Hyp |- forall(x).FAUX => FAUX) | 3)>
+[NRM1] <forall(x).FAUX => FAUX>
+[STOP_NORM] <FAUX => FAUX>
+[NRM] <forall(x).FAUX => FAUX>
+[FIN(FAUX => FAUX)] <FIN(FAUX => FAUX | (Hyp |- forall(x).FAUX => FAUX) | (Hyp |- FAUX => FAUX) | 4)>
+[AXM7] <FAUX => FAUX>

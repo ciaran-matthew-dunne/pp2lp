@@ -1,0 +1,2 @@
+[NOT1] <not(not(not(a))) => not(a)>
+[AXM7] <not(a) => not(a)>

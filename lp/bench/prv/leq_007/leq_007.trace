@@ -1,0 +1,6 @@
+﻿ [AXM8] &
+ [AND5] &
+ [AND5] &
+ [AND5] &
+ [ALL8(1)] &
+  (!(a,b,c,d,e,f,g).((a = b => c = TRUE) and (delta_ea = TRUE and delta_eb = TRUE and delta_ec = TRUE or (delta_ea = TRUE and delta_eb = TRUE and not(a = b)) or (delta_ec = TRUE and c = TRUE)) and (c = TRUE => d-e<=0) and (delta_ec = TRUE and delta_ed = TRUE and delta_ee = TRUE or (delta_ec = TRUE and not(c = TRUE)) or (delta_ed = TRUE and delta_ee = TRUE and d-e<=0)) and (f = g => a = b) and (delta_ef = TRUE and delta_eg = TRUE and delta_ea = TRUE and delta_eb = TRUE or (delta_ef = TRUE and delta_eg = TRUE and not(f = g)) or (delta_ea = TRUE and delta_eb = TRUE and a = b)) and f = g and delta_ef = TRUE and delta_eg = TRUE and delta_ed = TRUE and delta_ee = TRUE => d-e<=0))

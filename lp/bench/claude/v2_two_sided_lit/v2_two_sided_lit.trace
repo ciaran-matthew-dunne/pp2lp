@@ -1,0 +1,17 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-(2*x) | 1+2*x)] &
+ [STOP] &
+ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-4+2*x | 5-2*x)] &
+ [STOP] &
+ [AND4] &
+ [IMP4] &
+ [AR9(-2+x)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(-x<=0 and -2+x<=0 => -(2*x)<=0 and -4+2*x<=0))

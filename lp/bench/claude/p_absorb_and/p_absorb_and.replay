@@ -1,0 +1,7 @@
+[EQV4] <(a and (a or b)) <=> a>
+[AXM8] <a and (a or b) => a>
+[IMP4] <a => a and (a or b)>
+[AND4] <a and (a or b)>
+[OR4] <a or b>
+[AXM2] <not(a) => b>
+[AXM3] <a>

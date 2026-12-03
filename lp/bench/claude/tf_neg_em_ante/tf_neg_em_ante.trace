@@ -1,0 +1,5 @@
+﻿ [AXM1] &
+ [NOT1] &
+ [IMP4] &
+ [OR1] &
+  (not(p or not(p)) => q)

@@ -1,0 +1,8 @@
+[ALL8(1)] <!(a,b).(a: s and a,b: r => a,b: r and a: s)>
+[AND3] <a: s and a,b: r => a,b: r and a: s>
+[IMP4] <a: s => (a,b: r => a,b: r and a: s)>
+[AR10(a,b: r)] <a,b: r => a,b: r and a: s>
+[IMP4] <a,b: r => a,b: r and a: s>
+[AND4] <a,b: r and a: s>
+[AXM3] <a: s>
+[AXM3] <a,b: r>

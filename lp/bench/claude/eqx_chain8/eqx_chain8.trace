@@ -1,0 +1,15 @@
+﻿ [AXM7] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(c1,c2,c3,c4,c5,c6,c7,c8).(c1 = c2 and c2 = c3 and c3 = c4 and c4 = c5 and c5 = c6 and c6 = c7 and c7 = c8 => c1 = c8))

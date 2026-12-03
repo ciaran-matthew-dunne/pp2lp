@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(x: s and x: t and x: u => x: t)>
+[AXM8] <x: s and x: t and x: u => x: t>

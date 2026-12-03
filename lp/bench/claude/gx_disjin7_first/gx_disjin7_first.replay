@@ -1,0 +1,8 @@
+[IMP4] <a1 => a1 or a2 or a3 or a4 or a5 or a6 or a7>
+[OR4] <a1 or a2 or a3 or a4 or a5 or a6 or a7>
+[OR1] <not(a1 or a2 or a3 or a4 or a5 or a6) => a7>
+[OR1] <not(a1 or a2 or a3 or a4 or a5) => (not(a6) => a7)>
+[OR1] <not(a1 or a2 or a3 or a4) => (not(a5) => (not(a6) => a7))>
+[OR1] <not(a1 or a2 or a3) => (not(a4) => (not(a5) => (not(a6) => a7)))>
+[OR1] <not(a1 or a2) => (not(a3) => (not(a4) => (not(a5) => (not(a6) => a7))))>
+[AXM2] <not(a1) => (not(a2) => (not(a3) => (not(a4) => (not(a5) => (not(a6) => a7)))))>

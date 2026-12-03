@@ -1,0 +1,12 @@
+[XST7(2)] <#(x$0).not(x$0: s) => not(!x.(x: s))>
+[ALL8(1)] <!(x$0).(not(x$0: s) => not(!x.(x: s)))>
+[IMP4] <not(x$0: s) => not(!x.(x: s))>
+[ALL6] <not(!x.(x: s))>
+[STOP_1] <x: s>
+[ALL7(3)] <!x.(x: s) => FAUX>
+[FIN(x: s)] <FIN(x: s | (Hyp,not(x$0: s) |- !x.(x: s) => FAUX) | (Hyp,not(x$0: s) |- forall(x).(x: s) => FAUX) | 6)>
+[NRM15] <forall(x).(x: s) => FAUX>
+[NRM19] <forall2(x).not(VRAI and not(x: s)) => FAUX>
+[NRM] <forall(x).(x: s) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,not(x$0: s) |- forall(x).(x: s) => FAUX) | (Hyp,not(x$0: s) |- VRAI) | 7)>
+[VR4] <VRAI>

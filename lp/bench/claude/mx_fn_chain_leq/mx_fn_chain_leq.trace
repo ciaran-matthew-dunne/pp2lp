@@ -1,0 +1,50 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(f(a)-h(c) | 1-f(a)+h(c))] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$12,x$13).not(x$12,x$13: h and not(x$12,h(x$12): h)) => f(a)-h(c)<=0)] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$13).(x$12,x$13: h => x$12,h(x$12): h))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$10,x$11).not(x$10,x$11: f and not(x$10,f(x$10): f)) => (!(x$12).(#(x$13).(x$12,x$13: h) => x$12,h(x$12): h) => f(a)-h(c)<=0))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$11).(x$10,x$11: f => x$10,f(x$10): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$8,x$9).not(x$8,x$9: g and not(x$8,g(x$8): g)) => (!(x$10).(#(x$11).(x$10,x$11: f) => x$10,f(x$10): f) => (!(x$12).(#(x$13).(x$12,x$13: h) => x$12,h(x$12): h) => f(a)-h(c)<=0)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$9).(x$8,x$9: g => x$8,g(x$8): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [AND3] &
+ [IMP4] &
+ [AR9(g(b)-h(c))] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c).(f(a)-g(b)<=0 and g(b)-h(c)<=0 and (!(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) and !(x$10).(#(x$11).(x$10,x$11: f) => x$10,f(x$10): f) and !(x$12).(#(x$13).(x$12,x$13: h) => x$12,h(x$12): h)) => f(a)-h(c)<=0))

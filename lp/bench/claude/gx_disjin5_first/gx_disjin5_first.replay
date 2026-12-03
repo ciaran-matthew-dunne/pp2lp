@@ -1,0 +1,6 @@
+[IMP4] <a1 => a1 or a2 or a3 or a4 or a5>
+[OR4] <a1 or a2 or a3 or a4 or a5>
+[OR1] <not(a1 or a2 or a3 or a4) => a5>
+[OR1] <not(a1 or a2 or a3) => (not(a4) => a5)>
+[OR1] <not(a1 or a2) => (not(a3) => (not(a4) => a5))>
+[AXM2] <not(a1) => (not(a2) => (not(a3) => (not(a4) => a5)))>

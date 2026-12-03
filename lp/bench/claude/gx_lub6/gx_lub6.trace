@@ -1,0 +1,129 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2).not(x$2: s1 and not(x$2: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$2).not(x$2: s1 and not(x$2: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$3).not(x$3: s2 and not(x$3: u)) | x$8 | not(x$8: s2))] &
+ [INSTANCIATION(!(x$4).not(x$4: s3 and not(x$4: u)) | x$8 | not(x$8: s3))] &
+ [INSTANCIATION(!(x$5).not(x$5: s4 and not(x$5: u)) | x$8 | not(x$8: s4))] &
+ [INSTANCIATION(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | not(x$8: s5))] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | not(x$8: s6))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AXM7] &
+ [INST_FINAL(!(x$3).not(x$3: s2 and not(x$3: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$3).not(x$3: s2 and not(x$3: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$4).not(x$4: s3 and not(x$4: u)) | x$8 | not(x$8: s3))] &
+ [INSTANCIATION(!(x$5).not(x$5: s4 and not(x$5: u)) | x$8 | not(x$8: s4))] &
+ [INSTANCIATION(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | not(x$8: s5))] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | not(x$8: s6))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OR3] &
+ [AXM7] &
+ [INST_FINAL(!(x$4).not(x$4: s3 and not(x$4: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$4).not(x$4: s3 and not(x$4: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$5).not(x$5: s4 and not(x$5: u)) | x$8 | not(x$8: s4))] &
+ [INSTANCIATION(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | not(x$8: s5))] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | not(x$8: s6))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OR3] &
+ [AXM7] &
+ [INST_FINAL(!(x$5).not(x$5: s4 and not(x$5: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$5).not(x$5: s4 and not(x$5: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | not(x$8: s5))] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | not(x$8: s6))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OR3] &
+ [AXM7] &
+ [INST_FINAL(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$6).not(x$6: s5 and not(x$6: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | not(x$8: s6))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OR3] &
+ [AXM7] &
+ [INST_FINAL(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | FAUX)] &
+ [INSTANCIATION(!(x$7).not(x$7: s6 and not(x$7: u)) | x$8 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$7).not(x$7: s6 and not(x$7: u)) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$7: s6 => x$7: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6).not(x$6: s5 and not(x$6: u)) => (!(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$6: s5 => x$6: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$5).not(x$5: s4 and not(x$5: u)) => (!(x$6).(x$6: s5 => x$6: u) => (!(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$5: s4 => x$5: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$4).not(x$4: s3 and not(x$4: u)) => (!(x$5).(x$5: s4 => x$5: u) => (!(x$6).(x$6: s5 => x$6: u) => (!(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$4: s3 => x$4: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$3).not(x$3: s2 and not(x$3: u)) => (!(x$4).(x$4: s3 => x$4: u) => (!(x$5).(x$5: s4 => x$5: u) => (!(x$6).(x$6: s5 => x$6: u) => (!(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$3: s2 => x$3: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$2).not(x$2: s1 and not(x$2: u)) => (!(x$3).(x$3: s2 => x$3: u) => (!(x$4).(x$4: s3 => x$4: u) => (!(x$5).(x$5: s4 => x$5: u) => (!(x$6).(x$6: s5 => x$6: u) => (!(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u)))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$2: s1 => x$2: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+  (!(x$2).(x$2: s1 => x$2: u) and !(x$3).(x$3: s2 => x$3: u) and !(x$4).(x$4: s3 => x$4: u) and !(x$5).(x$5: s4 => x$5: u) and !(x$6).(x$6: s5 => x$6: u) and !(x$7).(x$7: s6 => x$7: u) => !(x$8).(x$8: s1 or x$8: s2 or x$8: s3 or x$8: s4 or x$8: s5 or x$8: s6 => x$8: u))

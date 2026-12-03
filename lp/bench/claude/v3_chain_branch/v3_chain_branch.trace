@@ -1,0 +1,20 @@
+﻿ [AXM5] &
+ [IMP4] &
+ [AXM5] &
+ [IMP4] &
+ [AR10(a)] &
+ [IMP4] &
+ [AND1] &
+ [AXM4] &
+ [IMP4] &
+ [AR10(b)] &
+ [IMP4] &
+ [AR10(a)] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND5] &
+ [AND5] &
+  ((a => b) and (a => c) and (b and c => d) and a => d)

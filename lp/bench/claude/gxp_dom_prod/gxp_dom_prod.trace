@@ -1,0 +1,19 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$2: t))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x$2: t))] &
+ [STOP_1] &
+ [IMP5_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(b: t)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a: s and b: t => #(x$2).(a: s and x$2: t)))

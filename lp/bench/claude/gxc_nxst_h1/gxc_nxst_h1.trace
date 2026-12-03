@@ -1,0 +1,11 @@
+﻿ [FX3] &
+ [FIN(FAUX => p or not(p))] &
+ [STOP_NORM] &
+ [NRM1] &
+ [NRM] &
+ [FIN(FAUX)] &
+ [STOP_1] &
+ [EVR2_1] &
+ [ALL7(1)] &
+ [XST5] &
+  (not(#x.(x = x)) => p or not(p))

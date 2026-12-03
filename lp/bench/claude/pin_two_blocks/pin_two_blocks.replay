@@ -1,0 +1,26 @@
+[ALL8(1)] <!(a,b).(#(x$0).(x$0 = a) and #(y$0).(y$0 = b) => #x.#y.(x = a and y = b))>
+[AND3] <#(x$0).(x$0 = a) and #(y$0).(y$0 = b) => #x.#y.(x = a and y = b)>
+[XST7(2)] <#(x$0).(x$0 = a) => (#(y$0).(y$0 = b) => #x.#y.(x = a and y = b))>
+[ALL8(1)] <!(x$0).(x$0 = a => (#(y$0).(y$0 = b) => #x.#y.(x = a and y = b)))>
+[OPR1(1)] <x$0 = a => (#(y$0).(y$0 = b) => #x.#y.(x = a and y = b))>
+[XST7(2)] <#(y$0).(y$0 = b) => #x.#y.(x = a and y = b)>
+[ALL8(1)] <!(y$0).(y$0 = b => #x.#y.(x = a and y = b))>
+[OPR1(1)] <y$0 = b => #x.#y.(x = a and y = b)>
+[XST4] <#x.#y.(x = a and y = b)>
+[STOP_1] <not(y = b)>
+[IMP4_1] <x = a => not(y = b)>
+[AND2_1] <not(x = a and y = b)>
+[XST8(1)] <#(x,y).(x = a and y = b)>
+[FIN(x = a => not(y = b))] <FIN(x = a => not(y = b) | (Hyp |- #(x,y).(x = a and y = b)) | (Hyp |- !(x,y).(x = a => not(y = b)) => FAUX) | 11)>
+[STOP_1] <not(y = b)>
+[IMP4_1] <x = a => not(y = b)>
+[ALL7(1)] <!(x,y).(x = a => not(y = b)) => FAUX>
+[FIN(x = a => not(y = b))] <FIN(x = a => not(y = b) | (Hyp |- !(x,y).(x = a => not(y = b)) => FAUX) | (Hyp |- forall(x,y).(x = a => not(y = b)) => FAUX) | 12)>
+[NRM12] <forall(x,y).(x = a => not(y = b)) => FAUX>
+[NRM20] <forall2(x,y).not(x = a and y = b) => FAUX>
+[NRM24] <forall2(y).not(y = b) => FAUX>
+[NRM22(1)] <forall2(y).not(VRAI and y = b) => FAUX>
+[STOP_NORM] <not(VRAI) => FAUX>
+[NRM] <forall(x,y).(x = a => not(y = b)) => FAUX>
+[FIN(not(VRAI) => FAUX)] <FIN(not(VRAI) => FAUX | (Hyp |- forall(x,y).(x = a => not(y = b)) => FAUX) | (Hyp |- not(VRAI) => FAUX) | 13)>
+[VR1] <not(VRAI) => FAUX>

@@ -1,0 +1,5 @@
+[OR3] <a and b or (a and c) or (a and d) => a>
+[AXM8] <a and d => a>
+[OR3] <a and b or (a and c) => a>
+[AXM8] <a and c => a>
+[AXM8] <a and b => a>

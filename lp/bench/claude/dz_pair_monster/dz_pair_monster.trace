@@ -1,0 +1,39 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0,y$0).not(x$0,y$0: r and not(y$0,x$0: r)) | a,b | FAUX)] &
+ [INSTANCIATION(!(x$0,y$0).not(x$0,y$0: r and not(y$0,x$0: r)) | a,b | FAUX)] &
+ [INSTANCIATION(!(x,y).not(x,y: r and y,x: r and not(x: s)) | a,b | not(b,a: r))] &
+ [INSTANCIATION(!(x,y).not(x,y: r and y,x: r and not(x: s)) | b,a | not(not(b: s) and b,a: r))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a,b: r)] &
+ [ALL9] &
+ [FIN(forall2(x,y).not(x,y: r and y,x: r and not(x: s)) => (a,b: r => a: s))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x,y: r => (y,x: r => x: s))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(y,x: r)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [ALL3] &
+ [ALL9] &
+ [FIN(forall2(x$0,y$0).not(x$0,y$0: r and not(y$0,x$0: r)) => (!x.!y.(x,y: r and y,x: r => x: s) => (a,b: r => a: s)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0,y$0: r => y$0,x$0: r)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!(x$0).!(y$0).(x$0,y$0: r => y$0,x$0: r) and !x.!y.(x,y: r and y,x: r => x: s) and a,b: r => a: s))

@@ -1,0 +1,7 @@
+[ALL8(1)] <!(z,x,y).(z = x or z = y or z = z)>
+[OR4] <z = x or z = y or z = z>
+[OR1] <not(z = x or z = y) => z = z>
+[IMP4] <not(z = x) => (not(z = y) => z = z)>
+[AR10(not(z = y))] <not(z = y) => z = z>
+[IMP4] <not(z = y) => z = z>
+[EVR4] <z = z>

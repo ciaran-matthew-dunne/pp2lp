@@ -1,0 +1,8 @@
+﻿ [EVR4] &
+ [EVR4] &
+ [AND4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d).(a = b and c = d => b = a and d = c))

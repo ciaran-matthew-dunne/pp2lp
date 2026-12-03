@@ -1,0 +1,22 @@
+[ALL8(1)] <!(a,b).(a<=0 and -b<=0 => #x.#y.(x<=0 and -y<=0))>
+[AND3] <a<=0 and -b<=0 => #x.#y.(x<=0 and -y<=0)>
+[IMP4] <a<=0 => (-b<=0 => #x.#y.(x<=0 and -y<=0))>
+[AR9(-b)] < -b<=0 => #x.#y.(x<=0 and -y<=0)>
+[IMP4] < -b<=0 => #x.#y.(x<=0 and -y<=0)>
+[XST4] <#x.#y.(x<=0 and -y<=0)>
+[STOP_1] <not(-y<=0)>
+[IMP4_1] <x<=0 => not(-y<=0)>
+[AND2_1] <not(x<=0 and -y<=0)>
+[XST8(3)] <#(x,y).(x<=0 and -y<=0)>
+[FIN(x<=0 => not(-y<=0))] <FIN(x<=0 => not(-y<=0) | (Hyp,a<=0, -b<=0 |- #(x,y).(x<=0 and -y<=0)) | (Hyp,a<=0, -b<=0 |- !(x,y).(x<=0 => not(-y<=0)) => FAUX) | 8)>
+[STOP_1] <not(-y<=0)>
+[IMP4_1] <x<=0 => not(-y<=0)>
+[ALL7(3)] <!(x,y).(x<=0 => not(-y<=0)) => FAUX>
+[FIN(x<=0 => not(-y<=0))] <FIN(x<=0 => not(-y<=0) | (Hyp,a<=0, -b<=0 |- !(x,y).(x<=0 => not(-y<=0)) => FAUX) | (Hyp,a<=0, -b<=0 |- forall(x,y).(x<=0 => not(-y<=0)) => FAUX) | 9)>
+[NRM12] <forall(x,y).(x<=0 => not(-y<=0)) => FAUX>
+[STOP_NORM] <forall2(x,y).not(x<=0 and -y<=0) => FAUX>
+[NRM] <forall(x,y).(x<=0 => not(-y<=0)) => FAUX>
+[FIN(forall2(x,y).not(x<=0 and -y<=0) => FAUX)] <FIN(forall2(x,y).not(x<=0 and -y<=0) => FAUX | (Hyp,a<=0, -b<=0 |- forall(x,y).(x<=0 => not(-y<=0)) => FAUX) | (Hyp,a<=0, -b<=0 |- forall2(x,y).not(x<=0 and -y<=0) => FAUX) | 10)>
+[ALL9] <forall2(x,y).not(x<=0 and -y<=0) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

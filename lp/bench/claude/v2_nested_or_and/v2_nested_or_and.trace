@@ -1,0 +1,4 @@
+﻿ [AXM8] &
+ [AXM8] &
+ [OR3] &
+  (a and b or (a and c) => a)

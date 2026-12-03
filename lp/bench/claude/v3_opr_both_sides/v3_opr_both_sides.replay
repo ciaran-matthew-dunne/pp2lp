@@ -1,0 +1,26 @@
+[ALL8(1)] <!(x,a,y,b).(x-a<=0 and -x+a<=0 and (y-b<=0 and -y+b<=0) and x-y<=0 => a-b<=0)>
+[AND3] <x-a<=0 and -x+a<=0 and (y-b<=0 and -y+b<=0) and x-y<=0 => a-b<=0>
+[AND3] <x-a<=0 and -x+a<=0 and (y-b<=0 and -y+b<=0) => (x-y<=0 => a-b<=0)>
+[AND3] <x-a<=0 and -x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0))>
+[IMP4] <x-a<=0 => (-x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0)))>
+[AR9(-x+a)] < -x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0))>
+[AR8] < -x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0))>
+[IMP4] <a = x => (-x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0)))>
+[AR12] < -x+a<=0 => (y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0))>
+[AND3] <y-b<=0 and -y+b<=0 => (x-y<=0 => a-b<=0)>
+[IMP4] <y-b<=0 => (-y+b<=0 => (x-y<=0 => a-b<=0))>
+[AR9(-y+b)] < -y+b<=0 => (x-y<=0 => a-b<=0)>
+[AR8] < -y+b<=0 => (x-y<=0 => a-b<=0)>
+[IMP4] <b = y => (-y+b<=0 => (x-y<=0 => a-b<=0))>
+[AR12] < -y+b<=0 => (x-y<=0 => a-b<=0)>
+[AR9(x-y)] <x-y<=0 => a-b<=0>
+[IMP4] <x-y<=0 => a-b<=0>
+[STOP] <a-b<=0>
+[AR3(a-b | 1-a+b)] <not(a-b<=0) => FAUX>
+[IMP4] <1-a+b<=0 => FAUX>
+[EGALITE] <FAUX>
+[IMP4] <1-a+y<=0 => FAUX>
+[EGALITE] <FAUX>
+[IMP4] <1-x+b<=0 => (1-x+y<=0 => FAUX)>
+[AR9(1-x+y)] <1-x+y<=0 => FAUX>
+[AR4] <1-x+y<=0 => FAUX>

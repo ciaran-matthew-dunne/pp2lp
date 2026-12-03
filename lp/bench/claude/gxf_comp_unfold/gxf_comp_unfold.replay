@@ -1,0 +1,23 @@
+[ALL8(1)] <!(a,c).(#(x$2).(a,x$2: r and x$2,c: s) => #x.(a,x: r and x,c: s))>
+[XST7(2)] <#(x$2).(a,x$2: r and x$2,c: s) => #x.(a,x: r and x,c: s)>
+[ALL8(1)] <!(x$2).(a,x$2: r and x$2,c: s => #x.(a,x: r and x,c: s))>
+[AND3] <a,x$2: r and x$2,c: s => #x.(a,x: r and x,c: s)>
+[IMP4] <a,x$2: r => (x$2,c: s => #x.(a,x: r and x,c: s))>
+[AR10(x$2,c: s)] <x$2,c: s => #x.(a,x: r and x,c: s)>
+[IMP4] <x$2,c: s => #x.(a,x: r and x,c: s)>
+[STOP_1] <not(x,c: s)>
+[IMP4_1] <a,x: r => not(x,c: s)>
+[AND2_1] <not(a,x: r and x,c: s)>
+[XST8(3)] <#x.(a,x: r and x,c: s)>
+[FIN(a,x: r => not(x,c: s))] <FIN(a,x: r => not(x,c: s) | (Hyp,(a,x$2: r),(x$2,c: s) |- #x.(a,x: r and x,c: s)) | (Hyp,(a,x$2: r),(x$2,c: s) |- !x.(a,x: r => not(x,c: s)) => FAUX) | 9)>
+[STOP_1] <not(x,c: s)>
+[IMP4_1] <a,x: r => not(x,c: s)>
+[ALL7(3)] <!x.(a,x: r => not(x,c: s)) => FAUX>
+[FIN(a,x: r => not(x,c: s))] <FIN(a,x: r => not(x,c: s) | (Hyp,(a,x$2: r),(x$2,c: s) |- !x.(a,x: r => not(x,c: s)) => FAUX) | (Hyp,(a,x$2: r),(x$2,c: s) |- forall(x).(a,x: r => not(x,c: s)) => FAUX) | 10)>
+[NRM12] <forall(x).(a,x: r => not(x,c: s)) => FAUX>
+[STOP_NORM] <forall2(x).not(a,x: r and x,c: s) => FAUX>
+[NRM] <forall(x).(a,x: r => not(x,c: s)) => FAUX>
+[FIN(forall2(x).not(a,x: r and x,c: s) => FAUX)] <FIN(forall2(x).not(a,x: r and x,c: s) => FAUX | (Hyp,(a,x$2: r),(x$2,c: s) |- forall(x).(a,x: r => not(x,c: s)) => FAUX) | (Hyp,(a,x$2: r),(x$2,c: s) |- forall2(x).not(a,x: r and x,c: s) => FAUX) | 11)>
+[ALL9] <forall2(x).not(a,x: r and x,c: s) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

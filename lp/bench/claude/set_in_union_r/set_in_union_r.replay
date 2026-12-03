@@ -1,0 +1,4 @@
+[ALL8(1)] <!x.(x: t => x: s or x: t)>
+[IMP4] <x: t => x: s or x: t>
+[OR4] <x: s or x: t>
+[AXM4] <not(x: s) => x: t>

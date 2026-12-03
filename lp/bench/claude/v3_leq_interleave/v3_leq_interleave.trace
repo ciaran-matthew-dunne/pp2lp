@@ -1,0 +1,14 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(a-d | 1-a+d)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(b-c)] &
+ [IMP4] &
+ [AR9(c-d)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d).(a-b<=0 and c-d<=0 and b-c<=0 => a-d<=0))

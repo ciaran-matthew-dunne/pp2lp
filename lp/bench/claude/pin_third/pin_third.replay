@@ -1,0 +1,18 @@
+[XST4] <#x.#y.#z.(z = x)>
+[XST4] <#(x,y).#z.(z = x)>
+[STOP_1] <not(z = x)>
+[XST8(1)] <#(x,y,z).(z = x)>
+[FIN(not(z = x))] <FIN(not(z = x) | (Hyp |- #(x,y,z).(z = x)) | (Hyp |- !(x,y,z).not(z = x) => FAUX) | 4)>
+[STOP_1] <not(z = x)>
+[ALL7(1)] <!(x,y,z).not(z = x) => FAUX>
+[FIN(not(z = x))] <FIN(not(z = x) | (Hyp |- !(x,y,z).not(z = x) => FAUX) | (Hyp |- forall(x,y,z).not(z = x) => FAUX) | 5)>
+[NRM14] <forall(x,y,z).not(z = x) => FAUX>
+[NRM20] <forall2(x,y,z).not(VRAI and z = x) => FAUX>
+[NRM24] <forall2(x,y).not(VRAI) => FAUX>
+[NRM25] <forall2(x,y).not(VRAI and VRAI) => FAUX>
+[STOP_NORM] <not(VRAI and VRAI) => FAUX>
+[NRM] <forall(x,y,z).not(z = x) => FAUX>
+[FIN(not(VRAI and VRAI) => FAUX)] <FIN(not(VRAI and VRAI) => FAUX | (Hyp |- forall(x,y,z).not(z = x) => FAUX) | (Hyp |- not(VRAI and VRAI) => FAUX) | 6)>
+[AND1] <not(VRAI and VRAI) => FAUX>
+[VR1] <not(VRAI) => FAUX>
+[VR1] <not(VRAI) => FAUX>

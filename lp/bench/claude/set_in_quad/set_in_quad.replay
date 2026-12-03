@@ -1,0 +1,10 @@
+[ALL8(1)] <!(w,x,y,z).(w = x or w = y or w = z or w = w)>
+[OR4] <w = x or w = y or w = z or w = w>
+[OR1] <not(w = x or w = y or w = z) => w = w>
+[OR1] <not(w = x or w = y) => (not(w = z) => w = w)>
+[IMP4] <not(w = x) => (not(w = y) => (not(w = z) => w = w))>
+[AR10(not(w = y))] <not(w = y) => (not(w = z) => w = w)>
+[IMP4] <not(w = y) => (not(w = z) => w = w)>
+[AR10(not(w = z))] <not(w = z) => w = w>
+[IMP4] <not(w = z) => w = w>
+[EVR4] <w = w>

@@ -1,0 +1,9 @@
+﻿ [AXM1] &
+ [IMP4] &
+ [AXM2] &
+ [IMP4] &
+ [EQV1] &
+ [IMP4] &
+ [OR1] &
+ [OR4] &
+  (a or b <=> b or a)

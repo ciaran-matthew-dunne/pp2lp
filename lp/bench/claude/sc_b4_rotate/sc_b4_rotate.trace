@@ -1,0 +1,53 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) | w,x,z | FAUX)] &
+ [INSTANCIATION(!(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) | w,x,z | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(not(x: b))] &
+ [IMP4] &
+ [IMP1] &
+ [AXM7] &
+ [INST_FINAL(!(y$0,z$0).not(y$0: c and not(z$0: d)) | y,z | FAUX)] &
+ [INSTANCIATION(!(y$0,z$0).not(y$0: c and not(z$0: d)) | y,z | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [IMP3] &
+ [ALL8(3)] &
+ [ALL4] &
+ [ALL4] &
+ [ALL4] &
+ [ALL9] &
+ [FIN(forall2(w$0,x$0,z$0).not(w$0: a and not(x$0: b) and not(z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))] &
+ [STOP_NORM] &
+ [NRM26] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(y$0,z$0).not(y$0: c and not(z$0: d)) => (forall(w$0,x$0,y$0,z$0).(w$0: a => (not(x$0: b) => z$0: d)) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d)))] &
+ [STOP_NORM] &
+ [NRM26] &
+ [NRM26] &
+ [NRM13] &
+ [NRM7] &
+ [NRM] &
+ [FIN((y$0: c => z$0: d) and (w$0: a => (not(x$0: b) => z$0: d)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(not(x$0: b))] &
+ [IMP4_1] &
+ [IMP1_1] &
+ [STOP_1] &
+ [IMP4_1] &
+ [IMP3_1] &
+ [ALL7(1)] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+  (!(w$0).!(x$0).!(y$0).!(z$0).(w$0: a => x$0: b => y$0: c => z$0: d) => !x.!y.!z.!w.(w: a => x: b => y: c => z: d))

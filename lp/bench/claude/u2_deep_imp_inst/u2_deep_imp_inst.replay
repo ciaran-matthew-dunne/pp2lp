@@ -1,0 +1,36 @@
+[ALL8(1)] <!a1.(!x.(x: a => x: b => x: c => x: d) and a1: a and a1: b and a1: c => a1: d)>
+[AND3] <!x.(x: a => x: b => x: c => x: d) and a1: a and a1: b and a1: c => a1: d>
+[AND3] <!x.(x: a => x: b => x: c => x: d) and a1: a and a1: b => (a1: c => a1: d)>
+[AND3] <!x.(x: a => x: b => x: c => x: d) and a1: a => (a1: b => (a1: c => a1: d))>
+[STOP_1] <x: d>
+[IMP4_1] <x: c => x: d>
+[STOP_1] <x: d>
+[IMP4_1] <not(x: b) => x: d>
+[AR10_1(not(x: b))] <not(x: b) => x: d>
+[IMP4_1] <x: a => (not(x: b) => x: d)>
+[IMP1_1] <not(x: a => x: b) => x: d>
+[IMP3_1] <x: a => x: b => x: c => x: d>
+[ALL7(1)] <!x.(x: a => x: b => x: c => x: d) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[FIN((x: c => x: d) and (x: a => (not(x: b) => x: d)))] <FIN((x: c => x: d) and (x: a => (not(x: b) => x: d)) | (Hyp |- !x.(x: a => x: b => x: c => x: d) => (a1: a => (a1: b => (a1: c => a1: d)))) | (Hyp |- forall(x).((x: c => x: d) and (x: a => (not(x: b) => x: d))) => (a1: a => (a1: b => (a1: c => a1: d)))) | 6)>
+[NRM7] <forall(x).((x: c => x: d) and (x: a => (not(x: b) => x: d))) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[NRM13] <forall(x).(x: c => x: d) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))>
+[STOP_NORM] <forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))>
+[NRM] <forall(x).((x: c => x: d) and (x: a => (not(x: b) => x: d))) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[FIN(forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))))] <FIN(forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))) | (Hyp |- forall(x).((x: c => x: d) and (x: a => (not(x: b) => x: d))) => (a1: a => (a1: b => (a1: c => a1: d)))) | (Hyp |- forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))) | 7)>
+[ALL9] <forall2(x).not(x: c and not(x: d)) => (forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))>
+[NRM5] <forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[NRM13] <forall(x).(x: a and not(x: b) => x: d) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[STOP_NORM] <forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[NRM] <forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[FIN(forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d))))] <FIN(forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d))) | (Hyp,!x.not(x: c and not(x: d)) |- forall(x).(x: a => (not(x: b) => x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))) | (Hyp,!x.not(x: c and not(x: d)) |- forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))) | 9)>
+[ALL9] <forall2(x).not(x: a and not(x: b) and not(x: d)) => (a1: a => (a1: b => (a1: c => a1: d)))>
+[AR10(a1: a)] <a1: a => (a1: b => (a1: c => a1: d))>
+[IMP4] <a1: a => (a1: b => (a1: c => a1: d))>
+[AR10(a1: b)] <a1: b => (a1: c => a1: d)>
+[IMP4] <a1: b => (a1: c => a1: d)>
+[AR10(a1: c)] <a1: c => a1: d>
+[IMP4] <a1: c => a1: d>
+[STOP] <a1: d>
+[IMP4] <not(a1: d) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

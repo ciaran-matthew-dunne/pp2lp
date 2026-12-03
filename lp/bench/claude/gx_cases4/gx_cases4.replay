@@ -1,0 +1,70 @@
+[AND3] <(a1 => c) and (a2 => c) and (a3 => c) and (a4 => c) => (a1 or a2 or a3 or a4 => c)>
+[AND3] <(a1 => c) and (a2 => c) and (a3 => c) => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[AND3] <(a1 => c) and (a2 => c) => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP3] <a1 => c => (a2 => c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))))>
+[IMP4] <c => (a2 => c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))))>
+[IMP3] <a2 => c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP5(1)] <c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP3] <a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP5(1)] <c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a3) => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a2) => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP3] <a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP5(1)] <c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a3) => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a1) => (a2 => c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))))>
+[IMP3] <a2 => c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP4] <c => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP3] <a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP5(1)] <c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a3) => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a2) => (a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c)))>
+[IMP3] <a3 => c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP4] <c => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP5(1)] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a3) => (a4 => c => (a1 or a2 or a3 or a4 => c))>
+[IMP3] <a4 => c => (a1 or a2 or a3 or a4 => c)>
+[IMP4] <c => (a1 or a2 or a3 or a4 => c)>
+[AXM4] <a1 or a2 or a3 or a4 => c>
+[IMP4] <not(a4) => (a1 or a2 or a3 or a4 => c)>
+[OR3] <a1 or a2 or a3 or a4 => c>
+[AXM1] <a4 => c>
+[OR3] <a1 or a2 or a3 => c>
+[AXM1] <a3 => c>
+[OR3] <a1 or a2 => c>
+[AXM1] <a2 => c>
+[AXM1] <a1 => c>

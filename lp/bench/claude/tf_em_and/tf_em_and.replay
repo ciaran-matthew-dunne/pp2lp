@@ -1,0 +1,5 @@
+[IMP4] <q => q and (p or not(p))>
+[AND4] <q and (p or not(p))>
+[OR4] <p or not(p)>
+[AXM7] <not(p) => not(p)>
+[AXM3] <q>

@@ -1,0 +1,9 @@
+[AND3] <(a => b and c) and a => c>
+[IMP3] <a => b and c => (a => c)>
+[AND3] <b and c => (a => c)>
+[IMP4] <b => (c => (a => c))>
+[AR10(c)] <c => (a => c)>
+[IMP4] <c => (a => c)>
+[AXM4] <a => c>
+[IMP4] <not(a) => (a => c)>
+[AXM1] <a => c>

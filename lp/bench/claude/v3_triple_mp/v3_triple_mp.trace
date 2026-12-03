@@ -1,0 +1,6 @@
+﻿ [AXM8] &
+ [AND5] &
+ [AND5] &
+ [AND5] &
+ [AND5] &
+  (a and (a => b) and (b => c) and (c => d) and (d => e) => e)

@@ -1,0 +1,5 @@
+[AND3] <not(a) and (a or b) => b>
+[IMP4] <not(a) => (a or b => b)>
+[OR3] <a or b => b>
+[AXM7] <b => b>
+[AXM1] <a => b>

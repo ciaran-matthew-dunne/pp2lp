@@ -1,0 +1,9 @@
+﻿ [AXM1] &
+ [IMP4] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [AR10(a)] &
+ [IMP4] &
+ [IMP3] &
+  (a => b => (a => b or c))

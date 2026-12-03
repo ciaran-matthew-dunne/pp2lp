@@ -1,0 +1,18 @@
+﻿ [AXM2] &
+ [AXM2] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [AXM2] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AND1] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(x: s and (x: t1 or x: t2) => x: s and x: t1 or (x: s and x: t2)))

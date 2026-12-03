@@ -1,0 +1,30 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM17] &
+ [NRM15] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and p(x)) => (forall(x).p(x) => FAUX))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM7] &
+ [NRM] &
+ [FIN(not(p(x)) and p(x))] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(3)] &
+ [ALL6] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(!x.(p(x) and not(p(x)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: p => x$4,p(x$4): p))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+  (!(x$4).(#(x$5).(x$4,x$5: p) => x$4,p(x$4): p) => not(!x.(p(x) and not(p(x)))))

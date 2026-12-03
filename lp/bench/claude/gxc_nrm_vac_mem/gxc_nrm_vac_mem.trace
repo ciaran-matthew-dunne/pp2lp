@@ -1,0 +1,10 @@
+﻿ [AXM7] &
+ [FIN(a: s => a: s)] &
+ [STOP_NORM] &
+ [NRM1] &
+ [NRM] &
+ [FIN(a: s)] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [ALL8(1)] &
+  (!a.(!x.(a: s) => a: s))

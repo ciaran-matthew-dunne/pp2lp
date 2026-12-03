@@ -1,0 +1,30 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) | x | FAUX)] &
+ [INSTANCIATION(!(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) | x | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$4).not(x$4: s and not((%y.(y: s | y))(x$4) = x$4)) => (%y.(y: s | y))(x) = x)] &
+ [STOP_NORM] &
+ [NRM20] &
+ [NRM13] &
+ [NRM5] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4: s => (x$5 = x$4 => (%y.(y: s | y))(x$4) = x$4)))] &
+ [AXM3_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [IMP4_1] &
+ [AR10_1(x$5 = x$4)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(x: s and !(x$4).(#(x$5).(x$4: s and x$5 = x$4) => x$4: s and (%y.(y: s | y))(x$4) = x$4) => (%y.(y: s | y))(x) = x))

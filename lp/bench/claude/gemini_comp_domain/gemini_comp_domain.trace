@@ -1,0 +1,56 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and not(f(x$0): t)) | x | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and not(f(x$0): t)) | x | FAUX)] &
+ [INSTANCIATION(!y.not(y: t and not(g(y): u)) | f(x) | not(f(x): t))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$8,x$9).not(x$8,x$9: g and not(x$8,g(x$8): g)) => !x.(x: s => g(f(x)): u))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$9).(x$8,x$9: g => x$8,g(x$8): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => (!(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => !x.(x: s => g(f(x)): u)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(y).not(y: t and not(g(y): u)) => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => !x.(x: s => g(f(x)): u)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(y: t => g(y): u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(x$0: s and not(f(x$0): t)) => (!y.(y: t => g(y): u) => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => !x.(x: s => g(f(x)): u))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0: s => f(x$0): t)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+  (!(x$0).(x$0: s => f(x$0): t) and !y.(y: t => g(y): u) and (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g)) => !x.(x: s => g(f(x)): u))

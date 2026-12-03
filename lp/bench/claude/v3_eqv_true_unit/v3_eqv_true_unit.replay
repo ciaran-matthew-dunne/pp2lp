@@ -1,0 +1,6 @@
+[IMP4] <a => a <=> (a or a)>
+[EQV4] <a <=> (a or a)>
+[IMP5(1)] <a => a or a>
+[OR4] <a or a>
+[AXM4] <not(a) => a>
+[AXM4] <a or a => a>

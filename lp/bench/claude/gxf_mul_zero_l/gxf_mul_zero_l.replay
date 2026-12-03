@@ -1,0 +1,5 @@
+[ALL8(1)] <!x.(0<=0 and 0<=0 or (x<=0 and -x<=0))>
+[OR4] <0<=0 and 0<=0 or (x<=0 and -x<=0)>
+[AND1] <not(0<=0 and 0<=0) => x<=0 and -x<=0>
+[AR11] <not(0<=0) => x<=0 and -x<=0>
+[AR11] <not(0<=0) => x<=0 and -x<=0>

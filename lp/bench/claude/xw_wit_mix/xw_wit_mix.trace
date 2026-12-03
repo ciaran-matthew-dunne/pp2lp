@@ -1,0 +1,37 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x: s and f(x) = f(a)) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s and f(x) = f(a)) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and f(x) = f(a)) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM] &
+ [FIN(x: s => not(f(x) = f(a)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x: s => not(f(x) = f(a)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => #x.(x: s and f(x) = f(a)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [OPR2(2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(a: s and f(a) = b and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => #x.(x: s and f(x) = b)))

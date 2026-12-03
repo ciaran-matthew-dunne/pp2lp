@@ -1,0 +1,7 @@
+﻿ [AXM3] &
+ [NOT2] &
+ [IMP4] &
+ [AXM7] &
+ [NOT1] &
+ [EQV4] &
+  (not(not(a)) <=> a)

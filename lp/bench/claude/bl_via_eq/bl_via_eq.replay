@@ -1,0 +1,15 @@
+[ALL8(1)] <!(x,y,z).(x = y => y = z <=> (x = z <=> (TRUE = TRUE)))>
+[OPR1(1)] <x = y => y = z <=> (x = z <=> (TRUE = TRUE))>
+[EQV4] <y = z <=> (y = z <=> (TRUE = TRUE))>
+[OPR1(1)] <y = z => y = z <=> (TRUE = TRUE)>
+[EQV4] <z = z <=> (TRUE = TRUE)>
+[EVR3] <z = z => TRUE = TRUE>
+[EVR4] <TRUE = TRUE>
+[EVR3] <TRUE = TRUE => z = z>
+[EVR4] <z = z>
+[EQV3] <y = z <=> (TRUE = TRUE) => y = z>
+[OPR1(1)] <y = z => (TRUE = TRUE => y = z)>
+[EVR3] <TRUE = TRUE => z = z>
+[EVR4] <z = z>
+[IMP4] <not(y = z) => (not(TRUE = TRUE) => y = z)>
+[EVR1] <not(TRUE = TRUE) => y = z>

@@ -1,0 +1,30 @@
+﻿ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(1-x+y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(x-y+z-w | 1-x+y-z+w)] &
+ [STOP] &
+ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(1+x-y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-x+y-z+w | 1+x-y+z-w)] &
+ [STOP] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-z+w)] &
+ [IMP4] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+y)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z,w).(x-y<=0 and -x+y<=0 and (z-w<=0 and -z+w<=0) => x-y+z-w<=0 and -x+y-z+w<=0))

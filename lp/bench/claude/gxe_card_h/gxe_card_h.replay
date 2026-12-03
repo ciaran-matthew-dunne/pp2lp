@@ -1,0 +1,19 @@
+[ALL8(1)] <!(n,m).(n-card(s)<=0 and -n+card(s)<=0 and (n-m<=0 and -n+m<=0) => -card(s)+m<=0 and card(s)-m<=0)>
+[AND3] <n-card(s)<=0 and -n+card(s)<=0 and (n-m<=0 and -n+m<=0) => -card(s)+m<=0 and card(s)-m<=0>
+[AND3] <n-card(s)<=0 and -n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[IMP4] <n-card(s)<=0 => (-n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0))>
+[AR9(-n+card(s))] < -n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[AR8] < -n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[IMP4] <card(s) = n => (-n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0))>
+[AR12] < -n+card(s)<=0 => (n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[AND3] <n-m<=0 and -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0>
+[IMP4] <n-m<=0 => (-n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[AR9(-n+m)] < -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0>
+[AR8] < -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0>
+[IMP4] <m = n => (-n+m<=0 => -card(s)+m<=0 and card(s)-m<=0)>
+[AR12] < -n+m<=0 => -card(s)+m<=0 and card(s)-m<=0>
+[AND4] < -card(s)+m<=0 and card(s)-m<=0>
+[STOP] <card(s)-m<=0>
+[ECTR3] <not(card(s)-m<=0) => FAUX>
+[STOP] < -card(s)+m<=0>
+[ECTR3] <not(-card(s)+m<=0) => FAUX>

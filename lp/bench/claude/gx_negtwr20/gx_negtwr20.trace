@@ -1,0 +1,12 @@
+﻿ [AXM7] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+ [NOT1] &
+  (not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(not(a)))))))))))))))))))) => a)

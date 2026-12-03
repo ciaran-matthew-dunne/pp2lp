@@ -1,0 +1,85 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and !(y$2).not(VRAI and x$0,y$2: r)) | a | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and !(y$2).not(VRAI and x$0,y$2: r)) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: t and !(y$1).not(VRAI and x,y$1: q)) | b | not(!(y$1).not(b,y$1: q)))] &
+ [INSTANCIATION(!(y$0).not(VRAI and a,y$0: r) | a | not(a,a: r))] &
+ [INSTANCIATION(!(y$0).not(VRAI and a,y$0: r) | b | not(a,b: r))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(y$0).not(VRAI and a,y$0: r) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(a,y$0: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(a,y$0: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [AXM7] &
+ [INST_FINAL(!x.not(x: t and !(y$1).not(VRAI and x,y$1: q)) | b | FAUX)] &
+ [INSTANCIATION(!x.not(x: t and !(y$1).not(VRAI and x,y$1: q)) | b | FAUX)] &
+ [INSTANCIATION(!y.not(VRAI and b,y: q) | a | not(b,a: q))] &
+ [INSTANCIATION(!y.not(VRAI and b,y: q) | b | not(b,b: q))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(y).not(VRAI and b,y: q) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(b,y: q))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(b,y: q))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [AND4] &
+ [IMP4] &
+ [AR10(b: t)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: t and !(y$1).not(VRAI and x,y$1: q)) => (a: s => (b: t => #(y$0).(a,y$0: r) and #y.(b,y: q))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x: t => (!(y$1).not(VRAI and x,y$1: q) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(y$1).not(VRAI and x,y$1: q) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(x$0: s and !(y$2).not(VRAI and x$0,y$2: r)) => (!x.(x: t => #(y$1).(x,y$1: q)) => (a: s => (b: t => #(y$0).(a,y$0: r) and #y.(b,y: q)))))] &
+ [STOP_NORM] &
+ [NRM10] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$0: s => (!(y$2).not(VRAI and x$0,y$2: r) => FAUX))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(y$2).not(VRAI and x$0,y$2: r) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!(x$0).(x$0: s => #(y$2).(x$0,y$2: r)) and !x.(x: t => #(y$1).(x,y$1: q)) and a: s and b: t => #(y$0).(a,y$0: r) and #y.(b,y: q)))

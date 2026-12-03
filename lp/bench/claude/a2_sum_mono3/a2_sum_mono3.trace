@@ -1,0 +1,14 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(x-a+y-b+z-c | 1-x+a-y+b-z+c)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(z-c)] &
+ [IMP4] &
+ [AR9(y-b)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,y,b,z,c).(x-a<=0 and y-b<=0 and z-c<=0 => x-a+y-b+z-c<=0))

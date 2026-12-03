@@ -1,0 +1,23 @@
+﻿ [EVR1] &
+ [FIN_EGALITE] &
+ [NEWHYP(not(f(y) = f(y)))] &
+ [EGALITE] &
+ [IMP4] &
+ [NOT1] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => not(x = y))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(not(f(x) = f(y)) and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => not(x = y)))

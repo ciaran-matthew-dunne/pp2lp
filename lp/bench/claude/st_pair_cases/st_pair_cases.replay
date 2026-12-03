@@ -1,0 +1,2 @@
+[ALL8(1)] <!(x,a,b).(x = a or x = b => x = a or x = b)>
+[AXM7] <x = a or x = b => x = a or x = b>

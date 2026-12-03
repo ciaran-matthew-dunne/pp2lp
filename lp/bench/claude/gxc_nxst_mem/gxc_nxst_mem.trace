@@ -1,0 +1,7 @@
+﻿ [AXM3] &
+ [NOT2] &
+ [IMP4] &
+ [AND2] &
+ [ALL8(1)] &
+ [XST6] &
+  (not(#x.(x: s and not(x: s))))

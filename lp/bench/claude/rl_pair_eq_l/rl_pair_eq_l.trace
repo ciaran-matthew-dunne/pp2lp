@@ -1,0 +1,5 @@
+﻿ [AXM7] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,y).(x = a and x,y: r => a,y: r))

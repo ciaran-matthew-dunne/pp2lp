@@ -1,0 +1,30 @@
+﻿ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(3-x<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-5+x+y | 6-x-y)] &
+ [STOP] &
+ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(-1+x<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(5-x-y | -4+x+y)] &
+ [STOP] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(3-y)] &
+ [IMP4] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(2-x)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(-2+x<=0 and 2-x<=0 and (-3+y<=0 and 3-y<=0) => -5+x+y<=0 and 5-x-y<=0))

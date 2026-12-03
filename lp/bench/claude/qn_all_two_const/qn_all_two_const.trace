@@ -1,0 +1,18 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [IMP4] &
+ [AND3] &
+ [FIN(b: t and a: s => a: s and b: t)] &
+ [STOP_NORM] &
+ [NRM1] &
+ [NRM] &
+ [FIN(b: t and a: s)] &
+ [STOP_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(1)] &
+ [ALL8(1)] &
+  (!(a,b).(!x.(a: s and b: t) => a: s and b: t))

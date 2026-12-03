@@ -1,0 +1,13 @@
+[EQV3] <a <=> b => b <=> a>
+[IMP4] <a => (b => b <=> a)>
+[AR10(b)] <b => b <=> a>
+[IMP4] <b => b <=> a>
+[EQV4] <b <=> a>
+[AXM4] <b => a>
+[AXM4] <a => b>
+[IMP4] <not(a) => (not(b) => b <=> a)>
+[AR10(not(b))] <not(b) => b <=> a>
+[IMP4] <not(b) => b <=> a>
+[EQV4] <b <=> a>
+[AXM1] <b => a>
+[AXM1] <a => b>

@@ -1,0 +1,9 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x: t)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(x: s and x: t => x: t and x: s))

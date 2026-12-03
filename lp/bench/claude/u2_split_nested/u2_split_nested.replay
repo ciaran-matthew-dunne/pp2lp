@@ -1,0 +1,31 @@
+[STOP_1] <x$0: c>
+[STOP_1] <x$0: b>
+[STOP_1] <x$0: a>
+[AND4_1] <x$0: a and x$0: b>
+[AND4_1] <x$0: a and x$0: b and x$0: c>
+[IMP4_1] <x$0: s => x$0: a and x$0: b and x$0: c>
+[ALL7(1)] <!(x$0).(x$0: s => x$0: a and x$0: b and x$0: c) => !x.(x: s => x: b)>
+[FIN(x$0: s => x$0: c and x$0: b and x$0: a)] <FIN(x$0: s => x$0: c and x$0: b and x$0: a | (Hyp |- !(x$0).(x$0: s => x$0: a and x$0: b and x$0: c) => !x.(x: s => x: b)) | (Hyp |- forall(x$0).(x$0: s => x$0: c and x$0: b and x$0: a) => !x.(x: s => x: b)) | 2)>
+[NRM6] <forall(x$0).(x$0: s => x$0: c and x$0: b and x$0: a) => !x.(x: s => x: b)>
+[NRM6] <forall(x$0).(x$0: s => x$0: c and x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))>
+[NRM13] <forall(x$0).(x$0: s => x$0: c) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)))>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: c)) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)))>
+[NRM] <forall(x$0).(x$0: s => x$0: c and x$0: b and x$0: a) => !x.(x: s => x: b)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: c)) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))))] <FIN(forall2(x$0).not(x$0: s and not(x$0: c)) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))) | (Hyp |- forall(x$0).(x$0: s => x$0: c and x$0: b and x$0: a) => !x.(x: s => x: b)) | (Hyp |- forall2(x$0).not(x$0: s and not(x$0: c)) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)))) | 3)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: c)) => (forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)))>
+[NRM13] <forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))>
+[NRM] <forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)))] <FIN(forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)) | (Hyp,!(x$0).not(x$0: s and not(x$0: c)) |- forall(x$0).(x$0: s => x$0: b) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))) | (Hyp,!(x$0).not(x$0: s and not(x$0: c)) |- forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))) | 5)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: b)) => (forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b))>
+[NRM13] <forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)>
+[STOP_NORM] <forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: b)>
+[NRM] <forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)>
+[FIN(forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: b))] <FIN(forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: b) | (Hyp,!(x$0).not(x$0: s and not(x$0: c)),!(x$0).not(x$0: s and not(x$0: b)) |- forall(x$0).(x$0: s => x$0: a) => !x.(x: s => x: b)) | (Hyp,!(x$0).not(x$0: s and not(x$0: c)),!(x$0).not(x$0: s and not(x$0: b)) |- forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: b)) | 7)>
+[ALL9] <forall2(x$0).not(x$0: s and not(x$0: a)) => !x.(x: s => x: b)>
+[ALL8(3)] <!x.(x: s => x: b)>
+[IMP4] <x: s => x: b>
+[STOP] <x: b>
+[IMP4] <not(x: b) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

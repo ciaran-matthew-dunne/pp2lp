@@ -1,0 +1,8 @@
+[ALL8(1)] <!(a,b,d,c).(a = b and b = d and a = c and c = d => b = c)>
+[AND3] <a = b and b = d and a = c and c = d => b = c>
+[AND3] <a = b and b = d and a = c => (c = d => b = c)>
+[AND3] <a = b and b = d => (a = c => (c = d => b = c))>
+[OPR1(1)] <a = b => (b = d => (a = c => (c = d => b = c)))>
+[OPR1(1)] <b = d => (b = c => (c = d => b = c))>
+[OPR1(1)] <d = c => (c = d => d = c)>
+[AXM7] <c = c => c = c>

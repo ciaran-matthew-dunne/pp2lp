@@ -1,0 +1,13 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [NOT1] &
+ [AXM1] &
+ [IMP4] &
+ [IMP3] &
+ [AXM4] &
+ [IMP4] &
+ [AXM2] &
+ [IMP4] &
+ [IMP3] &
+ [EQV4] &
+  ((a => b) <=> (not(b) => not(a)))

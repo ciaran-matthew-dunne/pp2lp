@@ -1,0 +1,12 @@
+[AND4] <!(x$2).(x$2: s and x$2: s => x$2: s) and !(x$3).(x$3: s => x$3: s and x$3: s) and _eql_set(s,s /\ s)>
+[STOP] <_eql_set(s,s /\ s)>
+[EQS2] <not(_eql_set(s,s /\ s)) => FAUX>
+[AXM7] <FAUX => FAUX>
+[AND4] <!(x$2).(x$2: s and x$2: s => x$2: s) and !(x$3).(x$3: s => x$3: s and x$3: s)>
+[ALL8(1)] <!(x$3).(x$3: s => x$3: s and x$3: s)>
+[IMP4] <x$3: s => x$3: s and x$3: s>
+[AND4] <x$3: s and x$3: s>
+[AXM3] <x$3: s>
+[AXM3] <x$3: s>
+[ALL8(1)] <!(x$2).(x$2: s and x$2: s => x$2: s)>
+[AXM8] <x$2: s and x$2: s => x$2: s>

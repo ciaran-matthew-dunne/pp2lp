@@ -1,0 +1,6 @@
+[XST6] <not(#x.(x: s and not(x: s)))>
+[ALL8(1)] <!x.not(x: s and not(x: s))>
+[AND2] <not(x: s and not(x: s))>
+[IMP4] <x: s => not(not(x: s))>
+[NOT2] <not(not(x: s))>
+[AXM3] <x: s>

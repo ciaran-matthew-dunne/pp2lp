@@ -1,0 +1,6 @@
+[ALL8(1)] <!a.(not(!x.!y.(x: s)) => a = a)>
+[ALL1] <not(!x.!y.(x: s)) => a = a>
+[ALL5(2)] <not(!(x,y).(x: s)) => a = a>
+[ALL8(1)] <!(x,y).(not(x: s) => a = a)>
+[IMP4] <not(x: s) => a = a>
+[EVR4] <a = a>

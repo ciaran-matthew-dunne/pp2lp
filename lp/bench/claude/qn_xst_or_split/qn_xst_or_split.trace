@@ -1,0 +1,37 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$0: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [XST5] &
+ [OR4] &
+ [IMP4] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: t))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x: t))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(VRAI and x$0: s) => #x.(x: t))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x$0: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [XST5] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+  (#(x$1).(x$1: s or x$1: t) => #(x$0).(x$0: s) or #x.(x: t))

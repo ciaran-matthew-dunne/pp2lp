@@ -1,0 +1,4 @@
+﻿ [EAXM32] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!(x,y).(not(x = y) => not(y = x)))

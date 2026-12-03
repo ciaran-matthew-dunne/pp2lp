@@ -1,0 +1,12 @@
+[STOP_1] <FAUX>
+[EVR2_1] <not(x = x)>
+[XST8(1)] <#x.(x = x)>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- #x.(x = x)) | (Hyp |- !x.FAUX => FAUX) | 2)>
+[STOP_1] <FAUX>
+[ALL7(1)] <!x.FAUX => FAUX>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- !x.FAUX => FAUX) | (Hyp |- forall(x).FAUX => FAUX) | 3)>
+[NRM1] <forall(x).FAUX => FAUX>
+[STOP_NORM] <FAUX => FAUX>
+[NRM] <forall(x).FAUX => FAUX>
+[FIN(FAUX => FAUX)] <FIN(FAUX => FAUX | (Hyp |- forall(x).FAUX => FAUX) | (Hyp |- FAUX => FAUX) | 4)>
+[AXM7] <FAUX => FAUX>

@@ -1,0 +1,16 @@
+﻿ [AXM9] &
+ [OR4] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(VRAI and not(x$0: s)) => a: s or !x.(x: s))] &
+ [STOP_NORM] &
+ [NRM15] &
+ [NRM] &
+ [FIN(x$0: s)] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(1)] &
+  (!a.(!(x$0).(x$0: s) or a: s => a: s or !x.(x: s)))

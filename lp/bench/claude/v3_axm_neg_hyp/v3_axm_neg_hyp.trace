@@ -1,0 +1,3 @@
+﻿ [AXM8] &
+ [ALL8(1)] &
+  (!(a,b).(not(a: s) and b: t => not(a: s)))

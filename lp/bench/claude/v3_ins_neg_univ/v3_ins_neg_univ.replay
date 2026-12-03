@@ -1,0 +1,11 @@
+[ALL8(1)] <!a.(!x.not(x: s) and a: s => FAUX)>
+[AND3] <!x.not(x: s) and a: s => FAUX>
+[STOP_1] <not(x: s)>
+[ALL7(1)] <!x.not(x: s) => (a: s => FAUX)>
+[FIN(not(x: s))] <FIN(not(x: s) | (Hyp |- !x.not(x: s) => (a: s => FAUX)) | (Hyp |- forall(x).not(x: s) => (a: s => FAUX)) | 4)>
+[NRM14] <forall(x).not(x: s) => (a: s => FAUX)>
+[STOP_NORM] <forall2(x).not(VRAI and x: s) => (a: s => FAUX)>
+[NRM] <forall(x).not(x: s) => (a: s => FAUX)>
+[FIN(forall2(x).not(VRAI and x: s) => (a: s => FAUX))] <FIN(forall2(x).not(VRAI and x: s) => (a: s => FAUX) | (Hyp |- forall(x).not(x: s) => (a: s => FAUX)) | (Hyp |- forall2(x).not(VRAI and x: s) => (a: s => FAUX)) | 5)>
+[ALL9] <forall2(x).not(VRAI and x: s) => (a: s => FAUX)>
+[AXM9] <a: s => FAUX>

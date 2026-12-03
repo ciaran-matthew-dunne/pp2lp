@@ -1,0 +1,15 @@
+﻿ [AR2] &
+ [FIN_EGALITE] &
+ [NEWHYP(1<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(2*x-2*y | 1-2*x+2*y)] &
+ [STOP] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+y)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x-y<=0 and -x+y<=0 => 2*x-2*y<=0))

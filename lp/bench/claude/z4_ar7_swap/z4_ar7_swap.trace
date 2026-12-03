@@ -1,0 +1,11 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-y+x)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(y,x).(y-x<=0 and -y+x<=0 => -y+x<=0 and y-x<=0))

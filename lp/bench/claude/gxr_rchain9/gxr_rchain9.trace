@@ -1,0 +1,109 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2,x$3,x$4,x$5,x$6,x$7,x$8,x$9).not(x0,x$9: r1 and x$9,x$8: r2 and x$8,x$7: r3 and x$7,x$6: r4 and x$6,x$5: r5 and x$5,x$4: r6 and x$4,x$3: r7 and x$3,x$2: r8 and x$2,x9: r9) | x8,x7,x6,x5,x4,x3,x2,x1 | FAUX)] &
+ [INSTANCIATION(!(x$2,x$3,x$4,x$5,x$6,x$7,x$8,x$9).not(x0,x$9: r1 and x$9,x$8: r2 and x$8,x$7: r3 and x$7,x$6: r4 and x$6,x$5: r5 and x$5,x$4: r6 and x$4,x$3: r7 and x$3,x$2: r8 and x$2,x9: r9) | x8,x7,x6,x5,x4,x3,x2,x1 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x$2,x$3,x$4,x$5,x$6,x$7,x$8,x$9).not(x0,x$9: r1 and x$9,x$8: r2 and x$8,x$7: r3 and x$7,x$6: r4 and x$6,x$5: r5 and x$5,x$4: r6 and x$4,x$3: r7 and x$3,x$2: r8 and x$2,x9: r9) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM5] &
+ [NRM5] &
+ [NRM5] &
+ [NRM5] &
+ [NRM5] &
+ [NRM5] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x0,x$9: r1 => (x$9,x$8: r2 => (x$8,x$7: r3 => (x$7,x$6: r4 => (x$6,x$5: r5 => (x$5,x$4: r6 => (x$4,x$3: r7 => (x$3,x$2: r8 => not(x$2,x9: r9)))))))))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$3,x$2: r8)] &
+ [IMP4_1] &
+ [AR10_1(x$4,x$3: r7)] &
+ [IMP4_1] &
+ [AR10_1(x$5,x$4: r6)] &
+ [IMP4_1] &
+ [AR10_1(x$6,x$5: r5)] &
+ [IMP4_1] &
+ [AR10_1(x$7,x$6: r4)] &
+ [IMP4_1] &
+ [AR10_1(x$8,x$7: r3)] &
+ [IMP4_1] &
+ [AR10_1(x$9,x$8: r2)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [ALL3] &
+ [FIN(!(x$3).!(x$4).!(x$5).!(x$6).!(x$7).!(x$8).!(x$9).(x0,x$9: r1 => (x$9,x$8: r2 => (x$8,x$7: r3 => (x$7,x$6: r4 => (x$6,x$5: r5 => (x$5,x$4: r6 => (x$4,x$3: r7 => (x$3,x$2: r8 => not(x$2,x9: r9))))))))))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$3,x$2: r8)] &
+ [IMP4_1] &
+ [AR10_1(x$4,x$3: r7)] &
+ [IMP4_1] &
+ [AR10_1(x$5,x$4: r6)] &
+ [IMP4_1] &
+ [AR10_1(x$6,x$5: r5)] &
+ [IMP4_1] &
+ [AR10_1(x$7,x$6: r4)] &
+ [IMP4_1] &
+ [AR10_1(x$8,x$7: r3)] &
+ [IMP4_1] &
+ [AR10_1(x$9,x$8: r2)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND3_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(x8,x9: r9)] &
+ [IMP4] &
+ [AR10(x7,x8: r8)] &
+ [IMP4] &
+ [AR10(x6,x7: r7)] &
+ [IMP4] &
+ [AR10(x5,x6: r6)] &
+ [IMP4] &
+ [AR10(x4,x5: r5)] &
+ [IMP4] &
+ [AR10(x3,x4: r4)] &
+ [IMP4] &
+ [AR10(x2,x3: r3)] &
+ [IMP4] &
+ [AR10(x1,x2: r2)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x0,x1,x2,x3,x4,x5,x6,x7,x8,x9).(x0,x1: r1 and x1,x2: r2 and x2,x3: r3 and x3,x4: r4 and x4,x5: r5 and x5,x6: r6 and x6,x7: r7 and x7,x8: r8 and x8,x9: r9 => #(x$2).(#(x$3).(#(x$4).(#(x$5).(#(x$6).(#(x$7).(#(x$8).(#(x$9).(x0,x$9: r1 and x$9,x$8: r2) and x$8,x$7: r3) and x$7,x$6: r4) and x$6,x$5: r5) and x$5,x$4: r6) and x$4,x$3: r7) and x$3,x$2: r8) and x$2,x9: r9)))

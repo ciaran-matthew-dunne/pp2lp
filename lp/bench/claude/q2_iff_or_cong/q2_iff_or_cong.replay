@@ -1,0 +1,17 @@
+[EQV3] <a <=> b => a or c <=> b or c>
+[IMP4] <a => (b => a or c <=> b or c)>
+[AR10(b)] <b => a or c <=> b or c>
+[IMP4] <b => a or c <=> b or c>
+[OR4] <a or c <=> b or c>
+[OR1] <not(a or c <=> b) => c>
+[AXM2] <not(a) => (not(c <=> b) => c)>
+[IMP4] <not(a) => (not(b) => a or c <=> b or c)>
+[AR10(not(b))] <not(b) => a or c <=> b or c>
+[IMP4] <not(b) => a or c <=> b or c>
+[OR4] <a or c <=> b or c>
+[OR1] <not(a or c <=> b) => c>
+[IMP5(1)] <not(a) => (not(c <=> b) => c)>
+[EQV1] <not(c <=> b) => c>
+[IMP4] <c => (not(b) => c)>
+[AXM4] <not(b) => c>
+[AXM5] <not(c) => (b => c)>

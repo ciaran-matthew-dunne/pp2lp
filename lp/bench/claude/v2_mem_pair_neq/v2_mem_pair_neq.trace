@@ -1,0 +1,9 @@
+﻿ [EVR4] &
+ [IMP4] &
+ [OPR1(1)] &
+ [EVR1] &
+ [OPR1(1)] &
+ [OR3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,b).(x = a or x = b and not(x = b) => x = a))

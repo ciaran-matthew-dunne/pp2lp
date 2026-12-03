@@ -1,0 +1,9 @@
+﻿ [AXM7] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d,e).(a = b and b = c and c = d and not(a = e) => not(d = e)))

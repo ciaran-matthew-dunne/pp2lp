@@ -1,0 +1,2 @@
+[ALL8(1)] <!(e1,e2,e3,e4).(!w.!x.!y.!z.(w: a => x: b => y: c => z: d) and e1: a and e2: b and e3: c and e4: d => e4: d)>
+[AXM8] <!w.!x.!y.!z.(w: a => x: b => y: c => z: d) and e1: a and e2: b and e3: c and e4: d => e4: d>

@@ -1,0 +1,21 @@
+[ALL8(1)] <!a.(#(x$0).(a: s or x$0: t) => a: s or #x.(x: t))>
+[XST7(2)] <#(x$0).(a: s or x$0: t) => a: s or #x.(x: t)>
+[ALL8(1)] <!(x$0).(a: s or x$0: t => a: s or #x.(x: t))>
+[OR3] <a: s or x$0: t => a: s or #x.(x: t)>
+[IMP4] <x$0: t => a: s or #x.(x: t)>
+[OR4] <a: s or #x.(x: t)>
+[IMP4] <not(a: s) => #x.(x: t)>
+[STOP_1] <not(x: t)>
+[XST8(3)] <#x.(x: t)>
+[FIN(not(x: t))] <FIN(not(x: t) | (Hyp,(x$0: t),not(a: s) |- #x.(x: t)) | (Hyp,(x$0: t),not(a: s) |- !x.not(x: t) => FAUX) | 9)>
+[STOP_1] <not(x: t)>
+[ALL7(3)] <!x.not(x: t) => FAUX>
+[FIN(not(x: t))] <FIN(not(x: t) | (Hyp,(x$0: t),not(a: s) |- !x.not(x: t) => FAUX) | (Hyp,(x$0: t),not(a: s) |- forall(x).not(x: t) => FAUX) | 10)>
+[NRM14] <forall(x).not(x: t) => FAUX>
+[NRM19] <forall2(x).not(VRAI and x: t) => FAUX>
+[NRM] <forall(x).not(x: t) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(x$0: t),not(a: s) |- forall(x).not(x: t) => FAUX) | (Hyp,(x$0: t),not(a: s) |- VRAI) | 11)>
+[VR4] <VRAI>
+[IMP4] <a: s => a: s or #x.(x: t)>
+[OR4] <a: s or #x.(x: t)>
+[AXM2] <not(a: s) => #x.(x: t)>

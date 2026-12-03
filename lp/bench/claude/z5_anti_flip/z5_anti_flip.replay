@@ -1,0 +1,9 @@
+[ALL8(1)] <!(x,y).(x-y<=0 => (-x+y<=0 => -x+y<=0 and x-y<=0))>
+[IMP4] <x-y<=0 => (-x+y<=0 => -x+y<=0 and x-y<=0)>
+[AR9(-x+y)] < -x+y<=0 => -x+y<=0 and x-y<=0>
+[AR8] < -x+y<=0 => -x+y<=0 and x-y<=0>
+[IMP4] <y = x => (-x+y<=0 => -x+y<=0 and x-y<=0)>
+[AR12] < -x+y<=0 => -x+y<=0 and x-y<=0>
+[AND4] < -x+y<=0 and x-y<=0>
+[AXM3] <x-y<=0>
+[AXM3] < -x+y<=0>

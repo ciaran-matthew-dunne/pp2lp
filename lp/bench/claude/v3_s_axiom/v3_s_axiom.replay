@@ -1,0 +1,15 @@
+[IMP3] <a => (b => c) => (a => b => (a => c))>
+[IMP3] <b => c => (a => b => (a => c))>
+[IMP4] <c => (a => b => (a => c))>
+[IMP3] <a => b => (a => c)>
+[IMP4] <b => (a => c)>
+[AXM4] <a => c>
+[IMP4] <not(a) => (a => c)>
+[AXM4] <a => c>
+[IMP4] <not(b) => (a => b => (a => c))>
+[IMP3] <a => b => (a => c)>
+[AXM1] <b => (a => c)>
+[IMP4] <not(a) => (a => c)>
+[AXM1] <a => c>
+[IMP4] <not(a) => (a => b => (a => c))>
+[AXM5] <a => b => (a => c)>

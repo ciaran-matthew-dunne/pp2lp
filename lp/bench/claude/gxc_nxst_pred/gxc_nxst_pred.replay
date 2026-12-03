@@ -1,0 +1,18 @@
+[STOP_1] <x$4,p(x$4): p>
+[IMP4_1] <x$4,x$5: p => x$4,p(x$4): p>
+[ALL8_1(1)] <!(x$5).(x$4,x$5: p => x$4,p(x$4): p)>
+[XST7_1(2)] <#(x$5).(x$4,x$5: p) => x$4,p(x$4): p>
+[ALL7(1)] <!(x$4).(#(x$5).(x$4,x$5: p) => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))>
+[FIN(!(x$5).(x$4,x$5: p => x$4,p(x$4): p))] <FIN(!(x$5).(x$4,x$5: p => x$4,p(x$4): p) | (Hyp |- !(x$4).(#(x$5).(x$4,x$5: p) => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))) | (Hyp |- forall(x$4).!(x$5).(x$4,x$5: p => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))) | 2)>
+[NRM8(2)] <forall(x$4).!(x$5).(x$4,x$5: p => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))>
+[NRM13] <forall(x$4,x$5).(x$4,x$5: p => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))>
+[STOP_NORM] <forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(#x.(p(x) and not(p(x))))>
+[NRM] <forall(x$4).!(x$5).(x$4,x$5: p => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))>
+[FIN(forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(#x.(p(x) and not(p(x)))))] <FIN(forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(#x.(p(x) and not(p(x)))) | (Hyp |- forall(x$4).!(x$5).(x$4,x$5: p => x$4,p(x$4): p) => not(#x.(p(x) and not(p(x))))) | (Hyp |- forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(#x.(p(x) and not(p(x))))) | 3)>
+[ALL9] <forall2(x$4,x$5).not(x$4,x$5: p and not(x$4,p(x$4): p)) => not(#x.(p(x) and not(p(x))))>
+[XST6] <not(#x.(p(x) and not(p(x))))>
+[ALL8(3)] <!x.not(p(x) and not(p(x)))>
+[AND2] <not(p(x) and not(p(x)))>
+[IMP4] <p(x) => not(not(p(x)))>
+[NOT2] <not(not(p(x)))>
+[AXM3] <p(x)>

@@ -1,0 +1,66 @@
+[ALL8(1)] <!x.(x: m1 and !(x$2).(x$2: m1 => x$2: m2) and !(x$3).(x$3: m2 => x$3: m3) and !(x$4).(x$4: m3 => x$4: m4) and !(x$5).(x$5: m4 => x$5: m5) and !(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[AND3] <x: m1 and !(x$2).(x$2: m1 => x$2: m2) and !(x$3).(x$3: m2 => x$3: m3) and !(x$4).(x$4: m3 => x$4: m4) and !(x$5).(x$5: m4 => x$5: m5) and !(x$6).(x$6: m5 => x$6: m6) => x: m6>
+[AND3] <x: m1 and !(x$2).(x$2: m1 => x$2: m2) and !(x$3).(x$3: m2 => x$3: m3) and !(x$4).(x$4: m3 => x$4: m4) and !(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[AND3] <x: m1 and !(x$2).(x$2: m1 => x$2: m2) and !(x$3).(x$3: m2 => x$3: m3) and !(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[AND3] <x: m1 and !(x$2).(x$2: m1 => x$2: m2) and !(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[AND3] <x: m1 and !(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[IMP4] <x: m1 => (!(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))))>
+[STOP_1] <x$2: m2>
+[IMP4_1] <x$2: m1 => x$2: m2>
+[ALL7(3)] <!(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[FIN(x$2: m1 => x$2: m2)] <FIN(x$2: m1 => x$2: m2 | (Hyp,(x: m1) |- !(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))) | (Hyp,(x: m1) |- forall(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))) | 9)>
+[NRM13] <forall(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[STOP_NORM] <forall2(x$2).not(x$2: m1 and not(x$2: m2)) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[NRM] <forall(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[FIN(forall2(x$2).not(x$2: m1 and not(x$2: m2)) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))))] <FIN(forall2(x$2).not(x$2: m1 and not(x$2: m2)) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))) | (Hyp,(x: m1) |- forall(x$2).(x$2: m1 => x$2: m2) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))) | (Hyp,(x: m1) |- forall2(x$2).not(x$2: m1 and not(x$2: m2)) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))) | 10)>
+[ALL9] <forall2(x$2).not(x$2: m1 and not(x$2: m2)) => (!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))>
+[STOP_1] <x$3: m3>
+[IMP4_1] <x$3: m2 => x$3: m3>
+[ALL7(3)] <!(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[FIN(x$3: m2 => x$3: m3)] <FIN(x$3: m2 => x$3: m3 | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)) |- !(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)) |- forall(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))) | 12)>
+[NRM13] <forall(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[STOP_NORM] <forall2(x$3).not(x$3: m2 and not(x$3: m3)) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[NRM] <forall(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[FIN(forall2(x$3).not(x$3: m2 and not(x$3: m3)) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))))] <FIN(forall2(x$3).not(x$3: m2 and not(x$3: m3)) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)) |- forall(x$3).(x$3: m2 => x$3: m3) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)) |- forall2(x$3).not(x$3: m2 and not(x$3: m3)) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))) | 13)>
+[ALL9] <forall2(x$3).not(x$3: m2 and not(x$3: m3)) => (!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))>
+[STOP_1] <x$4: m4>
+[IMP4_1] <x$4: m3 => x$4: m4>
+[ALL7(3)] <!(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[FIN(x$4: m3 => x$4: m4)] <FIN(x$4: m3 => x$4: m4 | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)) |- !(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)) |- forall(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))) | 15)>
+[NRM13] <forall(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[STOP_NORM] <forall2(x$4).not(x$4: m3 and not(x$4: m4)) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[NRM] <forall(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[FIN(forall2(x$4).not(x$4: m3 and not(x$4: m4)) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)))] <FIN(forall2(x$4).not(x$4: m3 and not(x$4: m4)) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)) |- forall(x$4).(x$4: m3 => x$4: m4) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)) |- forall2(x$4).not(x$4: m3 and not(x$4: m4)) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))) | 16)>
+[ALL9] <forall2(x$4).not(x$4: m3 and not(x$4: m4)) => (!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))>
+[STOP_1] <x$5: m5>
+[IMP4_1] <x$5: m4 => x$5: m5>
+[ALL7(3)] <!(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[FIN(x$5: m4 => x$5: m5)] <FIN(x$5: m4 => x$5: m5 | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)) |- !(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)) |- forall(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)) | 18)>
+[NRM13] <forall(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[STOP_NORM] <forall2(x$5).not(x$5: m4 and not(x$5: m5)) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[NRM] <forall(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[FIN(forall2(x$5).not(x$5: m4 and not(x$5: m5)) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6))] <FIN(forall2(x$5).not(x$5: m4 and not(x$5: m5)) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)) |- forall(x$5).(x$5: m4 => x$5: m5) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)) |- forall2(x$5).not(x$5: m4 and not(x$5: m5)) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)) | 19)>
+[ALL9] <forall2(x$5).not(x$5: m4 and not(x$5: m5)) => (!(x$6).(x$6: m5 => x$6: m6) => x: m6)>
+[STOP_1] <x$6: m6>
+[IMP4_1] <x$6: m5 => x$6: m6>
+[ALL7(3)] <!(x$6).(x$6: m5 => x$6: m6) => x: m6>
+[FIN(x$6: m5 => x$6: m6)] <FIN(x$6: m5 => x$6: m6 | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)),!(x$5).not(x$5: m4 and not(x$5: m5)) |- !(x$6).(x$6: m5 => x$6: m6) => x: m6) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)),!(x$5).not(x$5: m4 and not(x$5: m5)) |- forall(x$6).(x$6: m5 => x$6: m6) => x: m6) | 21)>
+[NRM13] <forall(x$6).(x$6: m5 => x$6: m6) => x: m6>
+[STOP_NORM] <forall2(x$6).not(x$6: m5 and not(x$6: m6)) => x: m6>
+[NRM] <forall(x$6).(x$6: m5 => x$6: m6) => x: m6>
+[FIN(forall2(x$6).not(x$6: m5 and not(x$6: m6)) => x: m6)] <FIN(forall2(x$6).not(x$6: m5 and not(x$6: m6)) => x: m6 | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)),!(x$5).not(x$5: m4 and not(x$5: m5)) |- forall(x$6).(x$6: m5 => x$6: m6) => x: m6) | (Hyp,(x: m1),!(x$2).not(x$2: m1 and not(x$2: m2)),!(x$3).not(x$3: m2 and not(x$3: m3)),!(x$4).not(x$4: m3 and not(x$4: m4)),!(x$5).not(x$5: m4 and not(x$5: m5)) |- forall2(x$6).not(x$6: m5 and not(x$6: m6)) => x: m6) | 22)>
+[ALL9] <forall2(x$6).not(x$6: m5 and not(x$6: m6)) => x: m6>
+[STOP] <x: m6>
+[IMP4] <not(x: m6) => FAUX>
+[INS] <FAUX>
+[FIN_INS(not(x: m5))] <__INSTANCIATION(not(x: m5)) => (__INSTANCIATION(x: m2) => FAUX)>
+[IMP4] <not(x: m5) => (__INSTANCIATION(x: m2) => FAUX)>
+[FIN_INS(x: m2)] <__INSTANCIATION(x: m2) => FAUX>
+[IMP4] <x: m2 => FAUX>
+[INS] <FAUX>
+[FIN_INS(not(x: m4))] <__INSTANCIATION(not(x: m4)) => (__INSTANCIATION(x: m3) => FAUX)>
+[IMP4] <not(x: m4) => (__INSTANCIATION(x: m3) => FAUX)>
+[FIN_INS(x: m3)] <__INSTANCIATION(x: m3) => FAUX>
+[IMP4] <x: m3 => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

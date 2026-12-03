@@ -1,0 +1,6 @@
+[ALL8(1)] <!(x,y).(!(x$2).(x$2 = x or x$2 = y => x$2 = x or x$2 = y) and !(x$3).(x$3 = x or x$3 = y => x$3 = x or x$3 = y))>
+[AND4] <!(x$2).(x$2 = x or x$2 = y => x$2 = x or x$2 = y) and !(x$3).(x$3 = x or x$3 = y => x$3 = x or x$3 = y)>
+[ALL8(1)] <!(x$3).(x$3 = x or x$3 = y => x$3 = x or x$3 = y)>
+[AXM7] <x$3 = x or x$3 = y => x$3 = x or x$3 = y>
+[ALL8(1)] <!(x$2).(x$2 = x or x$2 = y => x$2 = x or x$2 = y)>
+[AXM7] <x$2 = x or x$2 = y => x$2 = x or x$2 = y>

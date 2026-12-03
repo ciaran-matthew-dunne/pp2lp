@@ -26,7 +26,7 @@ formula ─▶ .but ─▶ PP ─▶ .trace ─▶ REPLAY ─▶ .replay ─▶ 
 |------------------------------|--------------------------------------------------------------------------|
 | translate and check proofs   | Linux or macOS · Python ≥ 3.9 · [opam](https://opam.ocaml.org) ≥ 2.1 · GMP headers |
 | … installed through opam     | OCaml ≥ 4.14 · dune ≥ 3.20 · menhir · zarith · **lambdapi 4.0.0** · **lambdapi-stdlib 2.0.0** |
-| regenerate traces/replays    | Atelier B 24.04.2 Community Edition (see [Atelier B](#atelier-b))         |
+| regenerate traces/replays    | Atelier B 24.04.2 Community Edition — optional (see [Atelier B](#atelier-b)) |
 | build the paper              | TeX Live with LuaLaTeX, biber, latexmk (see [Paper](#paper))              |
 
 Tested with OCaml 5.5.2 and 4.14.2, dune 3.24–3.25, lambdapi 4.0.0 and
@@ -96,20 +96,29 @@ The check budget is 20 CPU-seconds per benchmark (`PP2LP_CHECK_TIMEOUT`, or
 
 ### Suites
 
-| suite        | contents                                         | in the repository        | to run it you need |
-|--------------|--------------------------------------------------|--------------------------|--------------------|
-| `og`         | 30 hand-picked replays                           | `.trace` + `.replay`     | nothing more       |
-| `prv`        | proof-rule validation goals                      | `.but` (PP input)        | `gen` first        |
-| `claude`     | ~2300 synthetic goals (`lp/bench/claude/goals.txt`) | `.but`                | `gen` first        |
-| `apero-mini` | industrial proof obligations from CLEARSY's dataset | nothing (regenerable) | dataset + `gen`    |
+| suite        | contents                                            | in the repository                  | to run it you need |
+|--------------|-----------------------------------------------------|------------------------------------|--------------------|
+| `og`         | 30 hand-picked replays                              | `.trace` + `.replay`               | nothing more       |
+| `prv`        | proof-rule validation goals                         | `.but` (PP input) + `.trace` + `.replay` | nothing more |
+| `claude`     | ~2300 synthetic goals (`lp/bench/claude/goals.txt`) | `.but` + `.trace` + `.replay`      | nothing more       |
+| `apero-mini` | industrial proof obligations from CLEARSY's dataset | nothing (regenerable)              | dataset + `gen`    |
 
-Only `og` ships its replays. For the others the repository holds PP's input
-(`.but`), and the traces and replays are produced by Atelier B:
+`og`, `prv` and `claude` ship PP's traces and the replays expanded from them,
+so translating and checking them needs no Atelier B. The files were produced by
+Atelier B 24.04.2 Community Edition and the vendored `REPLAY.kin`; generation
+is deterministic, so with Atelier B installed they can be reproduced from the
+`.but` inputs and compared:
 
 ```sh
-./pp2lp gen prv --only traces,replays       # ~ 1 min
-./pp2lp gen claude --only traces,replays    # ~ 15 min
+./pp2lp gen prv --only traces,replays --force      # ~ 1 min
+./pp2lp gen claude --only traces,replays --force   # ~ 15 min
+git status lp/bench                                # no change expected
 ```
+
+Not every goal has a replay: PP proves 100 of the 123 `prv` goals, and REPLAY
+yields a complete replay for 70 of those (the rest are truncated upstream and
+dropped by `gen`). On the current toolchain `og` and `prv` check in full, and
+`claude` checks 2313 of 2324, with 11 known failures (`./pp2lp triage claude`).
 
 `apero` is generated from the CLEARSY proof-obligation dataset
 ([doi:10.5281/zenodo.7050797](https://doi.org/10.5281/zenodo.7050797)),
@@ -117,7 +126,10 @@ unpacked at `vendor/apero/pog`: `./pp2lp gen apero`, then `./pp2lp gen apero-min
 
 ## Atelier B
 
-Needed only for `pp2lp gen`. Install the free
+Needed only for `pp2lp gen`, that is, to regenerate traces and replays or to
+build the `apero` suites. It does not run everywhere (it failed on an
+Apple-silicon Mac we tried), which is why `og`, `prv` and `claude` ship their
+replays. Install the free
 [Atelier B 24.04.2 Community Edition](https://www.atelierb.eu/en/atelier-b-support-maintenance/download-atelier-b/).
 `pp2lp` uses two things from it — `bin/krt` and `bin/PP.kin` — and looks for
 them, in order, in `$ATELIERB_HOME/bin`, next to a `krt` on `PATH`, in

@@ -1,0 +1,5 @@
+[IMP3] <p => p => q => q>
+[AXM7] <q => q>
+[IMP1] <not(p => p) => q>
+[IMP4] <p => (not(p) => q)>
+[AXM2] <not(p) => q>

@@ -1,0 +1,25 @@
+[ALL8(1)] <!(x,y).(-2+x<=0 and 2-x<=0 and (-3+y<=0 and 3-y<=0) => -5+x+y<=0 and 5-x-y<=0)>
+[AND3] < -2+x<=0 and 2-x<=0 and (-3+y<=0 and 3-y<=0) => -5+x+y<=0 and 5-x-y<=0>
+[AND3] < -2+x<=0 and 2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[IMP4] < -2+x<=0 => (2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0))>
+[AR9(2-x)] <2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[AR7] <2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[IMP4] <x = 2 => (2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0))>
+[AR12] <2-x<=0 => (-3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[AND3] < -3+y<=0 and 3-y<=0 => -5+x+y<=0 and 5-x-y<=0>
+[IMP4] < -3+y<=0 => (3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[AR9(3-y)] <3-y<=0 => -5+x+y<=0 and 5-x-y<=0>
+[AR7] <3-y<=0 => -5+x+y<=0 and 5-x-y<=0>
+[IMP4] <y = 3 => (3-y<=0 => -5+x+y<=0 and 5-x-y<=0)>
+[AR12] <3-y<=0 => -5+x+y<=0 and 5-x-y<=0>
+[AND4] < -5+x+y<=0 and 5-x-y<=0>
+[STOP] <5-x-y<=0>
+[AR3(5-x-y | -4+x+y)] <not(5-x-y<=0) => FAUX>
+[IMP4] < -4+x+y<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] < -1+x<=0 => FAUX>
+[STOP] < -5+x+y<=0>
+[AR3(-5+x+y | 6-x-y)] <not(-5+x+y<=0) => FAUX>
+[IMP4] <6-x-y<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] <3-x<=0 => FAUX>

@@ -1,0 +1,42 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x: s and not(x: t)) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s and not(x: t)) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [EVR4] &
+ [AND4] &
+ [AXM3] &
+ [AND4] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => a: t and f(a) = f(a) and a-c<=0)] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [OPR2(2)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and not(x: t)) => (a: s => (f(a) = b => (a-c<=0 => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a: t and f(a) = b and a-c<=0)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x: s => x: t)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c).(!x.(x: s => x: t) and a: s and f(a) = b and a-c<=0 and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => a: t and f(a) = b and a-c<=0))

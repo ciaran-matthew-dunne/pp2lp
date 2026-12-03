@@ -1,0 +1,3 @@
+[ALL8(1)] <!(a,b).(a = a or a = b)>
+[OR4] <a = a or a = b>
+[EVR1] <not(a = a) => a = b>

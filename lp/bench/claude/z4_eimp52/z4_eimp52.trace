@@ -1,0 +1,6 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(y,x,a).(y = x and a: s => (x = y => a: s)))

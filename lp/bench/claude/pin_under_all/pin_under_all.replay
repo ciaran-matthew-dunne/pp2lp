@@ -1,0 +1,14 @@
+[ALL8(1)] <!z.(z: s => #x.(x = z))>
+[IMP4] <z: s => #x.(x = z)>
+[STOP_1] <not(x = z)>
+[XST8(3)] <#x.(x = z)>
+[FIN(not(x = z))] <FIN(not(x = z) | (Hyp,(z: s) |- #x.(x = z)) | (Hyp,(z: s) |- !x.not(x = z) => FAUX) | 4)>
+[STOP_1] <not(x = z)>
+[ALL7(3)] <!x.not(x = z) => FAUX>
+[FIN(not(x = z))] <FIN(not(x = z) | (Hyp,(z: s) |- !x.not(x = z) => FAUX) | (Hyp,(z: s) |- forall(x).not(x = z) => FAUX) | 5)>
+[NRM14] <forall(x).not(x = z) => FAUX>
+[NRM22(1)] <forall2(x).not(VRAI and x = z) => FAUX>
+[STOP_NORM] <not(VRAI) => FAUX>
+[NRM] <forall(x).not(x = z) => FAUX>
+[FIN(not(VRAI) => FAUX)] <FIN(not(VRAI) => FAUX | (Hyp,(z: s) |- forall(x).not(x = z) => FAUX) | (Hyp,(z: s) |- not(VRAI) => FAUX) | 6)>
+[VR1] <not(VRAI) => FAUX>

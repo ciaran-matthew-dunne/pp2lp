@@ -1,0 +1,13 @@
+[IMP4] < -1<=0 => #x.#y.(x-y<=0)>
+[XST4] <#x.#y.(x-y<=0)>
+[STOP_1] <not(x-y<=0)>
+[XST8(3)] <#(x,y).(x-y<=0)>
+[FIN(not(x-y<=0))] <FIN(not(x-y<=0) | (Hyp, -1<=0 |- #(x,y).(x-y<=0)) | (Hyp, -1<=0 |- !(x,y).not(x-y<=0) => FAUX) | 4)>
+[STOP_1] <not(x-y<=0)>
+[ALL7(3)] <!(x,y).not(x-y<=0) => FAUX>
+[FIN(not(x-y<=0))] <FIN(not(x-y<=0) | (Hyp, -1<=0 |- !(x,y).not(x-y<=0) => FAUX) | (Hyp, -1<=0 |- forall(x,y).not(x-y<=0) => FAUX) | 5)>
+[NRM14] <forall(x,y).not(x-y<=0) => FAUX>
+[NRM19] <forall2(x,y).not(VRAI and x-y<=0) => FAUX>
+[NRM] <forall(x,y).not(x-y<=0) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp, -1<=0 |- forall(x,y).not(x-y<=0) => FAUX) | (Hyp, -1<=0 |- VRAI) | 6)>
+[VR4] <VRAI>

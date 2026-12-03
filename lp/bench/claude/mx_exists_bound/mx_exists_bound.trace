@@ -1,0 +1,49 @@
+﻿ [AXM2] &
+ [FIN_INS(not(1+x$0<=0))] &
+ [IMP4] &
+ [AR3(-x$0 | 1+x$0)] &
+ [FIN_INS(not(-x$0<=0))] &
+ [INST_FINAL(!x.not(x: s and -3+x<=0 and -x<=0) | x$0 | not(-x$0<=0))] &
+ [INST_FINAL(!y.not(y: s and 1+y<=0) | x$0 | not(1+x$0<=0))] &
+ [INSTANCIATION(!y.not(y: s and 1+y<=0) | x$0 | not(1+x$0<=0))] &
+ [INSTANCIATION(!x.not(x: s and -3+x<=0 and -x<=0) | x$0 | not(-x$0<=0))] &
+ [INS] &
+ [EGALITE] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and -3+x<=0 and -x<=0) => FAUX)] &
+ [STOP_NORM] &
+ [NRM12] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x: s => (-3+x<=0 => not(-x<=0)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR9_1(-3+x)] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(x: s => (-3+x<=0 => not(-x<=0)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR9_1(-3+x)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [AND2_1] &
+ [XST8(3)] &
+ [ALL9] &
+ [FIN(forall2(y).not(y: s and 1+y<=0) => #x.(x: s and -3+x<=0 and -x<=0))] &
+ [STOP_NORM] &
+ [AR3_F(-y | 1+y)] &
+ [NRM13] &
+ [NRM] &
+ [FIN(y: s => -y<=0)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [IMP4] &
+ [AR9(-3+x$0)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [AND3] &
+  (#(x$0).(x$0: s and -3+x$0<=0) and !y.(y: s => -y<=0) => #x.(x: s and -3+x<=0 and -x<=0))

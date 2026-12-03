@@ -1,0 +1,16 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x,b: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(x,b: r))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+  (!b.(#(x$2).(x$2,b: r) => #x.(x,b: r)))

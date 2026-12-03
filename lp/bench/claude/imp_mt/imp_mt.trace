@@ -1,0 +1,7 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [AXM2] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+  ((a => b) and not(b) => not(a))

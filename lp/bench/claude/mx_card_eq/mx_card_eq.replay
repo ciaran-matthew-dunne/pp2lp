@@ -1,0 +1,19 @@
+[ALL8(1)] <!m.(card(s)-card(t)<=0 and -card(s)+card(t)<=0 and (card(t)-m<=0 and -card(t)+m<=0) => card(s)-m<=0 and -card(s)+m<=0)>
+[AND3] <card(s)-card(t)<=0 and -card(s)+card(t)<=0 and (card(t)-m<=0 and -card(t)+m<=0) => card(s)-m<=0 and -card(s)+m<=0>
+[AND3] <card(s)-card(t)<=0 and -card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[IMP4] <card(s)-card(t)<=0 => (-card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0))>
+[AR9(-card(s)+card(t))] < -card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[AR8] < -card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[IMP4] <card(t) = card(s) => (-card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0))>
+[AR12] < -card(s)+card(t)<=0 => (card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[AND3] <card(t)-m<=0 and -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0>
+[IMP4] <card(t)-m<=0 => (-card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[AR9(-card(t)+m)] < -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0>
+[AR8] < -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0>
+[IMP4] <m = card(t) => (-card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0)>
+[AR12] < -card(t)+m<=0 => card(s)-m<=0 and -card(s)+m<=0>
+[AND4] <card(s)-m<=0 and -card(s)+m<=0>
+[STOP] < -card(s)+m<=0>
+[ECTR3] <not(-card(s)+m<=0) => FAUX>
+[STOP] <card(s)-m<=0>
+[ECTR3] <not(card(s)-m<=0) => FAUX>

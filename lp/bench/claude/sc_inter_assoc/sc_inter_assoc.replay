@@ -1,0 +1,13 @@
+[ALL8(1)] <!x.(x: s1 and x: s2 and x: s3 => x: s1 and (x: s2 and x: s3))>
+[AND3] <x: s1 and x: s2 and x: s3 => x: s1 and (x: s2 and x: s3)>
+[AND3] <x: s1 and x: s2 => (x: s3 => x: s1 and (x: s2 and x: s3))>
+[IMP4] <x: s1 => (x: s2 => (x: s3 => x: s1 and (x: s2 and x: s3)))>
+[AR10(x: s2)] <x: s2 => (x: s3 => x: s1 and (x: s2 and x: s3))>
+[IMP4] <x: s2 => (x: s3 => x: s1 and (x: s2 and x: s3))>
+[AR10(x: s3)] <x: s3 => x: s1 and (x: s2 and x: s3)>
+[IMP4] <x: s3 => x: s1 and (x: s2 and x: s3)>
+[AND4] <x: s1 and (x: s2 and x: s3)>
+[AND4] <x: s2 and x: s3>
+[AXM3] <x: s3>
+[AXM3] <x: s2>
+[AXM3] <x: s1>

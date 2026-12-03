@@ -1,0 +1,20 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM15] &
+ [NRM] &
+ [FIN(x: s)] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [ALL6] &
+ [IMP4] &
+ [ALL8(3)] &
+ [XST7(2)] &
+ [NOT1] &
+ [FX3] &
+ [IMP3] &
+ [IMP4] &
+ [ALL8(1)] &
+ [ALL5(2)] &
+ [AND3] &
+  (not(!(x$1).(x$1: s)) and (not(#(x$0).not(x$0: s)) => FAUX) => not(!x.(x: s)))

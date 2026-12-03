@@ -1,0 +1,68 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and not(f(x$0) = g(x$0))) | x | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and not(f(x$0) = g(x$0))) | x | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [VR1] &
+ [FIN(not(VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM23(1)] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(f(x) = y))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [AND4] &
+ [FIN((not(g(x) = f(x)) => FAUX) and (!y.not(f(x) = y) => FAUX))] &
+ [STOP_NORM] &
+ [NRM3] &
+ [NRM] &
+ [FIN(f(x) = y => not(g(x) = f(x)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [FIN(f(x) = y => not(g(x) = f(x)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [OPR2_1(2)] &
+ [AND2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$8,x$9).not(x$8,x$9: g and not(x$8,g(x$8): g)) => !x.(x: s => #y.(f(x) = y and g(x) = y)))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$9).(x$8,x$9: g => x$8,g(x$8): g))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => (!(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => !x.(x: s => #y.(f(x) = y and g(x) = y))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [AND3] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(x$0: s and not(f(x$0) = g(x$0))) => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g) => !x.(x: s => #y.(f(x) = y and g(x) = y))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0: s => f(x$0) = g(x$0))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+  (!(x$0).(x$0: s => f(x$0) = g(x$0)) and (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) and !(x$8).(#(x$9).(x$8,x$9: g) => x$8,g(x$8): g)) => !x.(x: s => #y.(f(x) = y and g(x) = y)))

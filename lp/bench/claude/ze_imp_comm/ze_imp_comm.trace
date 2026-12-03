@@ -1,0 +1,8 @@
+﻿ [EAXM1] &
+ [IMP4] &
+ [AXM4] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,a).((x = y => a: s) and y = x => a: s))

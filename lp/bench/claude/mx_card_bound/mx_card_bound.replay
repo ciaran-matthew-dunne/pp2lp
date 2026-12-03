@@ -1,0 +1,12 @@
+[ALL8(1)] <!n.(card(s)-n<=0 and -card(s)+n<=0 and -3+n<=0 => -3+card(s)<=0)>
+[AND3] <card(s)-n<=0 and -card(s)+n<=0 and -3+n<=0 => -3+card(s)<=0>
+[AND3] <card(s)-n<=0 and -card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0)>
+[IMP4] <card(s)-n<=0 => (-card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0))>
+[AR9(-card(s)+n)] < -card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0)>
+[AR8] < -card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0)>
+[IMP4] <n = card(s) => (-card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0))>
+[AR12] < -card(s)+n<=0 => (-3+n<=0 => -3+card(s)<=0)>
+[AR9(-3+n)] < -3+n<=0 => -3+card(s)<=0>
+[IMP4] < -3+n<=0 => -3+card(s)<=0>
+[STOP] < -3+card(s)<=0>
+[ECTR4] <not(-3+card(s)<=0) => FAUX>

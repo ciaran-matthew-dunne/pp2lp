@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(FAUX => not(x = x))>
+[FX3] <FAUX => not(x = x)>

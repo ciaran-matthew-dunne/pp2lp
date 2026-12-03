@@ -1,0 +1,19 @@
+[ALL8(1)] <!(a,b,c,d).(a-b<=0 and c-d<=0 and b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0))>
+[AND3] <a-b<=0 and c-d<=0 and b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)>
+[AND3] <a-b<=0 and c-d<=0 => (b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0))>
+[IMP4] <a-b<=0 => (c-d<=0 => (b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)))>
+[AR9(c-d)] <c-d<=0 => (b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0))>
+[IMP4] <c-d<=0 => (b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0))>
+[AR9(b-c)] <b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)>
+[IMP4] <b-c<=0 => !(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)>
+[ALL8(3)] <!(x$2).(a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)>
+[AND3] <a-x$2<=0 and -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0>
+[IMP4] <a-x$2<=0 => (-b+x$2<=0 => a-x$2<=0 and -d+x$2<=0)>
+[AR9(-b+x$2)] < -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0>
+[IMP4] < -b+x$2<=0 => a-x$2<=0 and -d+x$2<=0>
+[AND4] <a-x$2<=0 and -d+x$2<=0>
+[STOP] < -d+x$2<=0>
+[AR3(-d+x$2 | 1+d-x$2)] <not(-d+x$2<=0) => FAUX>
+[IMP4] <1+d-x$2<=0 => FAUX>
+[ARITH] <FAUX>
+[AXM3] <a-x$2<=0>

@@ -1,0 +1,22 @@
+﻿ [AXM2] &
+ [OR4] &
+ [IMP5(1)] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [IMP4] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [IMP4] &
+ [OR3] &
+ [AND3] &
+  (a or b and (a or c) => a or (b and c))

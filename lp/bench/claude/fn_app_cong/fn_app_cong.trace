@@ -1,0 +1,21 @@
+﻿ [EVR4] &
+ [ALL9] &
+ [FIN(forall2(x$5,x$6).not(x$5,x$6: f and not(x$5,f(x$5): f)) => f(y) = f(y))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$6).(x$5,x$6: f => x$5,f(x$5): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x = y and #(x$2).(x,x$2: f) and !(x$5).(#(x$6).(x$5,x$6: f) => x$5,f(x$5): f) => f(x) = f(y)))

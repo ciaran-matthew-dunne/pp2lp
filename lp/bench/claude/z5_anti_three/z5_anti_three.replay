@@ -1,0 +1,18 @@
+[ALL8(1)] <!(x,y,z).(x-y<=0 => -x+y<=0 => x-y<=0 and -x+y<=0 or z = z)>
+[IMP3] <x-y<=0 => -x+y<=0 => x-y<=0 and -x+y<=0 or z = z>
+[IMP4] < -x+y<=0 => x-y<=0 and -x+y<=0 or z = z>
+[OR4] <x-y<=0 and -x+y<=0 or z = z>
+[AND1] <not(x-y<=0 and -x+y<=0) => z = z>
+[AXM2] <not(-x+y<=0) => z = z>
+[AR3(x-y | 1-x+y)] <not(x-y<=0) => z = z>
+[IMP4] <1-x+y<=0 => z = z>
+[EVR4] <z = z>
+[AR3(x-y | 1-x+y)] <not(x-y<=0) => x-y<=0 and -x+y<=0 or z = z>
+[IMP4] <1-x+y<=0 => x-y<=0 and -x+y<=0 or z = z>
+[OR4] <x-y<=0 and -x+y<=0 or z = z>
+[AND1] <not(x-y<=0 and -x+y<=0) => z = z>
+[AR3(-x+y | 1+x-y)] <not(-x+y<=0) => z = z>
+[AR4] <1+x-y<=0 => z = z>
+[AR3(x-y | 1-x+y)] <not(x-y<=0) => z = z>
+[IMP5(1)] <1-x+y<=0 => z = z>
+[EVR4] <z = z>

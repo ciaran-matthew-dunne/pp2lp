@@ -1,0 +1,30 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(10-a | -9+a)] &
+ [FIN_INS(not(10-a<=0))] &
+ [INST_FINAL(!x.not(x: s and 10-x<=0) | a | not(10-a<=0))] &
+ [INSTANCIATION(!x.not(x: s and 10-x<=0) | a | not(10-a<=0))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-y+a | 1+y-a)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(9-y)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and 10-x<=0) => (a: s => (9-y<=0 => -y+a<=0)))] &
+ [STOP_NORM] &
+ [AR3_F(-9+x | 10-x)] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x: s => -9+x<=0)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,y).(!x.(x: s => -9+x<=0) and a: s and 9-y<=0 => -y+a<=0))

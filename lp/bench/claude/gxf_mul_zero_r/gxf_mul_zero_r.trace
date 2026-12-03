@@ -1,0 +1,18 @@
+﻿ [AR11] &
+ [STOP] &
+ [AR11] &
+ [STOP] &
+ [AND4] &
+ [IMP4] &
+ [AR3(x | 1-x)] &
+ [AR11] &
+ [STOP] &
+ [AR11] &
+ [STOP] &
+ [AND4] &
+ [IMP4] &
+ [AR3(-x | 1+x)] &
+ [AND1] &
+ [OR4] &
+ [ALL8(1)] &
+  (!x.(x<=0 and -x<=0 or (0<=0 and 0<=0)))

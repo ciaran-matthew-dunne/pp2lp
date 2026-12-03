@@ -1,0 +1,24 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(y: s))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(y: s))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [AR10(x: s)] &
+ [IMP4] &
+ [AR10(x = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+ [XST7(2)] &
+  (#x.(x<=0 and -x<=0 and x: s) => #y.(y: s))

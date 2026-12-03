@@ -1,0 +1,38 @@
+[EQV4] <(a or (b and c)) <=> (a or b and (a or c))>
+[OR3] <a or (b and c) => a or b and (a or c)>
+[AND3] <b and c => a or b and (a or c)>
+[IMP4] <b => (c => a or b and (a or c))>
+[AR10(c)] <c => a or b and (a or c)>
+[IMP4] <c => a or b and (a or c)>
+[AND4] <a or b and (a or c)>
+[OR4] <a or c>
+[AXM4] <not(a) => c>
+[OR4] <a or b>
+[AXM4] <not(a) => b>
+[IMP4] <a => a or b and (a or c)>
+[AND4] <a or b and (a or c)>
+[OR4] <a or c>
+[AXM2] <not(a) => c>
+[OR4] <a or b>
+[AXM2] <not(a) => b>
+[AND3] <a or b and (a or c) => a or (b and c)>
+[OR3] <a or b => (a or c => a or (b and c))>
+[IMP4] <b => (a or c => a or (b and c))>
+[OR3] <a or c => a or (b and c)>
+[IMP4] <c => a or (b and c)>
+[OR4] <a or (b and c)>
+[IMP4] <not(a) => b and c>
+[AND4] <b and c>
+[AXM3] <c>
+[AXM3] <b>
+[IMP4] <a => a or (b and c)>
+[OR4] <a or (b and c)>
+[AXM2] <not(a) => b and c>
+[IMP4] <a => (a or c => a or (b and c))>
+[OR3] <a or c => a or (b and c)>
+[IMP4] <c => a or (b and c)>
+[OR4] <a or (b and c)>
+[AXM2] <not(a) => b and c>
+[IMP5(1)] <a => a or (b and c)>
+[OR4] <a or (b and c)>
+[AXM2] <not(a) => b and c>

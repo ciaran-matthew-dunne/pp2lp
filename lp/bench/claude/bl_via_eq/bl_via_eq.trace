@@ -1,0 +1,16 @@
+﻿ [EVR1] &
+ [IMP4] &
+ [EVR4] &
+ [EVR3] &
+ [OPR1(1)] &
+ [EQV3] &
+ [EVR4] &
+ [EVR3] &
+ [EVR4] &
+ [EVR3] &
+ [EQV4] &
+ [OPR1(1)] &
+ [EQV4] &
+ [OPR1(1)] &
+ [ALL8(1)] &
+  (!(x,y,z).(x = y => y = z <=> (x = z <=> (TRUE = TRUE))))

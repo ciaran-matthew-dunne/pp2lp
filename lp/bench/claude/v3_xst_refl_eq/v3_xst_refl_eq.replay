@@ -1,0 +1,16 @@
+[STOP_1] <not(0<=0)>
+[AR1_1] <0<=0 => not(0<=0)>
+[AR1_1] <0<=0 => (0<=0 => not(0<=0))>
+[AND3_1] <0<=0 and 0<=0 => not(0<=0)>
+[AND2_1] <not(0<=0 and 0<=0 and 0<=0)>
+[XST8(1)] <#x.(0<=0 and 0<=0 and 0<=0)>
+[FIN(not(0<=0))] <FIN(not(0<=0) | (Hyp |- #x.(0<=0 and 0<=0 and 0<=0)) | (Hyp |- !x.not(0<=0) => FAUX) | 2)>
+[STOP_1] <not(0<=0)>
+[ALL7(1)] <!x.not(0<=0) => FAUX>
+[FIN(not(0<=0))] <FIN(not(0<=0) | (Hyp |- !x.not(0<=0) => FAUX) | (Hyp |- forall(x).not(0<=0) => FAUX) | 3)>
+[NRM1] <forall(x).not(0<=0) => FAUX>
+[AR3_F(0 | 1)] <not(0<=0) => FAUX>
+[STOP_NORM] <1<=0 => FAUX>
+[NRM] <forall(x).not(0<=0) => FAUX>
+[FIN(1<=0 => FAUX)] <FIN(1<=0 => FAUX | (Hyp |- forall(x).not(0<=0) => FAUX) | (Hyp |- 1<=0 => FAUX) | 4)>
+[AR2] <1<=0 => FAUX>

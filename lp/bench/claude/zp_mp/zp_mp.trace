@@ -1,0 +1,6 @@
+﻿ [AXM2] &
+ [AXM7] &
+ [IMP3] &
+ [IMP4] &
+ [AND3] &
+  (a and (a => b) => b)

@@ -1,0 +1,64 @@
+﻿ [AXM9] &
+ [VR3] &
+ [AND3] &
+ [NOT1] &
+ [ALL8(3)] &
+ [ALL5(2)] &
+ [AXM7] &
+ [IMP3] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(a,x$3: r))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [AND4] &
+ [FIN((!(x$4).not(VRAI and a,x$4: s) => FAUX => FAUX) and (!(x$3).not(a,x$3: r) => FAUX))] &
+ [STOP_NORM] &
+ [NRM3] &
+ [NRM] &
+ [ALL9] &
+ [FIN(forall2(x$3).not(VRAI and a,x$3: s) => (forall(x$3).(a,x$3: r => (!(x$4).not(VRAI and a,x$4: s) => FAUX)) => FAUX))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM7] &
+ [NRM] &
+ [FIN(not(a,x$3: s) and (a,x$3: r => (!(x$4).not(VRAI and a,x$4: s) => FAUX)))] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$4).not(VRAI and a,x$4: s) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [VR3_1] &
+ [AND2_1] &
+ [ALL7_1(3)] &
+ [IMP4_1] &
+ [STOP_1] &
+ [AND4_1] &
+ [ALL7(3)] &
+ [FIN((a,x$3: r => (!(x$4).not(VRAI and a,x$4: s) => FAUX)) and not(a,x$3: s))] &
+ [STOP_1] &
+ [STOP_1] &
+ [ALL9_1] &
+ [FIN(forall2(x$4).not(VRAI and a,x$4: s) => FAUX)] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [STOP_1] &
+ [ALL7_1(3)] &
+ [STOP_1] &
+ [XST8_1(3)] &
+ [NOT2_1] &
+ [IMP4_1] &
+ [AND2_1] &
+ [OR2_1] &
+ [XST8(3)] &
+ [IMP4] &
+ [ALL8(1)] &
+ [XST7(2)] &
+ [ALL8(1)] &
+  (!a.(#(x$2).(a,x$2: r) => #(x$3).(a,x$3: s or (a,x$3: r and not(#(x$4).(a,x$4: s))))))

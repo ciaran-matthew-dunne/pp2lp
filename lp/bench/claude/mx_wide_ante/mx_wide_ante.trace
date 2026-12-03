@@ -1,0 +1,35 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x: s1 and x: s2 and x: s3 and not(x: s4)) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s1 and x: s2 and x: s3 and not(x: s4)) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [AR10(a: s3)] &
+ [IMP4] &
+ [AR10(a: s2)] &
+ [IMP4] &
+ [AR10(a: s1)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s1 and x: s2 and x: s3 and not(x: s4)) => (a: s1 => (a: s2 => (a: s3 => a: s4))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM5] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x: s1 => (x: s2 => (x: s3 => x: s4)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x: s3)] &
+ [IMP4_1] &
+ [AR10_1(x: s2)] &
+ [IMP4_1] &
+ [AND3_1] &
+ [AND3_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!x.(x: s1 and x: s2 and x: s3 => x: s4) and a: s1 and a: s2 and a: s3 => a: s4))

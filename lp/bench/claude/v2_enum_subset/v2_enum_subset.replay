@@ -1,0 +1,11 @@
+[ALL8(1)] <!(x,a,b,c).(x = a or x = b => x = a or x = b or x = c)>
+[OR3] <x = a or x = b => x = a or x = b or x = c>
+[OPR1(1)] <x = b => x = a or x = b or x = c>
+[OR4] <b = a or b = b or b = c>
+[OR1] <not(b = a or b = b) => b = c>
+[IMP4] <not(b = a) => (not(b = b) => b = c)>
+[EVR1] <not(b = b) => b = c>
+[OPR1(1)] <x = a => x = a or x = b or x = c>
+[OR4] <a = a or a = b or a = c>
+[OR1] <not(a = a or a = b) => a = c>
+[EVR1] <not(a = a) => (not(a = b) => a = c)>

@@ -1,0 +1,8 @@
+[ALL8(1)] <!x.(x = TRUE or x = FALSE and not(FALSE = x) => x = TRUE)>
+[AND3] <x = TRUE or x = FALSE and not(FALSE = x) => x = TRUE>
+[OR3] <x = TRUE or x = FALSE => (not(FALSE = x) => x = TRUE)>
+[OPR1(1)] <x = FALSE => (not(FALSE = x) => x = TRUE)>
+[EVR1] <not(FALSE = FALSE) => FALSE = TRUE>
+[OPR1(1)] <x = TRUE => (not(FALSE = x) => x = TRUE)>
+[BOOL42] <not(FALSE = TRUE) => TRUE = TRUE>
+[AXM7] <TRUE = TRUE => TRUE = TRUE>

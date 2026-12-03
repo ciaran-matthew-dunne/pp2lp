@@ -1,0 +1,8 @@
+[ALL8(1)] <!x.(x: s1 => x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6)>
+[IMP4] <x: s1 => x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6>
+[OR4] <x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5) => x: s6>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4) => (not(x: s5) => x: s6)>
+[OR1] <not(x: s1 or x: s2 or x: s3) => (not(x: s4) => (not(x: s5) => x: s6))>
+[OR1] <not(x: s1 or x: s2) => (not(x: s3) => (not(x: s4) => (not(x: s5) => x: s6)))>
+[AXM2] <not(x: s1) => (not(x: s2) => (not(x: s3) => (not(x: s4) => (not(x: s5) => x: s6))))>

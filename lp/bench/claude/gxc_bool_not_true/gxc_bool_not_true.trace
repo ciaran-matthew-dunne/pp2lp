@@ -1,0 +1,10 @@
+﻿ [EVR1] &
+ [OPR1(1)] &
+ [EVR4] &
+ [EVR3] &
+ [BOOL42] &
+ [OPR1(1)] &
+ [OR3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!x.(x = TRUE or x = FALSE and not(x = TRUE) => x = FALSE))

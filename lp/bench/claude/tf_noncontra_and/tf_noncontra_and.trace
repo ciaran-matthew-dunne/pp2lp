@@ -1,0 +1,8 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [NOT2] &
+ [IMP4] &
+ [AND2] &
+ [AND4] &
+ [IMP4] &
+  (q => q and not(p and not(p)))

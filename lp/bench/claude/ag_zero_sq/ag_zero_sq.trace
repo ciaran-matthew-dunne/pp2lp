@@ -1,0 +1,19 @@
+﻿ [AR4] &
+ [FIN_EGALITE] &
+ [NEWHYP(y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(y | 1-y)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(-x+y)] &
+ [IMP4] &
+ [AR10(x = 0)] &
+ [AR12] &
+ [AR5] &
+ [AR9(-x)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x<=0 and -x<=0 and -x+y<=0 => y<=0))

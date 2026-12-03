@@ -1,0 +1,5 @@
+[ALL8(1)] <!(x$2).(x$2: s2 => x$2: s1 or x$2: s2 or x$2: s3)>
+[IMP4] <x$2: s2 => x$2: s1 or x$2: s2 or x$2: s3>
+[OR4] <x$2: s1 or x$2: s2 or x$2: s3>
+[OR1] <not(x$2: s1 or x$2: s2) => x$2: s3>
+[AXM6] <not(x$2: s1) => (not(x$2: s2) => x$2: s3)>

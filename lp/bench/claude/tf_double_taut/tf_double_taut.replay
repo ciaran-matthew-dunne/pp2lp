@@ -1,0 +1,8 @@
+[OR4] <(p => p) and (q => q) or r>
+[AND1] <not((p => p) and (q => q)) => r>
+[IMP1] <not(q => q) => r>
+[IMP4] <q => (not(q) => r)>
+[AXM2] <not(q) => r>
+[IMP1] <not(p => p) => r>
+[IMP4] <p => (not(p) => r)>
+[AXM2] <not(p) => r>

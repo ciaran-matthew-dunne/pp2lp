@@ -1,0 +1,27 @@
+[EQV4] <a <=> b <=> (b <=> a)>
+[EQV3] <a <=> b => b <=> a>
+[IMP4] <a => (b => b <=> a)>
+[AR10(b)] <b => b <=> a>
+[IMP4] <b => b <=> a>
+[EQV4] <b <=> a>
+[AXM4] <b => a>
+[AXM4] <a => b>
+[IMP4] <not(a) => (not(b) => b <=> a)>
+[AR10(not(b))] <not(b) => b <=> a>
+[IMP4] <not(b) => b <=> a>
+[EQV4] <b <=> a>
+[AXM1] <b => a>
+[AXM1] <a => b>
+[EQV3] <b <=> a => a <=> b>
+[IMP4] <b => (a => a <=> b)>
+[AR10(a)] <a => a <=> b>
+[IMP4] <a => a <=> b>
+[EQV4] <a <=> b>
+[AXM4] <a => b>
+[AXM4] <b => a>
+[IMP4] <not(b) => (not(a) => a <=> b)>
+[AR10(not(a))] <not(a) => a <=> b>
+[IMP4] <not(a) => a <=> b>
+[EQV4] <a <=> b>
+[AXM1] <a => b>
+[AXM1] <b => a>

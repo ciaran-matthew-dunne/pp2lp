@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(not(x = x) => FAUX)>
+[EVR1] <not(x = x) => FAUX>

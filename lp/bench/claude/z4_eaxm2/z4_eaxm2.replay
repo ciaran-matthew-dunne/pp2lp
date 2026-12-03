@@ -1,0 +1,3 @@
+[ALL8(1)] <!(y,x,a).(y = x => (not(x = y) => a: s))>
+[OPR1(1)] <y = x => (not(x = y) => a: s)>
+[EVR1] <not(x = x) => a: s>

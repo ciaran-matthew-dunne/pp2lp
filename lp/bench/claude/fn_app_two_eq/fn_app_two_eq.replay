@@ -1,0 +1,26 @@
+[ALL8(1)] <!(a,b,c).(#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) and f(a) = c and f(b) = c and !(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))>
+[AND3] <#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) and f(a) = c and f(b) = c and !(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)>
+[AND3] <#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) and f(a) = c and f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))>
+[AND3] <#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) and f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)))>
+[AND3] <#(x$2).(a,x$2: f) and #(x$3).(b,x$3: f) => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))))>
+[XST7(2)] <#(x$2).(a,x$2: f) => (#(x$3).(b,x$3: f) => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)))))>
+[ALL8(1)] <!(x$2).(a,x$2: f => (#(x$3).(b,x$3: f) => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))))))>
+[IMP4] <a,x$2: f => (#(x$3).(b,x$3: f) => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)))))>
+[XST7(2)] <#(x$3).(b,x$3: f) => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))))>
+[ALL8(3)] <!(x$3).(b,x$3: f => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)))))>
+[IMP4] <b,x$3: f => (f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))))>
+[OPR2(2)] <f(a) = c => (f(b) = c => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)))>
+[IMP4] <f(b) = f(a) => (!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b))>
+[STOP_1] <x$6,f(x$6): f>
+[IMP4_1] <x$6,x$7: f => x$6,f(x$6): f>
+[ALL8_1(3)] <!(x$7).(x$6,x$7: f => x$6,f(x$6): f)>
+[XST7_1(2)] <#(x$7).(x$6,x$7: f) => x$6,f(x$6): f>
+[ALL7(3)] <!(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)>
+[FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f))] <FIN(!(x$7).(x$6,x$7: f => x$6,f(x$6): f) | (Hyp,(a,x$2: f),(b,x$3: f),(f(b) = f(a)) |- !(x$6).(#(x$7).(x$6,x$7: f) => x$6,f(x$6): f) => f(a) = f(b)) | (Hyp,(a,x$2: f),(b,x$3: f),(f(b) = f(a)) |- forall(x$6).!(x$7).(x$6,x$7: f => x$6,f(x$6): f) => f(a) = f(b)) | 15)>
+[NRM8(2)] <forall(x$6).!(x$7).(x$6,x$7: f => x$6,f(x$6): f) => f(a) = f(b)>
+[NRM13] <forall(x$6,x$7).(x$6,x$7: f => x$6,f(x$6): f) => f(a) = f(b)>
+[STOP_NORM] <forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(a) = f(b)>
+[NRM] <forall(x$6).!(x$7).(x$6,x$7: f => x$6,f(x$6): f) => f(a) = f(b)>
+[FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(a) = f(b))] <FIN(forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(a) = f(b) | (Hyp,(a,x$2: f),(b,x$3: f),(f(b) = f(a)) |- forall(x$6).!(x$7).(x$6,x$7: f => x$6,f(x$6): f) => f(a) = f(b)) | (Hyp,(a,x$2: f),(b,x$3: f),(f(b) = f(a)) |- forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(a) = f(b)) | 16)>
+[ALL9] <forall2(x$6,x$7).not(x$6,x$7: f and not(x$6,f(x$6): f)) => f(a) = f(b)>
+[EAXM31] <f(a) = f(b)>

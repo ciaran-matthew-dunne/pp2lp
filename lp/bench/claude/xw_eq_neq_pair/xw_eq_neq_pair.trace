@@ -1,0 +1,16 @@
+﻿ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM15] &
+ [NRM] &
+ [FIN(x = y)] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(x = y)] &
+ [STOP_1] &
+ [NOT2_1] &
+ [XST8(3)] &
+ [XST4] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!(a,b).(not(a = b) => #x.#y.not(x = y)))

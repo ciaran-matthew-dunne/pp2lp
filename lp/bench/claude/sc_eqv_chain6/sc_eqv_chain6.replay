@@ -1,0 +1,49 @@
+[AND3] <a <=> b and b <=> c and c <=> d and d <=> e and e <=> f => a <=> f>
+[AND3] <a <=> b and b <=> c and c <=> d and d <=> e => (e <=> f => a <=> f)>
+[AND3] <a <=> b and b <=> c and c <=> d => (d <=> e => (e <=> f => a <=> f))>
+[AND3] <a <=> b and b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))>
+[EQV3] <a <=> b => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <a => (b => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))))>
+[AR10(b)] <b => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <b => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[EQV3] <b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))>
+[IMP5(1)] <b => (c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))>
+[EQV3] <c <=> d => (d <=> e => (e <=> f => a <=> f))>
+[IMP5(1)] <c => (d => (d <=> e => (e <=> f => a <=> f)))>
+[IMP4] <d => (d <=> e => (e <=> f => a <=> f))>
+[EQV3] <d <=> e => (e <=> f => a <=> f)>
+[IMP5(1)] <d => (e => (e <=> f => a <=> f))>
+[IMP4] <e => (e <=> f => a <=> f)>
+[EQV3] <e <=> f => a <=> f>
+[IMP5(1)] <e => (f => a <=> f)>
+[IMP4] <f => a <=> f>
+[EQV4] <a <=> f>
+[AXM4] <a => f>
+[AXM4] <f => a>
+[AXM2] <not(e) => (not(f) => a <=> f)>
+[AXM2] <not(d) => (not(e) => (e <=> f => a <=> f))>
+[AXM2] <not(c) => (not(d) => (d <=> e => (e <=> f => a <=> f)))>
+[AXM2] <not(b) => (not(c) => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <not(a) => (not(b) => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))))>
+[AR10(not(b))] <not(b) => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <not(b) => (b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[EQV3] <b <=> c => (c <=> d => (d <=> e => (e <=> f => a <=> f)))>
+[AXM1] <b => (c => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP5(1)] <not(b) => (not(c) => (c <=> d => (d <=> e => (e <=> f => a <=> f))))>
+[IMP4] <not(c) => (c <=> d => (d <=> e => (e <=> f => a <=> f)))>
+[EQV3] <c <=> d => (d <=> e => (e <=> f => a <=> f))>
+[AXM1] <c => (d => (d <=> e => (e <=> f => a <=> f)))>
+[IMP5(1)] <not(c) => (not(d) => (d <=> e => (e <=> f => a <=> f)))>
+[IMP4] <not(d) => (d <=> e => (e <=> f => a <=> f))>
+[EQV3] <d <=> e => (e <=> f => a <=> f)>
+[AXM1] <d => (e => (e <=> f => a <=> f))>
+[IMP5(1)] <not(d) => (not(e) => (e <=> f => a <=> f))>
+[IMP4] <not(e) => (e <=> f => a <=> f)>
+[EQV3] <e <=> f => a <=> f>
+[AXM1] <e => (f => a <=> f)>
+[IMP5(1)] <not(e) => (not(f) => a <=> f)>
+[IMP4] <not(f) => a <=> f>
+[EQV4] <a <=> f>
+[AXM1] <a => f>
+[AXM1] <f => a>

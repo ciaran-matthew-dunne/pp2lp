@@ -1,0 +1,11 @@
+﻿ [AXM7] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x: s) => (q => q))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [XST5] &
+  (not(#x.(x: s)) => (q => q))

@@ -1,0 +1,61 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and not(x$0: t)) | a | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and not(x$0: t)) | a | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and not(x$0: t)) | b | b: t)] &
+ [INSTANCIATION(!x.not(x: t and not(x: u)) | a | not(a: t))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [AXM7] &
+ [INST_FINAL(!(x$0).not(x$0: s and not(x$0: t)) | b | FAUX)] &
+ [INSTANCIATION(!(x$0).not(x$0: s and not(x$0: t)) | b | FAUX)] &
+ [INSTANCIATION(!x.not(x: t and not(x: u)) | b | not(b: t))] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [AND4] &
+ [VR4] &
+ [FIN(VRAI)] &
+ [NRM19] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(y: u))] &
+ [STOP_1] &
+ [ALL7(3)] &
+ [FIN(not(y: u))] &
+ [STOP_1] &
+ [XST8(3)] &
+ [AND4] &
+ [IMP4] &
+ [ALL8(3)] &
+ [XST7(2)] &
+ [IMP4] &
+ [AR10(b: s)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: t and not(x: u)) => (a: s => (b: s => (#(y$0).(y$0: u) => a: u and b: u and #y.(y: u)))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x: t => x: u)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(3)] &
+ [ALL9] &
+ [FIN(forall2(x$0).not(x$0: s and not(x$0: t)) => (!x.(x: t => x: u) => (a: s => (b: s => (#(y$0).(y$0: u) => a: u and b: u and #y.(y: u))))))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x$0: s => x$0: t)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!(x$0).(x$0: s => x$0: t) and !x.(x: t => x: u) and a: s and b: s and #(y$0).(y$0: u) => a: u and b: u and #y.(y: u)))

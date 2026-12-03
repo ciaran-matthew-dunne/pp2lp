@@ -1,0 +1,19 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [EVR3] &
+ [EVR3] &
+ [OPR1(2)] &
+ [OPR1(2)] &
+ [AR12] &
+ [IMP4] &
+ [AR7] &
+ [AR9(-1+a-b)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(1-a+b<=0 and -1+a-b<=0 and delta_ea = TRUE and delta_eb = TRUE and delta_eb = TRUE and delta_ea = TRUE => 1-a+b<=0 and -1+a-b<=0))

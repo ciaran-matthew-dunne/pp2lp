@@ -1,0 +1,13 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(b: t)] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,y,b).(x = a and y = b and x: s and y: t => x: s and y: t))

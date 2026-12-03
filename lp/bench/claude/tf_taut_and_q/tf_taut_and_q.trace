@@ -1,0 +1,5 @@
+﻿ [AXM7] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+  (q => (p => p) and q)

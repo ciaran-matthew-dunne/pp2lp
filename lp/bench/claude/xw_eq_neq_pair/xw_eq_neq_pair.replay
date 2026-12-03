@@ -1,0 +1,15 @@
+[ALL8(1)] <!(a,b).(not(a = b) => #x.#y.not(x = y))>
+[IMP4] <not(a = b) => #x.#y.not(x = y)>
+[XST4] <#x.#y.not(x = y)>
+[STOP_1] <x = y>
+[NOT2_1] <not(not(x = y))>
+[XST8(3)] <#(x,y).not(x = y)>
+[FIN(x = y)] <FIN(x = y | (Hyp,not(a = b) |- #(x,y).not(x = y)) | (Hyp,not(a = b) |- !(x,y).(x = y) => FAUX) | 5)>
+[STOP_1] <x = y>
+[ALL7(3)] <!(x,y).(x = y) => FAUX>
+[FIN(x = y)] <FIN(x = y | (Hyp,not(a = b) |- !(x,y).(x = y) => FAUX) | (Hyp,not(a = b) |- forall(x,y).(x = y) => FAUX) | 6)>
+[NRM15] <forall(x,y).(x = y) => FAUX>
+[NRM19] <forall2(x,y).not(VRAI and not(x = y)) => FAUX>
+[NRM] <forall(x,y).(x = y) => FAUX>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,not(a = b) |- forall(x,y).(x = y) => FAUX) | (Hyp,not(a = b) |- VRAI) | 7)>
+[VR4] <VRAI>

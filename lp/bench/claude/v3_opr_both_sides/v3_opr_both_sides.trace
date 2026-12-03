@@ -1,0 +1,32 @@
+﻿ [AR4] &
+ [AR9(1-x+y)] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(1-x+b<=0)] &
+ [NEWHYP(1-x+y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [FIN_EGALITE] &
+ [NEWHYP(1-a+y<=0)] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(a-b | 1-a+b)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(x-y)] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-y+b)] &
+ [IMP4] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-x+a)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,a,y,b).(x-a<=0 and -x+a<=0 and (y-b<=0 and -y+b<=0) and x-y<=0 => a-b<=0))

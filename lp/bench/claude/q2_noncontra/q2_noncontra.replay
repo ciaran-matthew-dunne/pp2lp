@@ -1,0 +1,4 @@
+[AND2] <not(a and not(a))>
+[IMP4] <a => not(not(a))>
+[NOT2] <not(not(a))>
+[AXM3] <a>

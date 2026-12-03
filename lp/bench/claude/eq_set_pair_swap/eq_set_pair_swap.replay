@@ -1,0 +1,20 @@
+[ALL8(1)] <!(x,y).(!(x$2).(x$2 = x or x$2 = y => x$2 = y or x$2 = x) and !(x$3).(x$3 = y or x$3 = x => x$3 = x or x$3 = y))>
+[AND4] <!(x$2).(x$2 = x or x$2 = y => x$2 = y or x$2 = x) and !(x$3).(x$3 = y or x$3 = x => x$3 = x or x$3 = y)>
+[ALL8(1)] <!(x$3).(x$3 = y or x$3 = x => x$3 = x or x$3 = y)>
+[OR3] <x$3 = y or x$3 = x => x$3 = x or x$3 = y>
+[OPR1(1)] <x$3 = x => x$3 = x or x$3 = y>
+[OR4] <x = x or x = y>
+[EVR1] <not(x = x) => x = y>
+[OPR1(1)] <x$3 = y => x$3 = x or x$3 = y>
+[OR4] <y = x or y = y>
+[IMP4] <not(y = x) => y = y>
+[EVR4] <y = y>
+[ALL8(1)] <!(x$2).(x$2 = x or x$2 = y => x$2 = y or x$2 = x)>
+[OR3] <x$2 = x or x$2 = y => x$2 = y or x$2 = x>
+[OPR1(1)] <x$2 = y => x$2 = y or x$2 = x>
+[OR4] <y = y or y = x>
+[EVR1] <not(y = y) => y = x>
+[OPR1(1)] <x$2 = x => x$2 = y or x$2 = x>
+[OR4] <x = y or x = x>
+[IMP4] <not(x = y) => x = x>
+[EVR4] <x = x>

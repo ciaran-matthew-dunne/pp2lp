@@ -1,0 +1,21 @@
+[ALL8(1)] <!a.(#(x$0).(x$0: s) or a: t and not(#x.(x: s)) => a: t)>
+[AND3] <#(x$0).(x$0: s) or a: t and not(#x.(x: s)) => a: t>
+[OR3] <#(x$0).(x$0: s) or a: t => (not(#x.(x: s)) => a: t)>
+[IMP4] <a: t => (not(#x.(x: s)) => a: t)>
+[XST5] <not(#x.(x: s)) => a: t>
+[STOP_1] <not(x: s)>
+[ALL7(3)] <!x.not(x: s) => a: t>
+[FIN(not(x: s))] <FIN(not(x: s) | (Hyp,(a: t) |- !x.not(x: s) => a: t) | (Hyp,(a: t) |- forall(x).not(x: s) => a: t) | 7)>
+[AXM4] <forall(x).not(x: s) => a: t>
+[XST7(2)] <#(x$0).(x$0: s) => (not(#x.(x: s)) => a: t)>
+[ALL8(1)] <!(x$0).(x$0: s => (not(#x.(x: s)) => a: t))>
+[IMP4] <x$0: s => (not(#x.(x: s)) => a: t)>
+[XST5] <not(#x.(x: s)) => a: t>
+[STOP_1] <not(x: s)>
+[ALL7(3)] <!x.not(x: s) => a: t>
+[FIN(not(x: s))] <FIN(not(x: s) | (Hyp,(x$0: s) |- !x.not(x: s) => a: t) | (Hyp,(x$0: s) |- forall(x).not(x: s) => a: t) | 10)>
+[NRM14] <forall(x).not(x: s) => a: t>
+[NRM19] <forall2(x).not(VRAI and x: s) => a: t>
+[NRM] <forall(x).not(x: s) => a: t>
+[FIN(VRAI)] <FIN(VRAI | (Hyp,(x$0: s) |- forall(x).not(x: s) => a: t) | (Hyp,(x$0: s) |- VRAI) | 11)>
+[VR4] <VRAI>

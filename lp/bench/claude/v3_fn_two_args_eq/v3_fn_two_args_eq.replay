@@ -1,0 +1,20 @@
+[ALL8(1)] <!(a,b,c,x,y).(g(a,b) = c and a = x and b = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = c)>
+[AND3] <g(a,b) = c and a = x and b = y and !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = c>
+[AND3] <g(a,b) = c and a = x and b = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = c)>
+[AND3] <g(a,b) = c and a = x => (b = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = c))>
+[OPR2(1)] <g(a,b) = c => (a = x => (b = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = c)))>
+[OPR1(1)] <a = x => (b = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(a,b)))>
+[OPR1(1)] <b = y => (!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,b))>
+[STOP_1] <x$6,x$5,g(x$6,x$5): g>
+[IMP4_1] <x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g>
+[ALL8_1(1)] <!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g)>
+[XST7_1(2)] <#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g>
+[ALL7(1)] <!(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)>
+[FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g))] <FIN(!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) | (Hyp |- !(x$6,x$5).(#(x$7).(x$6,x$5,x$7: g) => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)) | 9)>
+[NRM8(2)] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)>
+[NRM13] <forall(x$6,x$5,x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)>
+[STOP_NORM] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(x,y) = g(x,y)>
+[NRM] <forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)>
+[FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(x,y) = g(x,y))] <FIN(forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(x,y) = g(x,y) | (Hyp |- forall(x$6,x$5).!(x$7).(x$6,x$5,x$7: g => x$6,x$5,g(x$6,x$5): g) => g(x,y) = g(x,y)) | (Hyp |- forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(x,y) = g(x,y)) | 10)>
+[ALL9] <forall2(x$6,x$5,x$7).not(x$6,x$5,x$7: g and not(x$6,x$5,g(x$6,x$5): g)) => g(x,y) = g(x,y)>
+[EVR4] <g(x,y) = g(x,y)>

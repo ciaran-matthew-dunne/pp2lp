@@ -1,0 +1,4 @@
+﻿ [FX3] &
+ [NOT1] &
+ [OR4] &
+  (not(FAUX) or p)

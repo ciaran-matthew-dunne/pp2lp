@@ -1,0 +1,13 @@
+[AND5] <a1 and (a1 => a2) and (a2 => a3) and (a3 => a4) and (a4 => a5) and (a5 => a6) and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) => a13>
+[AND5] <a1 and (a2 => a3) and (a3 => a4) and (a4 => a5) and (a5 => a6) and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 => a13>
+[AND5] <a1 and (a3 => a4) and (a4 => a5) and (a5 => a6) and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 => a13>
+[AND5] <a1 and (a4 => a5) and (a5 => a6) and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 => a13>
+[AND5] <a1 and (a5 => a6) and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 => a13>
+[AND5] <a1 and (a6 => a7) and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 => a13>
+[AND5] <a1 and (a7 => a8) and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 => a13>
+[AND5] <a1 and (a8 => a9) and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 and a8 => a13>
+[AND5] <a1 and (a9 => a10) and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 => a13>
+[AND5] <a1 and (a10 => a11) and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 => a13>
+[AND5] <a1 and (a11 => a12) and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 => a13>
+[AND5] <a1 and (a12 => a13) and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 => a13>
+[AXM8] <a1 and a2 and a3 and a4 and a5 and a6 and a7 and a8 and a9 and a10 and a11 and a12 and a13 => a13>

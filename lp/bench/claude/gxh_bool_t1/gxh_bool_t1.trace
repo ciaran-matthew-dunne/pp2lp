@@ -1,0 +1,3 @@
+﻿ [OPR1(1)] &
+ [ALL8(1)] &
+  (!x.(x = TRUE => not(x = FALSE)))

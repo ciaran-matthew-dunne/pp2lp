@@ -1,0 +1,21 @@
+[ALL8(1)] <!a.(!x.#y.(a: s) => a: s)>
+[STOP_1] <not(a: s)>
+[STOP_1] <not(a: s)>
+[NRM1] <forall(y).not(a: s) => FAUX>
+[STOP_NORM] <not(a: s) => FAUX>
+[NRM] <forall(y).not(a: s) => FAUX>
+[FIN(not(a: s) => FAUX)] <FIN(not(a: s) => FAUX | (Hyp |- forall(y).not(a: s) => FAUX) | (Hyp |- not(a: s) => FAUX) | 6)>
+[STOP_1] <FAUX>
+[IMP4_1] <not(a: s) => FAUX>
+[ALL7_1(1)] <!y.not(a: s) => FAUX>
+[XST8_1(1)] <#y.(a: s)>
+[ALL7(1)] <!x.#y.(a: s) => a: s>
+[FIN(not(a: s) => FAUX)] <FIN(not(a: s) => FAUX | (Hyp |- !x.#y.(a: s) => a: s) | (Hyp |- forall(x).(not(a: s) => FAUX) => a: s) | 3)>
+[NRM1] <forall(x).(not(a: s) => FAUX) => a: s>
+[STOP_NORM] <not(a: s) => FAUX => a: s>
+[NRM] <forall(x).(not(a: s) => FAUX) => a: s>
+[FIN(not(a: s) => FAUX => a: s)] <FIN(not(a: s) => FAUX => a: s | (Hyp |- forall(x).(not(a: s) => FAUX) => a: s) | (Hyp |- not(a: s) => FAUX => a: s) | 4)>
+[IMP3] <not(a: s) => FAUX => a: s>
+[FX3] <FAUX => a: s>
+[NOT1] <not(not(a: s)) => a: s>
+[AXM7] <a: s => a: s>

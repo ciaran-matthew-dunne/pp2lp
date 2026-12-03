@@ -1,0 +1,6 @@
+﻿ [AXM7] &
+ [OR4] &
+ [EIMP51] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!(b,a).(not(b = a) => (not(a = b) => p or not(p))))

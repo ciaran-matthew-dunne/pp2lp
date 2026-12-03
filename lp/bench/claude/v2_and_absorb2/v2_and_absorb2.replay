@@ -1,0 +1,10 @@
+[OR4] <a and b or a <=> a>
+[AND1] <not(a and b) => a <=> a>
+[IMP4] <not(b) => a <=> a>
+[EQV4] <a <=> a>
+[AXM7] <a => a>
+[AXM7] <a => a>
+[IMP4] <not(a) => a <=> a>
+[EQV4] <a <=> a>
+[AXM7] <a => a>
+[AXM7] <a => a>

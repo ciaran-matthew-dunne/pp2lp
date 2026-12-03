@@ -1,0 +1,12 @@
+[ALL8(1)] <!(x,a,y,b,z,c).(x-a<=0 and y-b<=0 and z-c<=0 => x-a+y-b+z-c<=0)>
+[AND3] <x-a<=0 and y-b<=0 and z-c<=0 => x-a+y-b+z-c<=0>
+[AND3] <x-a<=0 and y-b<=0 => (z-c<=0 => x-a+y-b+z-c<=0)>
+[IMP4] <x-a<=0 => (y-b<=0 => (z-c<=0 => x-a+y-b+z-c<=0))>
+[AR9(y-b)] <y-b<=0 => (z-c<=0 => x-a+y-b+z-c<=0)>
+[IMP4] <y-b<=0 => (z-c<=0 => x-a+y-b+z-c<=0)>
+[AR9(z-c)] <z-c<=0 => x-a+y-b+z-c<=0>
+[IMP4] <z-c<=0 => x-a+y-b+z-c<=0>
+[STOP] <x-a+y-b+z-c<=0>
+[AR3(x-a+y-b+z-c | 1-x+a-y+b-z+c)] <not(x-a+y-b+z-c<=0) => FAUX>
+[IMP4] <1-x+a-y+b-z+c<=0 => FAUX>
+[ARITH] <FAUX>

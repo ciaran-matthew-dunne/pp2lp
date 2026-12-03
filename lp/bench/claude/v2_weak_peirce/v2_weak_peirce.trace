@@ -1,0 +1,14 @@
+﻿ [AXM2] &
+ [AXM7] &
+ [IMP3] &
+ [IMP4] &
+ [AR10(not(b))] &
+ [IMP4] &
+ [IMP1] &
+ [AXM2] &
+ [AXM7] &
+ [IMP3] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+  ((a => b => a) and (a => b) => b)

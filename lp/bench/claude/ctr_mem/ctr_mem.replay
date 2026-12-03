@@ -1,0 +1,4 @@
+[ALL8(1)] <!x.(x: s and not(x: s) => FAUX)>
+[AND3] <x: s and not(x: s) => FAUX>
+[IMP4] <x: s => (not(x: s) => FAUX)>
+[AXM2] <not(x: s) => FAUX>

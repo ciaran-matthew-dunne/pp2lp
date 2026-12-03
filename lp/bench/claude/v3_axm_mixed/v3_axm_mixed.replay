@@ -1,0 +1,10 @@
+[ALL8(1)] <!(a,b,c,d).(a: s and not(b: t) and c = d => not(b: t) and c = d)>
+[AND3] <a: s and not(b: t) and c = d => not(b: t) and c = d>
+[AND3] <a: s and not(b: t) => (c = d => not(b: t) and c = d)>
+[IMP4] <a: s => (not(b: t) => (c = d => not(b: t) and c = d))>
+[AR10(not(b: t))] <not(b: t) => (c = d => not(b: t) and c = d)>
+[IMP4] <not(b: t) => (c = d => not(b: t) and c = d)>
+[OPR1(2)] <c = d => not(b: t) and c = d>
+[AND4] <not(b: t) and d = d>
+[EVR4] <d = d>
+[AXM3] <not(b: t)>

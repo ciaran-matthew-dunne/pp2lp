@@ -1,0 +1,36 @@
+﻿ [AXM7] &
+ [INST_FINAL(!x.not(x: s and 8-f(x)<=0) | a | FAUX)] &
+ [INSTANCIATION(!x.not(x: s and 8-f(x)<=0) | a | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-7+f(a) | 8-f(a))] &
+ [STOP] &
+ [ALL9] &
+ [FIN(forall2(x$4,x$5).not(x$4,x$5: f and not(x$4,f(x$4): f)) => -7+f(a)<=0)] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$5).(x$4,x$5: f => x$4,f(x$4): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(3)] &
+ [XST7_1(2)] &
+ [ALL7(3)] &
+ [IMP4] &
+ [AR10(a: s)] &
+ [ALL9] &
+ [FIN(forall2(x).not(x: s and 8-f(x)<=0) => (a: s => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => -7+f(a)<=0)))] &
+ [STOP_NORM] &
+ [AR3_F(-7+f(x) | 8-f(x))] &
+ [NRM13] &
+ [NRM] &
+ [FIN(x: s => -7+f(x)<=0)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!a.(!x.(x: s => -7+f(x)<=0) and a: s and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => -7+f(a)<=0))

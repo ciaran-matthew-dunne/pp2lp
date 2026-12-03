@@ -1,0 +1,15 @@
+[ALL8(1)] <!x.(-x<=0 and -1+x<=0 and not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0)>
+[AND3] < -x<=0 and -1+x<=0 and not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0>
+[AND3] < -x<=0 and -1+x<=0 => (not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0)>
+[IMP4] < -x<=0 => (-1+x<=0 => (not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0))>
+[AR9(-1+x)] < -1+x<=0 => (not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0)>
+[IMP4] < -1+x<=0 => (not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0)>
+[AND1] <not(x<=0 and -x<=0) => -1+x<=0 and 1-x<=0>
+[AXM2] <not(-x<=0) => -1+x<=0 and 1-x<=0>
+[AR3(x | 1-x)] <not(x<=0) => -1+x<=0 and 1-x<=0>
+[AR7] <1-x<=0 => -1+x<=0 and 1-x<=0>
+[IMP4] <x = 1 => (1-x<=0 => -1+x<=0 and 1-x<=0)>
+[AR12] <1-x<=0 => -1+x<=0 and 1-x<=0>
+[AND4] < -1+x<=0 and 1-x<=0>
+[AXM3] <1-x<=0>
+[AXM3] < -1+x<=0>

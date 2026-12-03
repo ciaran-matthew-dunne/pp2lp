@@ -1,0 +1,112 @@
+﻿ [AXM7] &
+ [INST_FINAL(!(x$2).not(x$2: d and not(c,x$2: e)) | x$6 | FAUX)] &
+ [INSTANCIATION(!(x$2).not(x$2: d and not(c,x$2: e)) | x$6 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OPR1(2)] &
+ [AND3] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$2).not(x$2: d and not(c,x$2: e)) => !(x$7,x$6).(x$7 = c and x$6: d => x$7,x$6: e))] &
+ [STOP_NORM] &
+ [NRM20] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$3 = c => (x$2: d => c,x$2: e))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$2: d)] &
+ [IMP4_1] &
+ [OPR1_1(1)] &
+ [AND3_1] &
+ [ALL7(1)] &
+ [EVR3] &
+ [EVR3] &
+ [EVR3] &
+ [EVR3] &
+ [EVR3] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AXM1] &
+ [IMP4] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [OR3] &
+ [AXM7] &
+ [INST_FINAL(!(x$2).not(x$2: d and not(c,x$2: e)) | x$6 | FAUX)] &
+ [INSTANCIATION(!(x$2).not(x$2: d and not(c,x$2: e)) | x$6 | FAUX)] &
+ [INS] &
+ [EGALITE] &
+ [IMP4] &
+ [STOP] &
+ [IMP4] &
+ [OPR1(2)] &
+ [AND3] &
+ [ALL8(3)] &
+ [ALL9] &
+ [FIN(forall2(x$2).not(x$2: d and not(c,x$2: e)) => !(x$7,x$6).(x$7 = c and x$6: d => x$7,x$6: e))] &
+ [STOP_NORM] &
+ [NRM20] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$3 = c => (x$2: d => c,x$2: e))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$2: d)] &
+ [IMP4_1] &
+ [OPR1_1(2)] &
+ [AND3_1] &
+ [ALL7(3)] &
+ [EVR3] &
+ [EVR3] &
+ [EVR3] &
+ [OPR1(2)] &
+ [OPR1(2)] &
+ [OPR1(2)] &
+ [ALL9] &
+ [FIN(forall2(x$4).not(x$4: d and not(c,x$4: e)) => (a = b => (delta_ea = TRUE => (delta_eb = TRUE => (TRUE = TRUE => (TRUE = TRUE => (TRUE = TRUE => (!(x$3,x$2).(x$3 = c and x$2: d => x$3,x$2: e) => !(x$7,x$6).(x$7 = c and x$6: d => x$7,x$6: e)))))))))] &
+ [STOP_NORM] &
+ [NRM20] &
+ [NRM13] &
+ [NRM5] &
+ [NRM] &
+ [FIN(x$5 = c => (x$4: d => c,x$4: e))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x$4: d)] &
+ [IMP4_1] &
+ [OPR1_1(1)] &
+ [AND3_1] &
+ [ALL7(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [OR3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND5] &
+ [ALL8(1)] &
+  (!(a,b,c).((a = b => !(x$3,x$2).(x$3 = c and x$2: d => x$3,x$2: e)) and (delta_ea = TRUE and delta_eb = TRUE and delta_ec = TRUE and delta_ed = TRUE and delta_ee = TRUE or (delta_ea = TRUE and delta_eb = TRUE and not(a = b)) or (delta_ec = TRUE and delta_ed = TRUE and delta_ee = TRUE and !(x$5,x$4).(x$5 = c and x$4: d => x$5,x$4: e))) and a = b and delta_ea = TRUE and delta_eb = TRUE and delta_ec = TRUE and delta_ed = TRUE and delta_ee = TRUE => !(x$7,x$6).(x$7 = c and x$6: d => x$7,x$6: e)))

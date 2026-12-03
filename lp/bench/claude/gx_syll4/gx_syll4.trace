@@ -1,0 +1,18 @@
+﻿ [AXM5] &
+ [IMP4] &
+ [AXM5] &
+ [IMP4] &
+ [IMP3] &
+ [IMP4] &
+ [AXM2] &
+ [AXM2] &
+ [AXM4] &
+ [IMP4] &
+ [IMP3] &
+ [IMP4] &
+ [IMP3] &
+ [IMP4] &
+ [IMP3] &
+ [AND3] &
+ [AND3] &
+  ((a1 => a2) and (a2 => a3) and (a3 => a4) => (a1 => a4))

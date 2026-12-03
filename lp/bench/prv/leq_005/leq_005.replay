@@ -1,0 +1,16 @@
+[ALL8(1)] <!a.(not(a<=0 and -a<=0) and delta_ea = TRUE and -a<=0 and delta_ea = TRUE and delta_ea = TRUE => 1-a<=0)>
+[AND3] <not(a<=0 and -a<=0) and delta_ea = TRUE and -a<=0 and delta_ea = TRUE and delta_ea = TRUE => 1-a<=0>
+[AND3] <not(a<=0 and -a<=0) and delta_ea = TRUE and -a<=0 and delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0)>
+[AND3] <not(a<=0 and -a<=0) and delta_ea = TRUE and -a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))>
+[AND3] <not(a<=0 and -a<=0) and delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0)))>
+[AND1] <not(a<=0 and -a<=0) => (delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))))>
+[AR3(-a | 1+a)] <not(-a<=0) => (delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))))>
+[IMP4] <1+a<=0 => (delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))))>
+[OPR1(2)] <delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0)))>
+[AR4] < -a<=0 => (TRUE = TRUE => (TRUE = TRUE => 1-a<=0))>
+[AR3(a | 1-a)] <not(a<=0) => (delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))))>
+[IMP4] <1-a<=0 => (delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0))))>
+[OPR1(2)] <delta_ea = TRUE => (-a<=0 => (delta_ea = TRUE => (delta_ea = TRUE => 1-a<=0)))>
+[IMP4] < -a<=0 => (TRUE = TRUE => (TRUE = TRUE => 1-a<=0))>
+[EVR3] <TRUE = TRUE => (TRUE = TRUE => 1-a<=0)>
+[AXM4] <TRUE = TRUE => 1-a<=0>

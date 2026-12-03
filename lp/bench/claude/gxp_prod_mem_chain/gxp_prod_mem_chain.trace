@@ -1,0 +1,3 @@
+﻿ [AXM8] &
+ [ALL8(1)] &
+  (!(a,b,c).(a: s and b: t and (b: t and c: u) => b: t))

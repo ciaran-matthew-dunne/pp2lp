@@ -1,0 +1,7 @@
+[ALL8(1)] <!(x,y).(1+x-y<=0 => not(x-y<=0 and -x+y<=0))>
+[IMP4] <1+x-y<=0 => not(x-y<=0 and -x+y<=0)>
+[AND2] <not(x-y<=0 and -x+y<=0)>
+[IMP4] <x-y<=0 => not(-x+y<=0)>
+[STOP] <not(-x+y<=0)>
+[NOT1] <not(not(-x+y<=0)) => FAUX>
+[AR4] < -x+y<=0 => FAUX>

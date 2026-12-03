@@ -1,0 +1,9 @@
+﻿ [AXM7] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(v,w,x,y,z).(v = w and w = x and x = y and y = z => v = z))

@@ -1,0 +1,34 @@
+﻿ [VR1] &
+ [VR1] &
+ [AND1] &
+ [FIN(not(VRAI and VRAI) => FAUX)] &
+ [STOP_NORM] &
+ [NRM25] &
+ [NRM24] &
+ [NRM20] &
+ [NRM24] &
+ [NRM20] &
+ [NRM20] &
+ [NRM12] &
+ [NRM5] &
+ [NRM] &
+ [FIN(w = x => (x = y => not(x = z)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [AR10_1(x = y)] &
+ [IMP4_1] &
+ [OPR1_1(1)] &
+ [ALL7(1)] &
+ [FIN(w = x => (w = y => not(w = z)))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [OPR2_1(2)] &
+ [IMP4_1] &
+ [OPR2_1(1)] &
+ [AND3_1] &
+ [AND2_1] &
+ [XST8(1)] &
+ [XST4] &
+ [XST4] &
+ [XST4] &
+  (#w.#x.#y.#z.(w = x and x = y and y = z))

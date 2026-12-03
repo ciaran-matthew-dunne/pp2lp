@@ -1,0 +1,18 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$2: t)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(x$3: s)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(x$2: s and x$2: t => x$2: t and x$2: s) and !(x$3).(x$3: t and x$3: s => x$3: s and x$3: t))

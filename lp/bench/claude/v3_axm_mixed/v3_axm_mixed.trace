@@ -1,0 +1,11 @@
+﻿ [AXM3] &
+ [EVR4] &
+ [AND4] &
+ [OPR1(2)] &
+ [IMP4] &
+ [AR10(not(b: t))] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b,c,d).(a: s and not(b: t) and c = d => not(b: t) and c = d))

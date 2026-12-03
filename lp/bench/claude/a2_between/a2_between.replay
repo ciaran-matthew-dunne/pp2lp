@@ -1,0 +1,19 @@
+[ALL8(1)] <!(x,y,z).(x-y<=0 and y-z<=0 and (x-z<=0 and -x+z<=0) => x-y<=0 and -x+y<=0)>
+[AND3] <x-y<=0 and y-z<=0 and (x-z<=0 and -x+z<=0) => x-y<=0 and -x+y<=0>
+[AND3] <x-y<=0 and y-z<=0 => (x-z<=0 and -x+z<=0 => x-y<=0 and -x+y<=0)>
+[IMP4] <x-y<=0 => (y-z<=0 => (x-z<=0 and -x+z<=0 => x-y<=0 and -x+y<=0))>
+[AR9(y-z)] <y-z<=0 => (x-z<=0 and -x+z<=0 => x-y<=0 and -x+y<=0)>
+[IMP4] <y-z<=0 => (x-z<=0 and -x+z<=0 => x-y<=0 and -x+y<=0)>
+[AND3] <x-z<=0 and -x+z<=0 => x-y<=0 and -x+y<=0>
+[IMP4] <x-z<=0 => (-x+z<=0 => x-y<=0 and -x+y<=0)>
+[AR9(-x+z)] < -x+z<=0 => x-y<=0 and -x+y<=0>
+[AR8] < -x+z<=0 => x-y<=0 and -x+y<=0>
+[IMP4] <z = x => (-x+z<=0 => x-y<=0 and -x+y<=0)>
+[AR12] < -x+z<=0 => x-y<=0 and -x+y<=0>
+[AND4] <x-y<=0 and -x+y<=0>
+[STOP] < -x+y<=0>
+[AR3(-x+y | 1+x-y)] <not(-x+y<=0) => FAUX>
+[IMP4] <1+x-y<=0 => FAUX>
+[EGALITE] <FAUX>
+[AR4] < -x+y<=0 => FAUX>
+[AXM3] <x-y<=0>

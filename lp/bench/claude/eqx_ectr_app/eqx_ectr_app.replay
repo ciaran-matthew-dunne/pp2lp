@@ -1,0 +1,7 @@
+[ALL8(1)] <!(x,y,w).(x = y and f(x) = w and not(f(y) = w) and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX)>
+[AND3] <x = y and f(x) = w and not(f(y) = w) and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX>
+[AND3] <x = y and f(x) = w and not(f(y) = w) => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX)>
+[AND3] <x = y and f(x) = w => (not(f(y) = w) => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX))>
+[OPR1(1)] <x = y => (f(x) = w => (not(f(y) = w) => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX)))>
+[OPR2(1)] <f(y) = w => (not(f(y) = w) => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX))>
+[EVR1] <not(f(y) = f(y)) => (!(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX)>

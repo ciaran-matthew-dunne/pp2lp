@@ -1,0 +1,17 @@
+[ALL8(1)] <!x.(x<=0 and -x<=0 or (0<=0 and 0<=0))>
+[OR4] <x<=0 and -x<=0 or (0<=0 and 0<=0)>
+[AND1] <not(x<=0 and -x<=0) => 0<=0 and 0<=0>
+[AR3(-x | 1+x)] <not(-x<=0) => 0<=0 and 0<=0>
+[IMP4] <1+x<=0 => 0<=0 and 0<=0>
+[AND4] <0<=0 and 0<=0>
+[STOP] <0<=0>
+[AR11] <not(0<=0) => FAUX>
+[STOP] <0<=0>
+[AR11] <not(0<=0) => FAUX>
+[AR3(x | 1-x)] <not(x<=0) => 0<=0 and 0<=0>
+[IMP4] <1-x<=0 => 0<=0 and 0<=0>
+[AND4] <0<=0 and 0<=0>
+[STOP] <0<=0>
+[AR11] <not(0<=0) => FAUX>
+[STOP] <0<=0>
+[AR11] <not(0<=0) => FAUX>

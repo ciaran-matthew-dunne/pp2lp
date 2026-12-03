@@ -1,0 +1,8 @@
+[ALL8(1)] <!(x,y).(x: s and not(y: s) => not(x = y))>
+[AND3] <x: s and not(y: s) => not(x = y)>
+[IMP4] <x: s => (not(y: s) => not(x = y))>
+[AR10(not(y: s))] <not(y: s) => not(x = y)>
+[IMP4] <not(y: s) => not(x = y)>
+[STOP] <not(x = y)>
+[NOT1] <not(not(x = y)) => FAUX>
+[ECTR2] <x = y => FAUX>

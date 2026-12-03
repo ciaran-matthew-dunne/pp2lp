@@ -1,0 +1,4 @@
+﻿ [AXM7] &
+ [IMP4] &
+ [OR1] &
+  (not(a or b) => not(b))

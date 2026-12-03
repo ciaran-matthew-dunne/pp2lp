@@ -1,0 +1,16 @@
+﻿ [AXM3] &
+ [AXM3] &
+ [OR2] &
+ [IMP4] &
+ [AR10(not(b))] &
+ [IMP4] &
+ [AND3] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [AR10(not(b))] &
+ [IMP4] &
+ [OR1] &
+ [EQV4] &
+  (not(a or b) <=> (not(a) and not(b)))

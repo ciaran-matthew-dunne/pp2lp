@@ -1,0 +1,14 @@
+[ALL8(1)] <!(a,y).(#x.(x-a<=0 and -x+a<=0 and x-y<=0) => a-y<=0)>
+[XST7(2)] <#x.(x-a<=0 and -x+a<=0 and x-y<=0) => a-y<=0>
+[ALL8(1)] <!x.(x-a<=0 and -x+a<=0 and x-y<=0 => a-y<=0)>
+[AND3] <x-a<=0 and -x+a<=0 and x-y<=0 => a-y<=0>
+[AND3] <x-a<=0 and -x+a<=0 => (x-y<=0 => a-y<=0)>
+[IMP4] <x-a<=0 => (-x+a<=0 => (x-y<=0 => a-y<=0))>
+[AR9(-x+a)] < -x+a<=0 => (x-y<=0 => a-y<=0)>
+[AR8] < -x+a<=0 => (x-y<=0 => a-y<=0)>
+[IMP4] <a = x => (-x+a<=0 => (x-y<=0 => a-y<=0))>
+[AR12] < -x+a<=0 => (x-y<=0 => a-y<=0)>
+[AR9(x-y)] <x-y<=0 => a-y<=0>
+[IMP4] <x-y<=0 => a-y<=0>
+[STOP] <a-y<=0>
+[ECTR3] <not(a-y<=0) => FAUX>

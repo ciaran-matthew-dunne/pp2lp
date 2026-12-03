@@ -1,0 +1,20 @@
+﻿ [ECTR3] &
+ [STOP] &
+ [ECTR3] &
+ [STOP] &
+ [AND4] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-n+m)] &
+ [IMP4] &
+ [AND3] &
+ [AR12] &
+ [IMP4] &
+ [AR8] &
+ [AR9(-card(s)+n)] &
+ [IMP4] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(n,m).(card(s)-n<=0 and -card(s)+n<=0 and (n-m<=0 and -n+m<=0) => card(s)-m<=0 and -card(s)+m<=0))

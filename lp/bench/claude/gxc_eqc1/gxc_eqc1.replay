@@ -1,0 +1,9 @@
+[ALL8(1)] <!(a,c,b,d).(not(a = c and b = d) => not(a = c) or not(b = d))>
+[AND1] <not(a = c and b = d) => not(a = c) or not(b = d)>
+[IMP4] <not(b = d) => not(a = c) or not(b = d)>
+[OR4] <not(a = c) or not(b = d)>
+[AXM4] <not(not(a = c)) => not(b = d)>
+[IMP4] <not(a = c) => not(a = c) or not(b = d)>
+[OR4] <not(a = c) or not(b = d)>
+[NOT1] <not(not(a = c)) => not(b = d)>
+[AXM1] <a = c => not(b = d)>

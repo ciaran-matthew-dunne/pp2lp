@@ -1,0 +1,21 @@
+[ALL8(1)] <!a.(!(x$2).(#(x$3).(x$2,x$3: f) => x$2: s) and #(x$4).(a,x$4: f) => a: s)>
+[AND3] <!(x$2).(#(x$3).(x$2,x$3: f) => x$2: s) and #(x$4).(a,x$4: f) => a: s>
+[STOP_1] <x$2: s>
+[IMP4_1] <x$2,x$3: f => x$2: s>
+[ALL8_1(1)] <!(x$3).(x$2,x$3: f => x$2: s)>
+[XST7_1(2)] <#(x$3).(x$2,x$3: f) => x$2: s>
+[ALL7(1)] <!(x$2).(#(x$3).(x$2,x$3: f) => x$2: s) => (#(x$4).(a,x$4: f) => a: s)>
+[FIN(!(x$3).(x$2,x$3: f => x$2: s))] <FIN(!(x$3).(x$2,x$3: f => x$2: s) | (Hyp |- !(x$2).(#(x$3).(x$2,x$3: f) => x$2: s) => (#(x$4).(a,x$4: f) => a: s)) | (Hyp |- forall(x$2).!(x$3).(x$2,x$3: f => x$2: s) => (#(x$4).(a,x$4: f) => a: s)) | 4)>
+[NRM8(2)] <forall(x$2).!(x$3).(x$2,x$3: f => x$2: s) => (#(x$4).(a,x$4: f) => a: s)>
+[NRM13] <forall(x$2,x$3).(x$2,x$3: f => x$2: s) => (#(x$4).(a,x$4: f) => a: s)>
+[STOP_NORM] <forall2(x$2,x$3).not(x$2,x$3: f and not(x$2: s)) => (#(x$4).(a,x$4: f) => a: s)>
+[NRM] <forall(x$2).!(x$3).(x$2,x$3: f => x$2: s) => (#(x$4).(a,x$4: f) => a: s)>
+[FIN(forall2(x$2,x$3).not(x$2,x$3: f and not(x$2: s)) => (#(x$4).(a,x$4: f) => a: s))] <FIN(forall2(x$2,x$3).not(x$2,x$3: f and not(x$2: s)) => (#(x$4).(a,x$4: f) => a: s) | (Hyp |- forall(x$2).!(x$3).(x$2,x$3: f => x$2: s) => (#(x$4).(a,x$4: f) => a: s)) | (Hyp |- forall2(x$2,x$3).not(x$2,x$3: f and not(x$2: s)) => (#(x$4).(a,x$4: f) => a: s)) | 5)>
+[ALL9] <forall2(x$2,x$3).not(x$2,x$3: f and not(x$2: s)) => (#(x$4).(a,x$4: f) => a: s)>
+[XST7(2)] <#(x$4).(a,x$4: f) => a: s>
+[ALL8(3)] <!(x$4).(a,x$4: f => a: s)>
+[IMP4] <a,x$4: f => a: s>
+[STOP] <a: s>
+[IMP4] <not(a: s) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

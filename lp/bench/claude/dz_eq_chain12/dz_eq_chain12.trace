@@ -1,0 +1,23 @@
+﻿ [AXM7] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(b1,b2,b3,b4,b5,b6,b7,b8,b9,c1,c2,c3).(b1 = b2 and b2 = b3 and b3 = b4 and b4 = b5 and b5 = b6 and b6 = b7 and b7 = b8 and b8 = b9 and b9 = c1 and c1 = c2 and c2 = c3 => b1 = c3))

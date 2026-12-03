@@ -1,0 +1,6 @@
+[ALL8(1)] <!a.(#x.(a = x and x: s) => a: s)>
+[XST7(2)] <#x.(a = x and x: s) => a: s>
+[ALL8(1)] <!x.(a = x and x: s => a: s)>
+[AND3] <a = x and x: s => a: s>
+[OPR1(1)] <a = x => (x: s => a: s)>
+[AXM7] <x: s => x: s>

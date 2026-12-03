@@ -1,0 +1,9 @@
+﻿ [AXM2] &
+ [AXM4] &
+ [IMP4] &
+ [IMP3] &
+ [IMP1] &
+ [AXM7] &
+ [IMP3] &
+ [IMP4] &
+  (p => (p => q => q => q => q))

@@ -1,0 +1,3 @@
+[NOT2] <not(not(p or not(p)))>
+[OR4] <p or not(p)>
+[AXM7] <not(p) => not(p)>

@@ -1,0 +1,20 @@
+﻿ [AXM2] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR1] &
+ [OR4] &
+ [IMP4] &
+ [ALL8(1)] &
+  (!x.(x: s1 => x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9 or x: s10 or x: s11 or x: s12 or x: s13 or x: s14 or x: s15 or x: s16 or x: s17))

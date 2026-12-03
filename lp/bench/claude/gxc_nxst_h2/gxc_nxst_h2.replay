@@ -1,0 +1,10 @@
+[XST5] <not(#x.(x: s)) => (q => q)>
+[STOP_1] <not(x: s)>
+[ALL7(1)] <!x.not(x: s) => (q => q)>
+[FIN(not(x: s))] <FIN(not(x: s) | (Hyp |- !x.not(x: s) => (q => q)) | (Hyp |- forall(x).not(x: s) => (q => q)) | 3)>
+[NRM14] <forall(x).not(x: s) => (q => q)>
+[STOP_NORM] <forall2(x).not(VRAI and x: s) => (q => q)>
+[NRM] <forall(x).not(x: s) => (q => q)>
+[FIN(forall2(x).not(VRAI and x: s) => (q => q))] <FIN(forall2(x).not(VRAI and x: s) => (q => q) | (Hyp |- forall(x).not(x: s) => (q => q)) | (Hyp |- forall2(x).not(VRAI and x: s) => (q => q)) | 4)>
+[ALL9] <forall2(x).not(VRAI and x: s) => (q => q)>
+[AXM7] <q => q>

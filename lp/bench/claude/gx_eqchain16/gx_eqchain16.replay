@@ -1,0 +1,30 @@
+[ALL8(1)] <!(x1,x2,x3,x4,x5,x6,x7,x8,x9,x10,x11,x12,x13,x14,x15,x16).(x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 and x12 = x13 and x13 = x14 and x14 = x15 and x15 = x16 => x1 = x16)>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 and x12 = x13 and x13 = x14 and x14 = x15 and x15 = x16 => x1 = x16>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 and x12 = x13 and x13 = x14 and x14 = x15 => (x15 = x16 => x1 = x16)>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 and x12 = x13 and x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 and x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 and x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 and x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 and x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 and x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 and x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 and x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 and x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 and x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))))))))))>
+[AND3] <x1 = x2 and x2 = x3 and x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))))))))))>
+[AND3] <x1 = x2 and x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16)))))))))))))>
+[OPR1(1)] <x1 = x2 => (x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x1 = x16))))))))))))))>
+[OPR1(1)] <x2 = x3 => (x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x2 = x16)))))))))))))>
+[OPR1(1)] <x3 = x4 => (x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x3 = x16))))))))))))>
+[OPR1(1)] <x4 = x5 => (x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x4 = x16)))))))))))>
+[OPR1(1)] <x5 = x6 => (x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x5 = x16))))))))))>
+[OPR1(1)] <x6 = x7 => (x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x6 = x16)))))))))>
+[OPR1(1)] <x7 = x8 => (x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x7 = x16))))))))>
+[OPR1(1)] <x8 = x9 => (x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x8 = x16)))))))>
+[OPR1(1)] <x9 = x10 => (x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x9 = x16))))))>
+[OPR1(1)] <x10 = x11 => (x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x10 = x16)))))>
+[OPR1(1)] <x11 = x12 => (x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x11 = x16))))>
+[OPR1(1)] <x12 = x13 => (x13 = x14 => (x14 = x15 => (x15 = x16 => x12 = x16)))>
+[OPR1(1)] <x13 = x14 => (x14 = x15 => (x15 = x16 => x13 = x16))>
+[OPR1(1)] <x14 = x15 => (x15 = x16 => x14 = x16)>
+[AXM7] <x15 = x16 => x15 = x16>

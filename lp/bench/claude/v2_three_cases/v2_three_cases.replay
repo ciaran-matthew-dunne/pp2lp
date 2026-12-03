@@ -1,0 +1,42 @@
+[AND3] <a or b or c and (a => d) and (b => d) and (c => d) => d>
+[AND3] <a or b or c and (a => d) and (b => d) => (c => d => d)>
+[AND3] <a or b or c and (a => d) => (b => d => (c => d => d))>
+[OR3] <a or b or c => (a => d => (b => d => (c => d => d)))>
+[IMP4] <c => (a => d => (b => d => (c => d => d)))>
+[IMP3] <a => d => (b => d => (c => d => d))>
+[IMP4] <d => (b => d => (c => d => d))>
+[IMP3] <b => d => (c => d => d)>
+[IMP5(1)] <d => (c => d => d)>
+[AXM4] <c => d => d>
+[IMP4] <not(b) => (c => d => d)>
+[AXM4] <c => d => d>
+[IMP4] <not(a) => (b => d => (c => d => d))>
+[IMP3] <b => d => (c => d => d)>
+[IMP4] <d => (c => d => d)>
+[AXM4] <c => d => d>
+[IMP4] <not(b) => (c => d => d)>
+[IMP3] <c => d => d>
+[AXM7] <d => d>
+[AXM2] <not(c) => d>
+[OR3] <a or b => (a => d => (b => d => (c => d => d)))>
+[IMP4] <b => (a => d => (b => d => (c => d => d)))>
+[IMP3] <a => d => (b => d => (c => d => d))>
+[IMP4] <d => (b => d => (c => d => d))>
+[IMP3] <b => d => (c => d => d)>
+[IMP5(1)] <d => (c => d => d)>
+[AXM4] <c => d => d>
+[AXM2] <not(b) => (c => d => d)>
+[IMP4] <not(a) => (b => d => (c => d => d))>
+[IMP3] <b => d => (c => d => d)>
+[IMP4] <d => (c => d => d)>
+[AXM4] <c => d => d>
+[AXM2] <not(b) => (c => d => d)>
+[IMP4] <a => (a => d => (b => d => (c => d => d)))>
+[IMP3] <a => d => (b => d => (c => d => d))>
+[IMP4] <d => (b => d => (c => d => d))>
+[IMP3] <b => d => (c => d => d)>
+[IMP5(1)] <d => (c => d => d)>
+[AXM4] <c => d => d>
+[IMP4] <not(b) => (c => d => d)>
+[AXM4] <c => d => d>
+[AXM2] <not(a) => (b => d => (c => d => d))>

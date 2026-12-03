@@ -1,0 +1,4 @@
+[ALL8(1)] <!(y,a).(#x.(-1+x-y<=0 and 1-x+y<=0 and a: s) => a: s)>
+[XST7(2)] <#x.(-1+x-y<=0 and 1-x+y<=0 and a: s) => a: s>
+[ALL8(1)] <!x.(-1+x-y<=0 and 1-x+y<=0 and a: s => a: s)>
+[AXM8] < -1+x-y<=0 and 1-x+y<=0 and a: s => a: s>

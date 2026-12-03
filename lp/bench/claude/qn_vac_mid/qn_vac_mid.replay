@@ -1,0 +1,13 @@
+[ALL3] <!(x$0).!y.(x$0: s) => !x.(x: s)>
+[STOP_1] <x$0: s>
+[ALL7(1)] <!(x$0,y).(x$0: s) => !x.(x: s)>
+[FIN(x$0: s)] <FIN(x$0: s | (Hyp |- !(x$0,y).(x$0: s) => !x.(x: s)) | (Hyp |- forall(x$0,y).(x$0: s) => !x.(x: s)) | 3)>
+[NRM15] <forall(x$0,y).(x$0: s) => !x.(x: s)>
+[NRM26] <forall2(x$0,y).not(VRAI and not(x$0: s)) => !x.(x: s)>
+[STOP_NORM] <forall2(x$0).not(VRAI and not(x$0: s)) => !x.(x: s)>
+[NRM] <forall(x$0,y).(x$0: s) => !x.(x: s)>
+[FIN(forall2(x$0).not(VRAI and not(x$0: s)) => !x.(x: s))] <FIN(forall2(x$0).not(VRAI and not(x$0: s)) => !x.(x: s) | (Hyp |- forall(x$0,y).(x$0: s) => !x.(x: s)) | (Hyp |- forall2(x$0).not(VRAI and not(x$0: s)) => !x.(x: s)) | 4)>
+[ALL9] <forall2(x$0).not(VRAI and not(x$0: s)) => !x.(x: s)>
+[ALL8(3)] <!x.(x: s)>
+[STOP] <x: s>
+[AXM9] <not(x: s) => FAUX>

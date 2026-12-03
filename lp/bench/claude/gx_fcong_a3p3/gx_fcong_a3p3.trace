@@ -1,0 +1,17 @@
+﻿ [EVR4] &
+ [ALL9] &
+ [FIN(forall2(x$8,x$7,x$6,x$9).not(x$8,x$7,x$6,x$9: f and not(x$8,x$7,x$6,f(x$8,x$7,x$6): f)) => f(z1,z2,y) = f(z1,z2,y))] &
+ [STOP_NORM] &
+ [NRM13] &
+ [NRM8(2)] &
+ [NRM] &
+ [FIN(!(x$9).(x$8,x$7,x$6,x$9: f => x$8,x$7,x$6,f(x$8,x$7,x$6): f))] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL8_1(1)] &
+ [XST7_1(2)] &
+ [ALL7(1)] &
+ [OPR1(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,z1,z2).(x = y and !(x$8,x$7,x$6).(#(x$9).(x$8,x$7,x$6,x$9: f) => x$8,x$7,x$6,f(x$8,x$7,x$6): f) => f(z1,z2,x) = f(z1,z2,y)))

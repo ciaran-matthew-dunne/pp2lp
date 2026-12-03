@@ -1,0 +1,18 @@
+[ALL8(1)] <!x.(x: s and x: t1 or (x: s and x: t2) => x: s and (x: t1 or x: t2))>
+[OR3] <x: s and x: t1 or (x: s and x: t2) => x: s and (x: t1 or x: t2)>
+[AND3] <x: s and x: t2 => x: s and (x: t1 or x: t2)>
+[IMP4] <x: s => (x: t2 => x: s and (x: t1 or x: t2))>
+[AR10(x: t2)] <x: t2 => x: s and (x: t1 or x: t2)>
+[IMP4] <x: t2 => x: s and (x: t1 or x: t2)>
+[AND4] <x: s and (x: t1 or x: t2)>
+[OR4] <x: t1 or x: t2>
+[AXM4] <not(x: t1) => x: t2>
+[AXM3] <x: s>
+[AND3] <x: s and x: t1 => x: s and (x: t1 or x: t2)>
+[IMP4] <x: s => (x: t1 => x: s and (x: t1 or x: t2))>
+[AR10(x: t1)] <x: t1 => x: s and (x: t1 or x: t2)>
+[IMP4] <x: t1 => x: s and (x: t1 or x: t2)>
+[AND4] <x: s and (x: t1 or x: t2)>
+[OR4] <x: t1 or x: t2>
+[AXM2] <not(x: t1) => x: t2>
+[AXM3] <x: s>

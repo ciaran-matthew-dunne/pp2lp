@@ -1,0 +1,22 @@
+[AND3] <a and b and c and d and e => e and c and a and d and b>
+[AND3] <a and b and c and d => (e => e and c and a and d and b)>
+[AND3] <a and b and c => (d => (e => e and c and a and d and b))>
+[AND3] <a and b => (c => (d => (e => e and c and a and d and b)))>
+[IMP4] <a => (b => (c => (d => (e => e and c and a and d and b))))>
+[AR10(b)] <b => (c => (d => (e => e and c and a and d and b)))>
+[IMP4] <b => (c => (d => (e => e and c and a and d and b)))>
+[AR10(c)] <c => (d => (e => e and c and a and d and b))>
+[IMP4] <c => (d => (e => e and c and a and d and b))>
+[AR10(d)] <d => (e => e and c and a and d and b)>
+[IMP4] <d => (e => e and c and a and d and b)>
+[AR10(e)] <e => e and c and a and d and b>
+[IMP4] <e => e and c and a and d and b>
+[AND4] <e and c and a and d and b>
+[AXM3] <b>
+[AND4] <e and c and a and d>
+[AXM3] <d>
+[AND4] <e and c and a>
+[AXM3] <a>
+[AND4] <e and c>
+[AXM3] <c>
+[AXM3] <e>

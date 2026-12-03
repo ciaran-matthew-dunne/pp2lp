@@ -1,0 +1,11 @@
+﻿ [ARITH] &
+ [EGALITE] &
+ [IMP4] &
+ [AR3(-5+x | 6-x)] &
+ [STOP] &
+ [IMP4] &
+ [AR9(-y)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(-5+x+y<=0 and -y<=0 => -5+x<=0))

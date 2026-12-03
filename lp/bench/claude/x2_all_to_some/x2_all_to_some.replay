@@ -1,0 +1,26 @@
+[AND3] <!(x$1).(x$1: s => x$1: t) and #(x$0).(x$0: s) => #x.(x: t)>
+[STOP_1] <x$1: t>
+[IMP4_1] <x$1: s => x$1: t>
+[ALL7(1)] <!(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))>
+[FIN(x$1: s => x$1: t)] <FIN(x$1: s => x$1: t | (Hyp |- !(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))) | (Hyp |- forall(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))) | 3)>
+[NRM13] <forall(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))>
+[STOP_NORM] <forall2(x$1).not(x$1: s and not(x$1: t)) => (#(x$0).(x$0: s) => #x.(x: t))>
+[NRM] <forall(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))>
+[FIN(forall2(x$1).not(x$1: s and not(x$1: t)) => (#(x$0).(x$0: s) => #x.(x: t)))] <FIN(forall2(x$1).not(x$1: s and not(x$1: t)) => (#(x$0).(x$0: s) => #x.(x: t)) | (Hyp |- forall(x$1).(x$1: s => x$1: t) => (#(x$0).(x$0: s) => #x.(x: t))) | (Hyp |- forall2(x$1).not(x$1: s and not(x$1: t)) => (#(x$0).(x$0: s) => #x.(x: t))) | 4)>
+[ALL9] <forall2(x$1).not(x$1: s and not(x$1: t)) => (#(x$0).(x$0: s) => #x.(x: t))>
+[XST7(2)] <#(x$0).(x$0: s) => #x.(x: t)>
+[ALL8(3)] <!(x$0).(x$0: s => #x.(x: t))>
+[IMP4] <x$0: s => #x.(x: t)>
+[STOP_1] <not(x: t)>
+[XST8(3)] <#x.(x: t)>
+[FIN(not(x: t))] <FIN(not(x: t) | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- #x.(x: t)) | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- !x.not(x: t) => FAUX) | 9)>
+[STOP_1] <not(x: t)>
+[ALL7(3)] <!x.not(x: t) => FAUX>
+[FIN(not(x: t))] <FIN(not(x: t) | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- !x.not(x: t) => FAUX) | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- forall(x).not(x: t) => FAUX) | 10)>
+[NRM14] <forall(x).not(x: t) => FAUX>
+[STOP_NORM] <forall2(x).not(VRAI and x: t) => FAUX>
+[NRM] <forall(x).not(x: t) => FAUX>
+[FIN(forall2(x).not(VRAI and x: t) => FAUX)] <FIN(forall2(x).not(VRAI and x: t) => FAUX | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- forall(x).not(x: t) => FAUX) | (Hyp,!(x$1).not(x$1: s and not(x$1: t)),(x$0: s) |- forall2(x).not(VRAI and x: t) => FAUX) | 11)>
+[ALL9] <forall2(x).not(VRAI and x: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

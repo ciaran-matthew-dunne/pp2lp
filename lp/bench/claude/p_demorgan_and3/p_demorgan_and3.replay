@@ -1,0 +1,21 @@
+[OR4] <not(a and b and c) <=> not(a) or not(b) or not(c)>
+[OR1] <not(not(a and b and c) <=> not(a) or not(b)) => not(c)>
+[EQV1] <not(not(a and b and c) <=> not(a)) => (not(not(b)) => not(c))>
+[AND1] <not(a and b and c) => (not(not(a)) => (not(not(b)) => not(c)))>
+[IMP4] <not(c) => (not(not(a)) => (not(not(b)) => not(c)))>
+[NOT1] <not(not(a)) => (not(not(b)) => not(c))>
+[IMP4] <a => (not(not(b)) => not(c))>
+[AXM4] <not(not(b)) => not(c)>
+[AND1] <not(a and b) => (not(not(a)) => (not(not(b)) => not(c)))>
+[IMP4] <not(b) => (not(not(a)) => (not(not(b)) => not(c)))>
+[AXM6] <not(not(a)) => (not(not(b)) => not(c))>
+[IMP4] <not(a) => (not(not(a)) => (not(not(b)) => not(c)))>
+[NOT1] <not(not(a)) => (not(not(b)) => not(c))>
+[AXM1] <a => (not(not(b)) => not(c))>
+[NOT1] <not(not(a and b and c)) => (not(a) => (not(not(b)) => not(c)))>
+[AND3] <a and b and c => (not(a) => (not(not(b)) => not(c)))>
+[AND3] <a and b => (c => (not(a) => (not(not(b)) => not(c))))>
+[IMP4] <a => (b => (c => (not(a) => (not(not(b)) => not(c)))))>
+[AR10(b)] <b => (c => (not(a) => (not(not(b)) => not(c))))>
+[IMP4] <b => (c => (not(a) => (not(not(b)) => not(c))))>
+[AXM6] <c => (not(a) => (not(not(b)) => not(c)))>

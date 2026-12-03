@@ -1,0 +1,23 @@
+﻿ [AXM4] &
+ [IMP4] &
+ [AXM9] &
+ [ALL9] &
+ [FIN(forall2(x).not(VRAI and x: s) => (b: s => a: t))] &
+ [STOP_NORM] &
+ [NRM14] &
+ [NRM] &
+ [FIN(not(x: s))] &
+ [STOP_1] &
+ [ALL7(1)] &
+ [AND4] &
+ [FIN((a: t => (b: s => a: t)) and (!x.not(x: s) => (b: s => a: t)))] &
+ [STOP_NORM] &
+ [NRM3] &
+ [NRM] &
+ [FIN(x: s => a: t)] &
+ [STOP_1] &
+ [IMP4_1] &
+ [ALL7(1)] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(a,b).(!x.(x: s => a: t) and b: s => a: t))

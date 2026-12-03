@@ -1,0 +1,8 @@
+﻿ [AXM2] &
+ [AXM7] &
+ [AR3(-x+y | 1+x-y)] &
+ [AND1] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(x-y<=0 and not(x-y<=0 and -x+y<=0) => 1+x-y<=0))

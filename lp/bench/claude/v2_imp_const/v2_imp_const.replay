@@ -1,0 +1,4 @@
+[IMP4] <b => (a => b) and (not(a) => b)>
+[AND4] <(a => b) and (not(a) => b)>
+[AXM4] <not(a) => b>
+[AXM4] <a => b>

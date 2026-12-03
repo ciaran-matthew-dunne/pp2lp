@@ -1,0 +1,33 @@
+[ALL8(1)] <!(a,b,c).(!x.(x: s => x: t) and a: s and b: s and c: s => a: t and b: t and c: t)>
+[AND3] <!x.(x: s => x: t) and a: s and b: s and c: s => a: t and b: t and c: t>
+[AND3] <!x.(x: s => x: t) and a: s and b: s => (c: s => a: t and b: t and c: t)>
+[AND3] <!x.(x: s => x: t) and a: s => (b: s => (c: s => a: t and b: t and c: t))>
+[STOP_1] <x: t>
+[IMP4_1] <x: s => x: t>
+[ALL7(1)] <!x.(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))>
+[FIN(x: s => x: t)] <FIN(x: s => x: t | (Hyp |- !x.(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))) | (Hyp |- forall(x).(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))) | 6)>
+[NRM13] <forall(x).(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))>
+[STOP_NORM] <forall2(x).not(x: s and not(x: t)) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))>
+[NRM] <forall(x).(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))>
+[FIN(forall2(x).not(x: s and not(x: t)) => (a: s => (b: s => (c: s => a: t and b: t and c: t))))] <FIN(forall2(x).not(x: s and not(x: t)) => (a: s => (b: s => (c: s => a: t and b: t and c: t))) | (Hyp |- forall(x).(x: s => x: t) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))) | (Hyp |- forall2(x).not(x: s and not(x: t)) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))) | 7)>
+[ALL9] <forall2(x).not(x: s and not(x: t)) => (a: s => (b: s => (c: s => a: t and b: t and c: t)))>
+[AR10(a: s)] <a: s => (b: s => (c: s => a: t and b: t and c: t))>
+[IMP4] <a: s => (b: s => (c: s => a: t and b: t and c: t))>
+[AR10(b: s)] <b: s => (c: s => a: t and b: t and c: t)>
+[IMP4] <b: s => (c: s => a: t and b: t and c: t)>
+[AR10(c: s)] <c: s => a: t and b: t and c: t>
+[IMP4] <c: s => a: t and b: t and c: t>
+[AND4] <a: t and b: t and c: t>
+[STOP] <c: t>
+[IMP4] <not(c: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>
+[AND4] <a: t and b: t>
+[STOP] <b: t>
+[IMP4] <not(b: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>
+[STOP] <a: t>
+[IMP4] <not(a: t) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

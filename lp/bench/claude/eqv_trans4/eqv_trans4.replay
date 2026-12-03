@@ -1,0 +1,31 @@
+[AND3] <a <=> b and b <=> c and c <=> d => a <=> d>
+[AND3] <a <=> b and b <=> c => (c <=> d => a <=> d)>
+[EQV3] <a <=> b => (b <=> c => (c <=> d => a <=> d))>
+[IMP4] <a => (b => (b <=> c => (c <=> d => a <=> d)))>
+[AR10(b)] <b => (b <=> c => (c <=> d => a <=> d))>
+[IMP4] <b => (b <=> c => (c <=> d => a <=> d))>
+[EQV3] <b <=> c => (c <=> d => a <=> d)>
+[IMP5(1)] <b => (c => (c <=> d => a <=> d))>
+[IMP4] <c => (c <=> d => a <=> d)>
+[EQV3] <c <=> d => a <=> d>
+[IMP5(1)] <c => (d => a <=> d)>
+[IMP4] <d => a <=> d>
+[EQV4] <a <=> d>
+[AXM4] <a => d>
+[AXM4] <d => a>
+[AXM2] <not(c) => (not(d) => a <=> d)>
+[AXM2] <not(b) => (not(c) => (c <=> d => a <=> d))>
+[IMP4] <not(a) => (not(b) => (b <=> c => (c <=> d => a <=> d)))>
+[AR10(not(b))] <not(b) => (b <=> c => (c <=> d => a <=> d))>
+[IMP4] <not(b) => (b <=> c => (c <=> d => a <=> d))>
+[EQV3] <b <=> c => (c <=> d => a <=> d)>
+[AXM1] <b => (c => (c <=> d => a <=> d))>
+[IMP5(1)] <not(b) => (not(c) => (c <=> d => a <=> d))>
+[IMP4] <not(c) => (c <=> d => a <=> d)>
+[EQV3] <c <=> d => a <=> d>
+[AXM1] <c => (d => a <=> d)>
+[IMP5(1)] <not(c) => (not(d) => a <=> d)>
+[IMP4] <not(d) => a <=> d>
+[EQV4] <a <=> d>
+[AXM1] <a => d>
+[AXM1] <d => a>

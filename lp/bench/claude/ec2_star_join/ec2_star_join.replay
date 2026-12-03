@@ -1,0 +1,9 @@
+[ALL8(1)] <!(a,z,b,c).(a = z and b = z and c = z => a = b and b = c)>
+[AND3] <a = z and b = z and c = z => a = b and b = c>
+[AND3] <a = z and b = z => (c = z => a = b and b = c)>
+[OPR1(1)] <a = z => (b = z => (c = z => a = b and b = c))>
+[OPR1(1)] <b = z => (c = z => z = b and b = c)>
+[OPR1(1)] <c = z => z = z and z = c>
+[AND4] <z = z and z = z>
+[EVR4] <z = z>
+[EVR4] <z = z>

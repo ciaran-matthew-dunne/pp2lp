@@ -1,0 +1,18 @@
+[ALL8(1)] <!(c,a).(!x.(x: s => x = c) and a: s and not(a = c) => FAUX)>
+[AND3] <!x.(x: s => x = c) and a: s and not(a = c) => FAUX>
+[AND3] <!x.(x: s => x = c) and a: s => (not(a = c) => FAUX)>
+[STOP_1] <x = c>
+[IMP4_1] <x: s => x = c>
+[ALL7(1)] <!x.(x: s => x = c) => (a: s => (not(a = c) => FAUX))>
+[FIN(x: s => x = c)] <FIN(x: s => x = c | (Hyp |- !x.(x: s => x = c) => (a: s => (not(a = c) => FAUX))) | (Hyp |- forall(x).(x: s => x = c) => (a: s => (not(a = c) => FAUX))) | 5)>
+[NRM13] <forall(x).(x: s => x = c) => (a: s => (not(a = c) => FAUX))>
+[STOP_NORM] <forall2(x).not(x: s and not(x = c)) => (a: s => (not(a = c) => FAUX))>
+[NRM] <forall(x).(x: s => x = c) => (a: s => (not(a = c) => FAUX))>
+[FIN(forall2(x).not(x: s and not(x = c)) => (a: s => (not(a = c) => FAUX)))] <FIN(forall2(x).not(x: s and not(x = c)) => (a: s => (not(a = c) => FAUX)) | (Hyp |- forall(x).(x: s => x = c) => (a: s => (not(a = c) => FAUX))) | (Hyp |- forall2(x).not(x: s and not(x = c)) => (a: s => (not(a = c) => FAUX))) | 6)>
+[ALL9] <forall2(x).not(x: s and not(x = c)) => (a: s => (not(a = c) => FAUX))>
+[AR10(a: s)] <a: s => (not(a = c) => FAUX)>
+[IMP4] <a: s => (not(a = c) => FAUX)>
+[AR10(not(a = c))] <not(a = c) => FAUX>
+[IMP4] <not(a = c) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

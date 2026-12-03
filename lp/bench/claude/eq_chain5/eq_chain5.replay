@@ -1,0 +1,8 @@
+[ALL8(1)] <!(v,w,x,y,z).(v = w and w = x and x = y and y = z => v = z)>
+[AND3] <v = w and w = x and x = y and y = z => v = z>
+[AND3] <v = w and w = x and x = y => (y = z => v = z)>
+[AND3] <v = w and w = x => (x = y => (y = z => v = z))>
+[OPR1(1)] <v = w => (w = x => (x = y => (y = z => v = z)))>
+[OPR1(1)] <w = x => (x = y => (y = z => w = z))>
+[OPR1(1)] <x = y => (y = z => x = z)>
+[AXM7] <y = z => y = z>

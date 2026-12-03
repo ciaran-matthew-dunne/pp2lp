@@ -1,0 +1,2 @@
+[ALL8(1)] <!x.(TRUE = x => not(x = FALSE))>
+[OPR2(1)] <TRUE = x => not(x = FALSE)>

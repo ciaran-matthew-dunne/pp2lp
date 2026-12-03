@@ -1,0 +1,6 @@
+﻿ [AXM7] &
+ [ALL8(1)] &
+ [AXM7] &
+ [ALL8(1)] &
+ [AND4] &
+  (!(x$2).(x$2: s and x$2: t => x$2: s and x$2: t) and !(x$3).(x$3: s and x$3: t => x$3: s and x$3: t))

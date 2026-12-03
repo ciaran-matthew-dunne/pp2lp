@@ -1,0 +1,6 @@
+[AND3] <a1 or a2 and not(a1) => a2>
+[OR3] <a1 or a2 => (not(a1) => a2)>
+[IMP4] <a2 => (not(a1) => a2)>
+[AXM4] <not(a1) => a2>
+[IMP4] <a1 => (not(a1) => a2)>
+[AXM2] <not(a1) => a2>

@@ -1,0 +1,28 @@
+[EQV4] <not(a) <=> b <=> (a <=> not(b))>
+[EQV3] <not(a) <=> b => a <=> not(b)>
+[IMP4] <not(a) => (b => a <=> not(b))>
+[AR10(b)] <b => a <=> not(b)>
+[IMP4] <b => a <=> not(b)>
+[EQV4] <a <=> not(b)>
+[AXM1] <a => not(b)>
+[AXM2] <not(b) => a>
+[NOT1] <not(not(a)) => (not(b) => a <=> not(b))>
+[IMP4] <a => (not(b) => a <=> not(b))>
+[AR10(not(b))] <not(b) => a <=> not(b)>
+[IMP4] <not(b) => a <=> not(b)>
+[EQV4] <a <=> not(b)>
+[AXM4] <a => not(b)>
+[AXM4] <not(b) => a>
+[EQV3] <a <=> not(b) => not(a) <=> b>
+[IMP4] <a => (not(b) => not(a) <=> b)>
+[AR10(not(b))] <not(b) => not(a) <=> b>
+[IMP4] <not(b) => not(a) <=> b>
+[EQV4] <not(a) <=> b>
+[AXM2] <not(a) => b>
+[AXM1] <b => not(a)>
+[IMP4] <not(a) => (not(not(b)) => not(a) <=> b)>
+[NOT1] <not(not(b)) => not(a) <=> b>
+[IMP4] <b => not(a) <=> b>
+[EQV4] <not(a) <=> b>
+[AXM4] <not(a) => b>
+[AXM4] <b => not(a)>

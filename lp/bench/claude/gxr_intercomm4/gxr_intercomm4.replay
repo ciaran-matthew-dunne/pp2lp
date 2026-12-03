@@ -1,0 +1,37 @@
+[AND4] <!(x$2).(x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1) and !(x$3).(x$3: s4 and x$3: s3 and x$3: s2 and x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)>
+[ALL8(1)] <!(x$3).(x$3: s4 and x$3: s3 and x$3: s2 and x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)>
+[AND3] <x$3: s4 and x$3: s3 and x$3: s2 and x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4>
+[AND3] <x$3: s4 and x$3: s3 and x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)>
+[AND3] <x$3: s4 and x$3: s3 => (x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4))>
+[IMP4] <x$3: s4 => (x$3: s3 => (x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)))>
+[AR10(x$3: s3)] <x$3: s3 => (x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4))>
+[IMP4] <x$3: s3 => (x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4))>
+[AR10(x$3: s2)] <x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)>
+[IMP4] <x$3: s2 => (x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4)>
+[AR10(x$3: s1)] <x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4>
+[IMP4] <x$3: s1 => x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4>
+[AND4] <x$3: s1 and x$3: s2 and x$3: s3 and x$3: s4>
+[AXM3] <x$3: s4>
+[AND4] <x$3: s1 and x$3: s2 and x$3: s3>
+[AXM3] <x$3: s3>
+[AND4] <x$3: s1 and x$3: s2>
+[AXM3] <x$3: s2>
+[AXM3] <x$3: s1>
+[ALL8(1)] <!(x$2).(x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1)>
+[AND3] <x$2: s1 and x$2: s2 and x$2: s3 and x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1>
+[AND3] <x$2: s1 and x$2: s2 and x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1)>
+[AND3] <x$2: s1 and x$2: s2 => (x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1))>
+[IMP4] <x$2: s1 => (x$2: s2 => (x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1)))>
+[AR10(x$2: s2)] <x$2: s2 => (x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1))>
+[IMP4] <x$2: s2 => (x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1))>
+[AR10(x$2: s3)] <x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1)>
+[IMP4] <x$2: s3 => (x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1)>
+[AR10(x$2: s4)] <x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1>
+[IMP4] <x$2: s4 => x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1>
+[AND4] <x$2: s4 and x$2: s3 and x$2: s2 and x$2: s1>
+[AXM3] <x$2: s1>
+[AND4] <x$2: s4 and x$2: s3 and x$2: s2>
+[AXM3] <x$2: s2>
+[AND4] <x$2: s4 and x$2: s3>
+[AXM3] <x$2: s3>
+[AXM3] <x$2: s4>

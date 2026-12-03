@@ -1,0 +1,60 @@
+[EQV4] <(a and (b or c or d)) <=> (a and b or (a and c) or (a and d))>
+[AND3] <a and (b or c or d) => a and b or (a and c) or (a and d)>
+[IMP4] <a => (b or c or d => a and b or (a and c) or (a and d))>
+[OR3] <b or c or d => a and b or (a and c) or (a and d)>
+[IMP4] <d => a and b or (a and c) or (a and d)>
+[OR4] <a and b or (a and c) or (a and d)>
+[OR1] <not(a and b or (a and c)) => a and d>
+[AND1] <not(a and b) => (not(a and c) => a and d)>
+[IMP4] <not(b) => (not(a and c) => a and d)>
+[AND1] <not(a and c) => a and d>
+[IMP4] <not(c) => a and d>
+[AND4] <a and d>
+[AXM3] <d>
+[AXM3] <a>
+[AXM2] <not(a) => a and d>
+[AXM2] <not(a) => (not(a and c) => a and d)>
+[OR3] <b or c => a and b or (a and c) or (a and d)>
+[IMP4] <c => a and b or (a and c) or (a and d)>
+[OR4] <a and b or (a and c) or (a and d)>
+[OR1] <not(a and b or (a and c)) => a and d>
+[AND1] <not(a and b) => (not(a and c) => a and d)>
+[IMP4] <not(b) => (not(a and c) => a and d)>
+[AND1] <not(a and c) => a and d>
+[AXM2] <not(c) => a and d>
+[AXM2] <not(a) => a and d>
+[AXM2] <not(a) => (not(a and c) => a and d)>
+[IMP4] <b => a and b or (a and c) or (a and d)>
+[OR4] <a and b or (a and c) or (a and d)>
+[OR1] <not(a and b or (a and c)) => a and d>
+[AND1] <not(a and b) => (not(a and c) => a and d)>
+[AXM2] <not(b) => (not(a and c) => a and d)>
+[AXM2] <not(a) => (not(a and c) => a and d)>
+[OR3] <a and b or (a and c) or (a and d) => a and (b or c or d)>
+[AND3] <a and d => a and (b or c or d)>
+[IMP4] <a => (d => a and (b or c or d))>
+[AR10(d)] <d => a and (b or c or d)>
+[IMP4] <d => a and (b or c or d)>
+[AND4] <a and (b or c or d)>
+[OR4] <b or c or d>
+[AXM4] <not(b or c) => d>
+[AXM3] <a>
+[OR3] <a and b or (a and c) => a and (b or c or d)>
+[AND3] <a and c => a and (b or c or d)>
+[IMP4] <a => (c => a and (b or c or d))>
+[AR10(c)] <c => a and (b or c or d)>
+[IMP4] <c => a and (b or c or d)>
+[AND4] <a and (b or c or d)>
+[OR4] <b or c or d>
+[OR1] <not(b or c) => d>
+[AXM6] <not(b) => (not(c) => d)>
+[AXM3] <a>
+[AND3] <a and b => a and (b or c or d)>
+[IMP4] <a => (b => a and (b or c or d))>
+[AR10(b)] <b => a and (b or c or d)>
+[IMP4] <b => a and (b or c or d)>
+[AND4] <a and (b or c or d)>
+[OR4] <b or c or d>
+[OR1] <not(b or c) => d>
+[AXM2] <not(b) => (not(c) => d)>
+[AXM3] <a>

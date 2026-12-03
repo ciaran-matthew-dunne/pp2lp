@@ -1,0 +1,42 @@
+[ALL8(1)] <!(e1,e2,e3,e4).(e1: a and e2: b and e3: c and e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d))>
+[AND3] <e1: a and e2: b and e3: c and e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)>
+[AND3] <e1: a and e2: b and e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d))>
+[AND3] <e1: a and e2: b => (e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)))>
+[IMP4] <e1: a => (e2: b => (e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d))))>
+[AR10(e2: b)] <e2: b => (e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)))>
+[IMP4] <e2: b => (e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)))>
+[AR10(e3: c)] <e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d))>
+[IMP4] <e3: c => (e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d))>
+[AR10(e4: d)] <e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)>
+[IMP4] <e4: d => #w.#x.#y.#z.(w: a and x: b and y: c and z: d)>
+[XST4] <#w.#x.#y.#z.(w: a and x: b and y: c and z: d)>
+[XST4] <#(w,x).#y.#z.(w: a and x: b and y: c and z: d)>
+[XST4] <#(w,x,y).#z.(w: a and x: b and y: c and z: d)>
+[STOP_1] <not(z: d)>
+[IMP4_1] <y: c => not(z: d)>
+[AR10_1(y: c)] <y: c => not(z: d)>
+[IMP4_1] <x: b => (y: c => not(z: d))>
+[AR10_1(x: b)] <x: b => (y: c => not(z: d))>
+[IMP4_1] <w: a => (x: b => (y: c => not(z: d)))>
+[AND3_1] <w: a and x: b => (y: c => not(z: d))>
+[AND3_1] <w: a and x: b and y: c => not(z: d)>
+[AND2_1] <not(w: a and x: b and y: c and z: d)>
+[XST8(3)] <#(w,x,y,z).(w: a and x: b and y: c and z: d)>
+[FIN(w: a => (x: b => (y: c => not(z: d))))] <FIN(w: a => (x: b => (y: c => not(z: d))) | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- #(w,x,y,z).(w: a and x: b and y: c and z: d)) | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- !(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX) | 16)>
+[STOP_1] <not(z: d)>
+[IMP4_1] <y: c => not(z: d)>
+[AR10_1(y: c)] <y: c => not(z: d)>
+[IMP4_1] <x: b => (y: c => not(z: d))>
+[AR10_1(x: b)] <x: b => (y: c => not(z: d))>
+[IMP4_1] <w: a => (x: b => (y: c => not(z: d)))>
+[ALL7(3)] <!(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX>
+[FIN(w: a => (x: b => (y: c => not(z: d))))] <FIN(w: a => (x: b => (y: c => not(z: d))) | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- !(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX) | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- forall(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX) | 17)>
+[NRM5] <forall(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX>
+[NRM5] <forall(w,x,y,z).(w: a and x: b => (y: c => not(z: d))) => FAUX>
+[NRM12] <forall(w,x,y,z).(w: a and x: b and y: c => not(z: d)) => FAUX>
+[STOP_NORM] <forall2(w,x,y,z).not(w: a and x: b and y: c and z: d) => FAUX>
+[NRM] <forall(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX>
+[FIN(forall2(w,x,y,z).not(w: a and x: b and y: c and z: d) => FAUX)] <FIN(forall2(w,x,y,z).not(w: a and x: b and y: c and z: d) => FAUX | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- forall(w,x,y,z).(w: a => (x: b => (y: c => not(z: d)))) => FAUX) | (Hyp,(e1: a),(e2: b),(e3: c),(e4: d) |- forall2(w,x,y,z).not(w: a and x: b and y: c and z: d) => FAUX) | 18)>
+[ALL9] <forall2(w,x,y,z).not(w: a and x: b and y: c and z: d) => FAUX>
+[INS] <FAUX>
+[AXM7] <FAUX => FAUX>

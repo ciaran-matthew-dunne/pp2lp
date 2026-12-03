@@ -1,0 +1,9 @@
+[ALL8(1)] <!(x,y,z).(1+x-y<=0 and y-z<=0 => 1+x-z<=0)>
+[AND3] <1+x-y<=0 and y-z<=0 => 1+x-z<=0>
+[IMP4] <1+x-y<=0 => (y-z<=0 => 1+x-z<=0)>
+[AR9(y-z)] <y-z<=0 => 1+x-z<=0>
+[IMP4] <y-z<=0 => 1+x-z<=0>
+[STOP] <1+x-z<=0>
+[AR3(1+x-z | -x+z)] <not(1+x-z<=0) => FAUX>
+[IMP4] < -x+z<=0 => FAUX>
+[ARITH] <FAUX>

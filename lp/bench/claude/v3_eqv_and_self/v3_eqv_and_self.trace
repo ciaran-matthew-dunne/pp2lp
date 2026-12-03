@@ -1,0 +1,7 @@
+﻿ [AXM8] &
+ [AXM3] &
+ [AXM3] &
+ [AND4] &
+ [IMP4] &
+ [EQV4] &
+  (a <=> (a and a))

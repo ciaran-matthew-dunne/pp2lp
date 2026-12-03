@@ -1,0 +1,4 @@
+[IMP4] <q => (p => p) and q>
+[AND4] <(p => p) and q>
+[AXM3] <q>
+[AXM7] <p => p>

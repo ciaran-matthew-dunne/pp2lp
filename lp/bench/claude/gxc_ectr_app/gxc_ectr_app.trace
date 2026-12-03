@@ -1,0 +1,6 @@
+﻿ [EVR1] &
+ [OPR2(1)] &
+ [AND3] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y).(f(x) = y and not(y = f(x)) and !(x$4).(#(x$5).(x$4,x$5: f) => x$4,f(x$4): f) => FAUX))

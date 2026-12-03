@@ -1,0 +1,5 @@
+[ALL8(1)] <!(a,b,c).(a = b and c = b => a = c)>
+[AND3] <a = b and c = b => a = c>
+[OPR1(1)] <a = b => (c = b => a = c)>
+[OPR1(1)] <c = b => b = c>
+[EVR4] <b = b>

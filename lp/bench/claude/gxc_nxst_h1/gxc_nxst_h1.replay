@@ -1,0 +1,10 @@
+[XST5] <not(#x.(x = x)) => p or not(p)>
+[STOP_1] <FAUX>
+[EVR2_1] <not(x = x)>
+[ALL7(1)] <!x.not(x = x) => p or not(p)>
+[FIN(FAUX)] <FIN(FAUX | (Hyp |- !x.not(x = x) => p or not(p)) | (Hyp |- forall(x).FAUX => p or not(p)) | 3)>
+[NRM1] <forall(x).FAUX => p or not(p)>
+[STOP_NORM] <FAUX => p or not(p)>
+[NRM] <forall(x).FAUX => p or not(p)>
+[FIN(FAUX => p or not(p))] <FIN(FAUX => p or not(p) | (Hyp |- forall(x).FAUX => p or not(p)) | (Hyp |- FAUX => p or not(p)) | 4)>
+[FX3] <FAUX => p or not(p)>

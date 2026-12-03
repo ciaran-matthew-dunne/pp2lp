@@ -1,0 +1,5 @@
+[ALL8(1)] <!(x,y).(1+y-x<=0 => y-x<=0)>
+[IMP4] <1+y-x<=0 => y-x<=0>
+[STOP] <y-x<=0>
+[AR3(y-x | 1-y+x)] <not(y-x<=0) => FAUX>
+[AR4] <1-y+x<=0 => FAUX>

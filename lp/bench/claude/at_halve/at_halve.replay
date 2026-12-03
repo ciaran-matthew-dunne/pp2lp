@@ -1,0 +1,6 @@
+[ALL8(1)] <!x.(2*x<=0 => x<=0)>
+[IMP4] <2*x<=0 => x<=0>
+[STOP] <x<=0>
+[AR3(x | 1-x)] <not(x<=0) => FAUX>
+[IMP4] <1-x<=0 => FAUX>
+[ARITH] <FAUX>

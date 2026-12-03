@@ -1,0 +1,3 @@
+﻿ [AXM8] &
+ [ALL8(1)] &
+  (!x.(x: s1 and x: s2 and x: s3 and x: s4 and x: s5 and x: s6 and x: s7 and x: s8 and x: s9 => x: s2))

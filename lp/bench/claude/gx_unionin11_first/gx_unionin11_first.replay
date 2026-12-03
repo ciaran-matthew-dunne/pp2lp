@@ -1,0 +1,13 @@
+[ALL8(1)] <!x.(x: s1 => x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9 or x: s10 or x: s11)>
+[IMP4] <x: s1 => x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9 or x: s10 or x: s11>
+[OR4] <x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9 or x: s10 or x: s11>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9 or x: s10) => x: s11>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8 or x: s9) => (not(x: s10) => x: s11)>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7 or x: s8) => (not(x: s9) => (not(x: s10) => x: s11))>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6 or x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11)))>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5 or x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11))))>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4 or x: s5) => (not(x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11)))))>
+[OR1] <not(x: s1 or x: s2 or x: s3 or x: s4) => (not(x: s5) => (not(x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11))))))>
+[OR1] <not(x: s1 or x: s2 or x: s3) => (not(x: s4) => (not(x: s5) => (not(x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11)))))))>
+[OR1] <not(x: s1 or x: s2) => (not(x: s3) => (not(x: s4) => (not(x: s5) => (not(x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11))))))))>
+[AXM2] <not(x: s1) => (not(x: s2) => (not(x: s3) => (not(x: s4) => (not(x: s5) => (not(x: s6) => (not(x: s7) => (not(x: s8) => (not(x: s9) => (not(x: s10) => x: s11)))))))))>

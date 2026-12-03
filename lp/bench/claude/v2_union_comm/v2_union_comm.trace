@@ -1,0 +1,9 @@
+﻿ [AXM4] &
+ [OR4] &
+ [IMP4] &
+ [AXM2] &
+ [OR4] &
+ [IMP4] &
+ [OR3] &
+ [ALL8(1)] &
+  (!x.(x: s or x: t => x: t or x: s))

@@ -1,0 +1,6 @@
+﻿ [AXM3] &
+ [OPR2(2)] &
+ [IMP4] &
+ [AND3] &
+ [ALL8(1)] &
+  (!(x,y,w).(not(x = y) and x = w => not(w = y)))

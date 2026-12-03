@@ -1,0 +1,3 @@
+[ALL8(1)] <!x.(x: s => VRAI)>
+[IMP4] <x: s => VRAI>
+[VR4] <VRAI>

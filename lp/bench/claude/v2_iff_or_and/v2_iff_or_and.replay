@@ -1,0 +1,28 @@
+[EQV3] <a <=> b => (a or b) <=> (a and b)>
+[IMP4] <a => (b => (a or b) <=> (a and b))>
+[AR10(b)] <b => (a or b) <=> (a and b)>
+[IMP4] <b => (a or b) <=> (a and b)>
+[EQV4] <(a or b) <=> (a and b)>
+[OR3] <a or b => a and b>
+[IMP5(1)] <b => a and b>
+[AND4] <a and b>
+[AXM3] <b>
+[AXM3] <a>
+[IMP5(1)] <a => a and b>
+[AND4] <a and b>
+[AXM3] <b>
+[AXM3] <a>
+[AND3] <a and b => a or b>
+[IMP5(1)] <a => (b => a or b)>
+[IMP5(1)] <b => a or b>
+[OR4] <a or b>
+[AXM4] <not(a) => b>
+[IMP4] <not(a) => (not(b) => (a or b) <=> (a and b))>
+[AR10(not(b))] <not(b) => (a or b) <=> (a and b)>
+[IMP4] <not(b) => (a or b) <=> (a and b)>
+[EQV4] <(a or b) <=> (a and b)>
+[OR3] <a or b => a and b>
+[AXM1] <b => a and b>
+[AXM1] <a => a and b>
+[AND3] <a and b => a or b>
+[AXM5] <a => (b => a or b)>

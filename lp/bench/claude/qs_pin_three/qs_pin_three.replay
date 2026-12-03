@@ -1,0 +1,4 @@
+[ALL8(1)] <!a.(#x.(-3+x<=0 and 3-x<=0 and a: s) => a: s)>
+[XST7(2)] <#x.(-3+x<=0 and 3-x<=0 and a: s) => a: s>
+[ALL8(1)] <!x.(-3+x<=0 and 3-x<=0 and a: s => a: s)>
+[AXM8] < -3+x<=0 and 3-x<=0 and a: s => a: s>
