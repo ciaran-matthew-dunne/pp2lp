@@ -11,6 +11,11 @@ require open
   Stdlib.Set Stdlib.Prop Stdlib.Bool
   Stdlib.Classic Stdlib.PropExt
   Stdlib.Eq Stdlib.FOL Stdlib.Impred Stdlib.Z;
+// Stdlib >= 2.0.0 keeps the rewrite rules that orient proved equalities
+// (x + 0 ↪ x on ℤ, b and true ↪ b, …) in this opt-in module; up to 1.4.0 they
+// were part of Stdlib.Z / Stdlib.Bool.  Ground arithmetic and the proofs in
+// lemmas/ compute with them.  Required, not opened: only the rules are wanted.
+require Stdlib.ExtraRules;
 
 
 // ---- set membership ----
@@ -21,7 +26,7 @@ notation ϵ infix 5;
 // by making ϵ rewritable): membership-unfolding reduces `_ ϵ (union/inter/∅)`
 // before unification, so this hint only fires on the irreducible (atomic-set)
 // memberships, exactly where ϵ behaves like a constructor.
-unif_rule ($x ϵ $a) ≡ ($y ϵ $b) ↪ [ $x ≡ $y, $a ≡ $b ];
+unif_rule ($x ϵ $a) ≡ ($y ϵ $b) ↪ [ $x ≡ $y; $a ≡ $b ];
 
 // extensionality
 symbol set_ext (A B : τ ι) :

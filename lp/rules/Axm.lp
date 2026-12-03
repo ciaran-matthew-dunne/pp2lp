@@ -105,8 +105,8 @@ end;
 // fails loud (no `trust` fallback).
 
 // AXM7_1: the one AXM_N_1 whose proof is unconditional — `P ⇒ P` is always
-// propositionally `⊤` (stdlib `⇒_idem`), no hyp needed.
-symbol AXM7_1 [P : Prop] : Res (P ⇒ P) ≔ mk_0 (⇒_idem P);
+// propositionally `⊤` (stdlib `⇒_refl`), no hyp needed.
+symbol AXM7_1 [P : Prop] : Res (P ⇒ P) ≔ mk_0 (⇒_refl P);
 
 symbol AXM1_1 [P Q : Prop] (hnp : π (¬ P)) : Res (P ⇒ Q)
   ≔ mk_0 (prop_eq_top (AXM1 hnp));

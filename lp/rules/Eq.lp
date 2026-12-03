@@ -330,7 +330,7 @@ end;
 // ---- `_1` (Result-form) variants — §8.13 ----
 //
 // EVR1/4/11, EAXM1/2, ECTR1–6: Schema 0 leaves; res_tm = ⊤.
-// EVR2, EVR3: Schema 1 with specific equality bridges (¬=_idem, evr3_eq).
+// EVR2, EVR3: Schema 1 with specific equality bridges (¬=_irrefl, evr3_eq).
 // EAXM31, EAXM32, EIMP51, EIMP52, EAXM91, EAXM92, EQC1, EQC2, EQS1,
 // EQS2: Schema 1 passthrough.
 // OPR1, OPR2: Schema 1 via the opr1_eq / opr2_eq bridges.
@@ -339,18 +339,18 @@ end;
 symbol EVR1_1 [E : τ ι] [P : Prop] : Res (¬ (E = E) ⇒ P)
   ≔ mk_0 (prop_eq_top EVR1);
 
-// EVR2: Schema 1 — passthrough through stdlib's `¬=_idem`.
+// EVR2: Schema 1 — passthrough through stdlib's `¬=_irrefl`.
 symbol EVR2_1 [E : τ ι]
   (r : Res ⊥) : Res (¬ (E = E))
-  ≔ mk_1 (res_tm r) (eq_trans (¬=_idem ι E) (res_eq r));
+  ≔ mk_1 (res_tm r) (eq_trans (¬=_irrefl ι E) (res_eq r));
 
 // EVR3: Schema 1 — passthrough via the `evr3_eq` bridge.
 symbol EVR3_1 [E : τ ι] [P : Prop]
   (r : Res P) : Res ((E = E) ⇒ P)
   ≔ mk_1 (res_tm r) (eq_trans evr3_eq (res_eq r));
 
-// EVR4: trivial — `E = E = ⊤` via stdlib's `=_idem`.
-symbol EVR4_1 [E : τ ι] : Res (E = E) ≔ mk_0 (=_idem ι E);
+// EVR4: trivial — `E = E = ⊤` via stdlib's `=_refl`.
+symbol EVR4_1 [E : τ ι] : Res (E = E) ≔ mk_0 (=_refl ι E);
 
 // EVR11: numeric ≠ — the antecedent n = m is absurd (n, m distinct literals),
 // so the implication is vacuously ⊤.  Takes that disequality as evidence.
