@@ -35,6 +35,43 @@ ENGINE = ROOT / "ocaml" / "_build" / "default" / "bin" / "main.exe"
 BENCH = ROOT / "lp" / "bench"
 RESULTS_DIR = BENCH / "results"
 
+# ── The repository's own opam switch ───────────────────────────────────────
+def _activate_local_switch() -> str | None:
+    """Run our children (dune, lambdapi) in the repository's own opam switch.
+
+    README.md sets the toolchain up as a switch local to this directory
+    (ROOT/_opam).  A shell does not select such a switch by itself — a new
+    terminal is back on the user's global switch, whose lambdapi and Stdlib are
+    usually other versions, and whose object files the two then overwrite for
+    each other.  So when ROOT/_opam exists and is not the active switch, put it
+    in our own environment, as `opam env` would.  Returns the previously active
+    switch prefix when we changed it ("" if there was none), None when nothing
+    changed.  PP2LP_NO_LOCAL_SWITCH=1 opts out."""
+    sw = ROOT / "_opam"
+    if os.environ.get("PP2LP_NO_LOCAL_SWITCH") or not (sw / "bin").is_dir():
+        return None
+    prev = os.environ.get("OPAM_SWITCH_PREFIX", "")
+    if prev and Path(prev).resolve() == sw.resolve():
+        return None
+    env: dict[str, str] = {}
+    try:
+        r = subprocess.run(["opam", "env", "--switch", str(ROOT), "--set-switch", "--shell=sh"],
+                           capture_output=True, text=True, timeout=60)
+        for line in r.stdout.splitlines():          # NAME='value'; export NAME;
+            m = re.match(r"^(\w+)='(.*)'; export \1;$", line)
+            if m:
+                env[m.group(1)] = m.group(2).replace("'\\''", "'")
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+    if "PATH" not in env:                           # no opam on PATH: the essentials by hand
+        env = {"PATH": str(sw / "bin") + os.pathsep + os.environ.get("PATH", ""),
+               "OPAM_SWITCH_PREFIX": str(sw)}
+    os.environ.update(env)
+    return prev
+
+
+PREV_SWITCH = _activate_local_switch()
+
 # ── Safety caps for child processes (env-tunable; 0 disables) ──────────────
 # The timeouts are CPU-seconds budgets, enforced load-independently via
 # RLIMIT_CPU (a benchmark is judged by the compute it does, not by how long it
@@ -1010,7 +1047,21 @@ def _run_suite(args, suite: str, replays: list[Path], phase: str) -> int:
         # Warm the shared library objects once (serial, before the parallel
         # workers) and read the dependency clock from them, so an incremental
         # check can tell a rule edit from an untouched library.
-        _warm_shared_cache()
+        lib_err = _warm_shared_cache()
+        if lib_err:
+            head = ("the lp/ library does not type-check with this lambdapi + Stdlib, "
+                    "so no benchmark can be checked")
+            if args.json:
+                print(json.dumps({"ok": False, "error": {"code": "E_LP_LIBRARY",
+                                                         "message": f"{head}: {lib_err}"}},
+                                 ensure_ascii=False))
+            else:
+                print(red(f"pp2lp: {head}"))
+                for ln in lib_err.splitlines():
+                    print(f"  {ln}")
+                print(dim("  `pp2lp doctor` shows which lambdapi and Stdlib are in use "
+                          "(needed: lambdapi 4.0.0, lambdapi-stdlib 2.0.0)"))
+            return 1
         incr = getattr(args, "incremental", False)
         dep_mtime = _lp_dep_mtime() if incr else 0.0
         def worker(r): return check_one(r, timeout=to, incremental=incr, dep_mtime=dep_mtime)
@@ -1099,27 +1150,61 @@ def _lp_dep_mtime() -> float:
     return mt
 
 
-def _warm_shared_cache() -> None:
+_STALE_LPO = re.compile(r'File "([^"]+\.lpo)" is incompatible with current binary')
+
+
+def _warm_shared_cache() -> str | None:
     """Type-check the shared library files (B, lemmas/*, Prelude → all of rules/*)
     once, serially, so their .lpo objects exist before the parallel workers
     start.  Otherwise each `lambdapi check -c` below races to compile and write
     those same shared objects on a cold cache, corrupting them and giving
     spurious failures (a re-run would then "fix" it).  Warming them first leaves
-    the workers only reading the shared objects and writing their own."""
+    the workers only reading the shared objects and writing their own.
+
+    Returns None when the library checks, else a message saying why it does not
+    — every benchmark would then fail the same way, so the caller reports it
+    once.  Object files written by another lambdapi binary ("incompatible with
+    current binary") are a stale cache, not an error: the project's are dropped
+    and the compile retried."""
     shared = [ROOT / "lp" / f for f in
               ("B.lp", "lemmas/Int.lp", "lemmas/Tuple.lp", "lemmas/ConjList.lp",
                "Prelude.lp")]
     shared = [str(p) for p in shared if p.exists()]
     if not shared:
-        return
-    try:
-        # The one-off serial library compile is exempt from the per-goal
-        # CHECK_TIMEOUT: cold (post `*.lpo`-purge) it takes far longer than a
-        # single goal, and timing out here would resurrect the very .lpo write
-        # race this warm-up exists to prevent.
-        _run_lambdapi(["-c", "-w", *shared], timeout=max(120.0, CHECK_TIMEOUT))
-    except (FileNotFoundError, subprocess.TimeoutExpired):
-        pass        # a missing/slow lambdapi resurfaces per-trace in the workers below
+        return None
+    for attempt in (1, 2):
+        try:
+            # The one-off serial library compile is exempt from the per-goal
+            # CHECK_TIMEOUT: cold (post `*.lpo`-purge) it takes far longer than a
+            # single goal, and timing out here would resurrect the very .lpo write
+            # race this warm-up exists to prevent.
+            r = _run_lambdapi(["--no-colors", "-v", "0", "-c", "-w", *shared],
+                              timeout=max(120.0, CHECK_TIMEOUT))
+        except FileNotFoundError:
+            return "lambdapi not found on PATH"
+        except subprocess.TimeoutExpired:
+            return "lambdapi timed out compiling the lp/ library"
+        if r.returncode == 0:
+            return None
+        out = (r.stdout + "\n" + r.stderr).strip()
+        stale = _STALE_LPO.search(out)
+        if stale and attempt == 1:
+            lpo = Path(stale.group(1))
+            if (ROOT / "lp").resolve() in lpo.resolve().parents:
+                n = 0
+                for f in (ROOT / "lp").rglob("*.lpo"):
+                    f.unlink(missing_ok=True); n += 1
+                print(dim(f"  dropped {n} object file(s) written by another lambdapi; recompiling lp/"),
+                      file=sys.stderr)
+                continue
+            return (f"{lpo} was written by another lambdapi binary.\n"
+                    "Run `pp2lp clean` to drop the stale Stdlib objects, then retry.")
+        diags, raw = parse_lambdapi_output(out)
+        if diags:
+            f, line, col = diag_loc(diags[0])
+            return f"{f}:{line}:{col}  {diags[0]['message']}"
+        return "\n".join(raw[:10]) or f"lambdapi exited with code {r.returncode}"
+    return None
 
 
 def _check_all(replays, worker, on_result=None, jobs=None) -> dict[str, dict]:
@@ -2092,6 +2177,19 @@ def cmd_clean(args) -> int:
 
 # ── doctor: is this machine set up? ────────────────────────────────────────
 MIN_LAMBDAPI = (4, 0, 0)      # first release that prints the proof state on error
+# The Stdlib release lp/ is written against (pinned in pp2lp.opam), and the
+# SHA-256 of its sources as _stdlib_digest computes it — so `doctor` can tell
+# an older release or a git checkout installed in its place.
+STDLIB_VERSION = "2.0.0"
+STDLIB_SHA256 = "cc1666cdc286c0f95ab56836418ddb9539f2d3886f538171ad0d50ec8a8b810b"
+
+
+def _stdlib_digest(stdlib: Path) -> str:
+    """SHA-256 over the names and contents of Stdlib/*.lp, in name order."""
+    h = hashlib.sha256()
+    for f in sorted(stdlib.glob("*.lp")):
+        h.update(f.name.encode()); h.update(b"\0"); h.update(f.read_bytes()); h.update(b"\0")
+    return h.hexdigest()
 
 
 def _tool_version(argv: list[str]) -> str | None:
@@ -2126,6 +2224,13 @@ def cmd_doctor(args) -> int:
             bad += required
 
     print(bold("run / check") + dim("   (required)"))
+    sw = os.environ.get("OPAM_SWITCH_PREFIX")
+    if PREV_SWITCH is not None:
+        print(f"  {green('✓')} {'opam switch':<16} {sw}")
+        print(dim(f"    the repository's own switch; pp2lp uses it whatever your shell has active"
+                  + (f" ({PREV_SWITCH})" if PREV_SWITCH else "")))
+    else:
+        print(f"  {dim('·')} {'opam switch':<16} {sw or '(none active)'}")
     row(sys.version_info >= (3, 9), "python", sys.version.split()[0], "needs Python >= 3.9")
     v = _tool_version(["ocaml", "-version"])
     row(v is not None and _version_tuple(v) >= (4, 14), "ocaml", v or "not found",
@@ -2144,15 +2249,20 @@ def cmd_doctor(args) -> int:
     root = _lambdapi_lib_root()
     has_std = root is not None and (root / "Stdlib" / "ExtraRules.lp").exists()
     row(has_std, "lambdapi Stdlib", str(root / "Stdlib") if has_std else "not found",
-        "install lambdapi-stdlib 2.0.0 from the lambdapi opam repository (README.md)")
-    if v is not None and has_std:           # the real test: does the trusted base check?
-        chk = lp_check(ROOT / "lp" / "B.lp", timeout=120, gen_obj=False)
-        msg = ""
-        if not chk["ok"]:
-            d = chk["diagnostics"]
-            msg = (d[0]["message"].splitlines()[0] if d else " ".join(chk["raw"][:1])) or "failed"
-        row(chk["ok"], "lp/B.lp checks", "ok" if chk["ok"] else "failed",
-            msg + "  (stale objects? try `pp2lp clean`; else a lambdapi/Stdlib version mismatch)")
+        f"install lambdapi-stdlib {STDLIB_VERSION} from the lambdapi opam repository (README.md)")
+    if has_std:
+        same = _stdlib_digest(root / "Stdlib") == STDLIB_SHA256
+        row(same, "Stdlib version", f"{STDLIB_VERSION}" if same else f"not {STDLIB_VERSION}",
+            f"these sources are not release {STDLIB_VERSION} (an older or newer release, or a git "
+            "checkout); lp/ is written against that release", required=False)
+    if v is not None and has_std:           # the real test: exactly what `check` does first
+        lib_err = _warm_shared_cache()
+        row(lib_err is None, "lp/ library", "checks" if lib_err is None else "does not check",
+            (lib_err or "").splitlines()[0] if lib_err else "")
+        if lib_err:
+            print(dim("    a lambdapi / Stdlib version mismatch: needed are lambdapi 4.0.0 and "
+                      "lambdapi-stdlib 2.0.0\n    (`opam list lambdapi lambdapi-stdlib`); "
+                      "see README.md, Install"))
 
     print(bold("gen") + dim("           (optional: regenerate traces/replays with Atelier B)"))
     krt = find_krt()

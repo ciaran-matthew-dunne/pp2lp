@@ -26,6 +26,9 @@ The main tool is written in OCaml, but is driven by a Python CLI `./pp2lp`.
 - Toolchain: stock **lambdapi 4.0.0** + **lambdapi-stdlib 2.0.0** (pinned in
   `pp2lp.opam`; setup in `README.md`).  `./pp2lp doctor` reports what a machine
   has.  No forked lambdapi: `pp2lp check` parses lambdapi's ordinary output.
+  When the repo has its own opam switch (`_opam/`), `pp2lp` runs dune and
+  lambdapi from it whatever the shell's active switch; to call `lambdapi` by
+  hand use `opam exec --switch=. -- lambdapi …`.
 - Call `lambdapi` with `--no-colors -v 0 -w`: drops ANSI, start/end-checking
   noise, and critical-pair warnings.  The goal state on an in-proof failure is
   printed by default since 4.0.0.

@@ -51,11 +51,17 @@ opam switch create . 5.5.2 --deps-only -y \
 eval $(opam env)
 ```
 
-The second repository is where `lambdapi-stdlib` is published. opam selects
-the local switch whenever your shell is inside this directory (if `opam init`
-installed its shell hook; otherwise run `eval $(opam env)` there).
+The second repository is where `lambdapi-stdlib` is published.
 
-To use an existing switch (OCaml ≥ 4.14) instead:
+`./pp2lp` runs in this switch by itself whenever `_opam/` exists, whichever
+switch your shell has active, so nothing has to be done in a new terminal.
+(`eval $(opam env)` is only needed to call `lambdapi` or `dune` by hand; a
+shell does not select a local switch on its own. `PP2LP_NO_LOCAL_SWITCH=1`
+turns this off.)
+
+To use an existing switch (OCaml ≥ 4.14) instead — only if that switch can
+hold exactly lambdapi 4.0.0 and lambdapi-stdlib 2.0.0; a Stdlib installed from
+a git checkout, or pinned for other work, will not do:
 
 ```sh
 opam repository add lambdapi https://github.com/deducteam/opam-lambdapi-repository.git
@@ -68,8 +74,9 @@ Then check the setup:
 ./pp2lp doctor
 ```
 
-`doctor` lists each tool it found with its version, says what a missing one
-blocks, and exits non-zero if translating and checking cannot work.
+`doctor` lists each tool it found with its version, says which opam switch and
+which Stdlib are in use and whether that Stdlib is release 2.0.0, type-checks
+the `lp/` library, and exits non-zero if translating and checking cannot work.
 
 ## Use
 
@@ -188,11 +195,13 @@ more detail.
 
 ## Troubleshooting
 
+- **`the lp/ library does not type-check with this lambdapi + Stdlib`** — the
+  Stdlib in use is not release 2.0.0; `./pp2lp doctor` shows which one it is.
+  An error in `lemmas/Zmul.lp` (`Unknown symbol *_assoc`) means an older
+  Stdlib; one in `lemmas/Int.lp` means a newer one, such as a git checkout
+  (the definition of `≤` on ℤ changed after 2.0.0). Create the local switch
+  described under Install rather than upgrading the switch you have.
 - **`File "….lpo" is incompatible with current binary`** — object files left by
-  another lambdapi build. Run `./pp2lp clean`.
-- **`Unknown symbol …`, or `The proof is not finished` inside `lp/`** — the
-  installed Stdlib is not 2.0.0. `opam list lambdapi lambdapi-stdlib` shows
-  what is installed.
-- **`pp2lp check` fails on every benchmark** — run `./pp2lp doctor`; its
-  `lp/B.lp checks` line reports the underlying lambdapi error.
+  another lambdapi build. `pp2lp` drops and rebuilds those of `lp/` by itself;
+  for the Stdlib's, run `./pp2lp clean`.
 - **`dune build` fails on `zarith`/`gmp.h`** — install the GMP headers (above).
