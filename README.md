@@ -42,33 +42,47 @@ releases, so the Stdlib is pinned to 2.0.0.
 GMP headers, for zarith: `sudo apt install libgmp-dev` (Debian/Ubuntu) or
 `brew install gmp` (macOS).
 
-Then, from the repository root, create a switch local to this directory with
-everything in it (about 15 minutes, mostly compiling OCaml and lambdapi):
+Then, from the repository root:
+
+```sh
+./pp2lp install
+```
+
+This creates an opam switch local to this directory (`_opam/`) holding OCaml,
+dune, menhir, zarith, lambdapi 4.0.0 and lambdapi-stdlib 2.0.0, and finishes by
+running `./pp2lp doctor`. It takes about 15 minutes, mostly compiling OCaml and
+lambdapi, and touches none of your other opam switches. Run it again at any
+time to bring the switch back to the pinned versions.
+
+`./pp2lp` runs in that switch by itself, whichever switch your shell has
+active, so nothing has to be done in a new terminal. (A shell does not select a
+local switch on its own; to call `lambdapi` or `dune` by hand, use `eval $(opam
+env)` or `opam exec --switch=. -- lambdapi …`. `PP2LP_NO_LOCAL_SWITCH=1` turns
+the behaviour off.)
+
+<details>
+<summary>What <code>install</code> runs, and using a switch you already have</summary>
 
 ```sh
 opam switch create . 5.5.2 --deps-only -y \
   --repos default,lambdapi=https://github.com/deducteam/opam-lambdapi-repository.git
-eval $(opam env)
 ```
 
-The second repository is where `lambdapi-stdlib` is published.
+The second repository is where `lambdapi-stdlib` is published;
+`./pp2lp install --ocaml VERSION` picks another compiler (≥ 4.14).
 
-`./pp2lp` runs in this switch by itself whenever `_opam/` exists, whichever
-switch your shell has active, so nothing has to be done in a new terminal.
-(`eval $(opam env)` is only needed to call `lambdapi` or `dune` by hand; a
-shell does not select a local switch on its own. `PP2LP_NO_LOCAL_SWITCH=1`
-turns this off.)
-
-To use an existing switch (OCaml ≥ 4.14) instead — only if that switch can
-hold exactly lambdapi 4.0.0 and lambdapi-stdlib 2.0.0; a Stdlib installed from
-a git checkout, or pinned for other work, will not do:
+To use an existing switch instead — only if that switch can hold exactly
+lambdapi 4.0.0 and lambdapi-stdlib 2.0.0; a Stdlib installed from a git
+checkout, or pinned for other work, will not do:
 
 ```sh
 opam repository add lambdapi https://github.com/deducteam/opam-lambdapi-repository.git
 opam install . --deps-only
 ```
 
-Then check the setup:
+</details>
+
+To check a setup at any time:
 
 ```sh
 ./pp2lp doctor
@@ -170,17 +184,28 @@ cp -a /tmp/icu/usr/lib/x86_64-linux-gnu/libicu{uc,data}.so.74* ~/atelierb/lib/  
 ## Paper
 
 ```sh
+./pp2lp paper                 # build tex/paper/pp2lp.pdf; reports pages and LaTeX warnings
+./pp2lp paper watch           # rebuild on every save
+./pp2lp paper pages --limit 16   # total and body pages; fails if the body is over the limit
+./pp2lp paper results         # regenerate the benchmark numbers (results-data.tex)
+./pp2lp paper open
+./pp2lp paper clean
+```
+
+It needs LuaLaTeX, biber and latexmk:
+
+```sh
 sudo apt install texlive-luatex texlive-latex-extra texlive-science \
                  texlive-fonts-extra texlive-bibtex-extra biber latexmk
-cd tex/paper && latexmk -lualatex pp2lp.tex
 ```
 
 On macOS, MacTeX has all of it. The listings are set in Ioskeley Mono when that
 font is installed and in DejaVu Sans Mono (part of TeX Live) otherwise.
 
-`make` does the same but first runs `results-data.py`, which regenerates the
-benchmark numbers in `results-data.tex` from `lp/bench/results/*.json` when the
-results of all four suites are present.
+`build` does not touch the benchmark numbers: `results-data.tex` is committed,
+and `paper results` (or `paper --results`) rewrites it from
+`lp/bench/results/*.json`, which it does only when the results of all four
+suites are present.
 
 ## Development
 
@@ -199,8 +224,8 @@ more detail.
   Stdlib in use is not release 2.0.0; `./pp2lp doctor` shows which one it is.
   An error in `lemmas/Zmul.lp` (`Unknown symbol *_assoc`) means an older
   Stdlib; one in `lemmas/Int.lp` means a newer one, such as a git checkout
-  (the definition of `≤` on ℤ changed after 2.0.0). Create the local switch
-  described under Install rather than upgrading the switch you have.
+  (the definition of `≤` on ℤ changed after 2.0.0). Run `./pp2lp install`
+  rather than upgrading the switch you have.
 - **`File "….lpo" is incompatible with current binary`** — object files left by
   another lambdapi build. `pp2lp` drops and rebuilds those of `lp/` by itself;
   for the Stdlib's, run `./pp2lp clean`.

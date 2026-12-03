@@ -1059,8 +1059,8 @@ def _run_suite(args, suite: str, replays: list[Path], phase: str) -> int:
                 print(red(f"pp2lp: {head}"))
                 for ln in lib_err.splitlines():
                     print(f"  {ln}")
-                print(dim("  `pp2lp doctor` shows which lambdapi and Stdlib are in use "
-                          "(needed: lambdapi 4.0.0, lambdapi-stdlib 2.0.0)"))
+                print(dim("  `./pp2lp doctor` shows which lambdapi and Stdlib are in use; "
+                          "`./pp2lp install` sets up the right ones"))
             return 1
         incr = getattr(args, "incremental", False)
         dep_mtime = _lp_dep_mtime() if incr else 0.0
@@ -2175,6 +2175,237 @@ def cmd_clean(args) -> int:
     return 0
 
 
+# ── paper: build tex/paper ─────────────────────────────────────────────────
+PAPER_DIR = ROOT / "tex" / "paper"
+PAPER_MAIN = "pp2lp"
+
+
+def _paper_pages() -> tuple[int | None, int | None]:
+    """(total pages, body pages) of the last build.  Total is read from the log;
+    the body ends at the `body:end` label if the source sets one, else on the
+    page before the first appendix (`app:*`) label — as tex/paper/bodypages.py."""
+    total = body = None
+    try:
+        m = re.search(r"Output written on \S+ \((\d+) pages?",
+                      (PAPER_DIR / f"{PAPER_MAIN}.log").read_text(errors="replace"))
+        total = int(m.group(1)) if m else None
+        aux = (PAPER_DIR / f"{PAPER_MAIN}.aux").read_text(errors="replace")
+    except OSError:
+        return total, body
+    m = re.search(r"\\newlabel\{body:end\}\{\{[^}]*\}\{(\d+)\}", aux)
+    if m:
+        body = int(m.group(1))
+    else:
+        apps = [int(n) for n in re.findall(r"\\newlabel\{app:[^}]+\}\{\{[^}]*\}\{(\d+)\}", aux)]
+        body = min(apps) - 1 if apps else None
+    return total, body
+
+
+def _paper_log_issues() -> list[str]:
+    """What a successful build still complains about, one summary line per kind."""
+    try:
+        log = (PAPER_DIR / f"{PAPER_MAIN}.log").read_text(errors="replace")
+    except OSError:
+        return []
+    kinds = [("undefined reference", r"LaTeX Warning: Reference `[^']*' on page \d+ undefined"),
+             ("undefined citation", r"Warning: Citation '?`?[^' ]*'? .*undefined"),
+             ("missing glyph", r"Missing character: There is no"),
+             ("overfull hbox", r"Overfull \\hbox"),
+             ("multiply-defined label", r"LaTeX Warning: Label `[^']*' multiply defined")]
+    out = []
+    for name, rx in kinds:
+        n = len(re.findall(rx, log))
+        if n:
+            out.append(f"{n} {name}{'' if n == 1 else 's'}")
+    return out
+
+
+def _paper_first_error() -> list[str]:
+    """The first error in the LaTeX log, with the few lines of context under it."""
+    try:
+        lines = (PAPER_DIR / f"{PAPER_MAIN}.log").read_text(errors="replace").splitlines()
+    except OSError:
+        return []
+    for i, ln in enumerate(lines):
+        if ln.startswith("!") or re.match(r"^\S+\.(tex|sty|cls|bib):\d+: ", ln):
+            ctx = lines[i:i + 6]
+            while ctx and not ctx[-1].strip():          # no trailing blank lines
+                ctx.pop()
+            blank = next((k for k, x in enumerate(ctx) if k and not x.strip()), len(ctx))
+            return ctx[:blank]
+    return lines[-15:]
+
+
+def cmd_paper(args) -> int:
+    """Build and inspect the paper under tex/paper (LuaLaTeX + biber, driven by
+    latexmk).  `build` leaves the benchmark numbers alone unless --results is
+    given: results-data.tex is committed, and regenerating it changes what the
+    paper claims."""
+    main_tex = PAPER_DIR / f"{PAPER_MAIN}.tex"
+    pdf = PAPER_DIR / f"{PAPER_MAIN}.pdf"
+    if not main_tex.exists():
+        sys.exit(f"pp2lp: {rel(main_tex)} not found")
+    action = args.action
+
+    def results() -> int:
+        r = subprocess.run([sys.executable, str(PAPER_DIR / "results-data.py")],
+                           capture_output=True, text=True)
+        for ln in (r.stdout + r.stderr).strip().splitlines():
+            print(dim(f"  {ln}"))
+        return r.returncode
+
+    def latexmk(*extra: str, quiet: bool) -> int:
+        missing = [t for t in ("latexmk", "lualatex", "biber") if not shutil.which(t)]
+        if missing:
+            print(red(f"pp2lp: {', '.join(missing)} not found") +
+                  " — see README.md, Paper, for the TeX packages to install")
+            return 127
+        argv = ["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error",
+                "-file-line-error", *extra, f"{PAPER_MAIN}.tex"]
+        return subprocess.run(argv, cwd=PAPER_DIR, capture_output=quiet, text=True).returncode
+
+    def show_pages(limit: int | None) -> int:
+        total, body = _paper_pages()
+        if total is None:
+            print(red("pp2lp: no build to count — run `pp2lp paper` first"))
+            return 1
+        txt = f"{total} pages" + (f", body {body}" if body is not None else "")
+        if limit is not None and body is not None:
+            over = body - limit
+            txt += (f" (limit {limit}: " + (green("fits") if over <= 0
+                                             else red(f"over by {over}")) + ")")
+            print(f"  {txt}")
+            return 0 if over <= 0 else 1
+        print(f"  {txt}")
+        return 0
+
+    if action == "clean":
+        subprocess.run(["latexmk", "-C", f"{PAPER_MAIN}.tex"], cwd=PAPER_DIR, capture_output=True)
+        for pat in ("*.bbl", "*.run.xml", "*.bcf", "*-SAVE-ERROR"):
+            for f in PAPER_DIR.glob(pat):
+                f.unlink()
+        print(dim(f"  cleaned {rel(PAPER_DIR)}"))
+        return 0
+    if action == "results":
+        return results()
+    if action == "pages":
+        return show_pages(args.limit)
+    if action == "open":
+        if not pdf.exists():
+            print(red("pp2lp: no PDF yet — run `pp2lp paper` first"))
+            return 1
+        return _open_file(pdf)
+    if action == "watch":           # rebuild on every save, until interrupted
+        try:
+            return latexmk("-pvc", quiet=False)
+        except KeyboardInterrupt:
+            return 0
+    # build
+    if args.results and results() != 0:
+        return 1
+    t0 = time.monotonic()
+    rc = latexmk(*(["-g"] if args.force else []), quiet=not args.verbose)
+    if rc == 127:
+        return 1
+    if rc != 0:
+        print(red(f"✗ {rel(pdf)} did not build") + dim(f"   ({rel(PAPER_DIR)}/{PAPER_MAIN}.log)"))
+        for ln in _paper_first_error():
+            print(f"  {_clip(ln, 200)}")
+        return 1
+    total, body = _paper_pages()
+    pages = (f"{total} pages" + (f", body {body}" if body is not None else "")) if total else ""
+    print(f"{green('✓')} {rel(pdf)}   {pages}" + dim(f"   {fmt_ms((time.monotonic() - t0) * 1000)}"))
+    for issue in _paper_log_issues():
+        print(f"  {yellow('⚠')} {issue}")
+    if args.limit is not None and show_pages(args.limit) != 0:
+        return 1
+    if args.open:
+        _open_file(pdf)
+    return 0
+
+
+def _open_file(path: Path) -> int:
+    opener = "open" if sys.platform == "darwin" else "xdg-open"
+    if not shutil.which(opener):
+        print(dim(f"  ({opener} not found; the file is {path})"))
+        return 1
+    subprocess.Popen([opener, str(path)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                     start_new_session=True)
+    return 0
+
+
+# ── install: the toolchain, in a switch of the repository's own ────────────
+DEFAULT_OCAML = "5.5.2"
+OPAM_REPO_URL = "https://opam.ocaml.org"
+LAMBDAPI_REPO_URL = "https://github.com/deducteam/opam-lambdapi-repository.git"   # publishes lambdapi-stdlib
+
+
+def _opam(*args: str, capture: bool = False) -> subprocess.CompletedProcess:
+    """Run opam from the repository root — output streamed live unless `capture`."""
+    return subprocess.run(["opam", *args], cwd=ROOT, text=True,
+                          capture_output=capture)
+
+
+def cmd_install(args) -> int:
+    """Create (or bring up to date) an opam switch local to the repository,
+    ROOT/_opam, holding the toolchain pp2lp.opam declares — OCaml, dune, menhir,
+    zarith, and the pinned lambdapi and lambdapi-stdlib — then run `doctor`.
+    pp2lp uses that switch by itself (see _activate_local_switch), so nothing
+    else on the machine is touched and no shell setup is needed afterwards."""
+    global PREV_SWITCH
+    if not shutil.which("opam"):
+        print(red("pp2lp: opam not found."), "Install it (https://opam.ocaml.org/doc/Install.html),")
+        print("run `opam init`, then `./pp2lp install` again.")
+        return 1
+    known = set(_opam("repository", "list", "--all", "--short", capture=True).stdout.split())
+    if not known:
+        print(red("pp2lp: opam has no repository configured — run `opam init` first."))
+        return 1
+    # A registered name is used as it is; an unknown one is bound to its URL.
+    repo_default = "default" if "default" in known else f"default={OPAM_REPO_URL}"
+    repo_lambdapi = "lambdapi" if "lambdapi" in known else f"lambdapi={LAMBDAPI_REPO_URL}"
+    sw = ROOT / "_opam"
+    if not sw.is_dir():
+        print(bold(f"creating the switch {sw}") +
+              dim(f"   (OCaml {args.ocaml}; compiles OCaml and lambdapi, ~15 min)"))
+        r = _opam("switch", "create", str(ROOT), args.ocaml, "--deps-only", "-y",
+                  "--repos", f"{repo_default},{repo_lambdapi}")
+        if r.returncode != 0:
+            print(red("pp2lp: `opam switch create` failed (see above)."))
+            if sw.is_dir():
+                print(dim(f"  a partial switch was left at {sw}; `opam switch remove {ROOT}` "
+                          "removes it before a retry"))
+            return 1
+    else:
+        print(bold(f"updating the switch {sw}"))
+        selected = set(_opam("repository", "list", "--switch", str(ROOT), "--short",
+                             capture=True).stdout.split())
+        if "lambdapi" not in selected:
+            r = _opam("repository", "add", "lambdapi",
+                      *([] if "lambdapi" in known else [LAMBDAPI_REPO_URL]),
+                      "--switch", str(ROOT))
+            if r.returncode != 0:
+                print(red("pp2lp: could not add the lambdapi opam repository (see above)."))
+                return 1
+        _opam("update", "--switch", str(ROOT), capture=True)     # refresh the package index
+        r = _opam("install", ".", "--deps-only", "-y", "--switch", str(ROOT))
+        if r.returncode != 0:
+            print(red("pp2lp: `opam install . --deps-only` failed (see above)."))
+            return 1
+    prev = _activate_local_switch()
+    if prev is not None:
+        PREV_SWITCH = prev
+    # opam can believe the Stdlib is installed while its files were overwritten
+    # (a `make install` from a git checkout into this switch): put the release back.
+    root = _lambdapi_lib_root()
+    if root is not None and (root / "Stdlib").is_dir() \
+            and _stdlib_digest(root / "Stdlib") != STDLIB_SHA256:
+        print(dim(f"  the Stdlib sources differ from release {STDLIB_VERSION}; reinstalling it"))
+        _opam("reinstall", "lambdapi-stdlib", "-y", "--switch", str(ROOT))
+    print()
+    return cmd_doctor(args)
+
+
 # ── doctor: is this machine set up? ────────────────────────────────────────
 MIN_LAMBDAPI = (4, 0, 0)      # first release that prints the proof state on error
 # The Stdlib release lp/ is written against (pinned in pp2lp.opam), and the
@@ -2234,35 +2465,36 @@ def cmd_doctor(args) -> int:
     row(sys.version_info >= (3, 9), "python", sys.version.split()[0], "needs Python >= 3.9")
     v = _tool_version(["ocaml", "-version"])
     row(v is not None and _version_tuple(v) >= (4, 14), "ocaml", v or "not found",
-        "needs OCaml >= 4.14 — see README.md (opam switch)")
+        "needs OCaml >= 4.14: ./pp2lp install")
     v = _tool_version(["dune", "--version"])
     row(v is not None and _version_tuple(v) >= (3, 20), "dune", v or "not found",
-        "needs dune >= 3.20: opam install . --deps-only")
+        "needs dune >= 3.20: ./pp2lp install")
     v = _tool_version(["menhir", "--version"])
-    row(v is not None, "menhir", v or "not found", "opam install . --deps-only")
+    row(v is not None, "menhir", v or "not found", "./pp2lp install")
     ok, err = ensure_build()
     row(ok, "engine build", "ok" if ok else "failed",
         (err.splitlines() or ["dune build failed"])[0] + "  (zarith needs GMP headers: libgmp-dev / brew install gmp)")
     v = _tool_version(["lambdapi", "--version"])
     row(v is not None and _version_tuple(v) >= MIN_LAMBDAPI, "lambdapi", v or "not found",
-        "needs lambdapi >= %d.%d.%d: opam install . --deps-only" % MIN_LAMBDAPI)
+        "needs lambdapi >= %d.%d.%d: ./pp2lp install" % MIN_LAMBDAPI)
     root = _lambdapi_lib_root()
     has_std = root is not None and (root / "Stdlib" / "ExtraRules.lp").exists()
     row(has_std, "lambdapi Stdlib", str(root / "Stdlib") if has_std else "not found",
-        f"install lambdapi-stdlib {STDLIB_VERSION} from the lambdapi opam repository (README.md)")
+        f"needs lambdapi-stdlib {STDLIB_VERSION}: ./pp2lp install")
     if has_std:
         same = _stdlib_digest(root / "Stdlib") == STDLIB_SHA256
         row(same, "Stdlib version", f"{STDLIB_VERSION}" if same else f"not {STDLIB_VERSION}",
             f"these sources are not release {STDLIB_VERSION} (an older or newer release, or a git "
-            "checkout); lp/ is written against that release", required=False)
+            "checkout); lp/ is written against that release — `./pp2lp install` sets up the right one",
+            required=False)
     if v is not None and has_std:           # the real test: exactly what `check` does first
         lib_err = _warm_shared_cache()
         row(lib_err is None, "lp/ library", "checks" if lib_err is None else "does not check",
             (lib_err or "").splitlines()[0] if lib_err else "")
         if lib_err:
             print(dim("    a lambdapi / Stdlib version mismatch: needed are lambdapi 4.0.0 and "
-                      "lambdapi-stdlib 2.0.0\n    (`opam list lambdapi lambdapi-stdlib`); "
-                      "see README.md, Install"))
+                      f"lambdapi-stdlib {STDLIB_VERSION}.\n    `./pp2lp install` sets them up in a "
+                      "switch of this repository's own."))
 
     print(bold("gen") + dim("           (optional: regenerate traces/replays with Atelier B)"))
     krt = find_krt()
@@ -2297,8 +2529,8 @@ def cmd_doctor(args) -> int:
         note = "" if n_rep else dim("  → `pp2lp gen %s --only traces,replays` (needs Atelier B)" % suite)
         print(f"    {suite:<12} {n_but:>5} .but  {n_rep:>5} .replay{note}")
     print()
-    print(green("ready: pp2lp run og && pp2lp check og") if not bad
-          else red(f"{bad} required item(s) missing — see README.md"))
+    print(green("ready: ./pp2lp run og && ./pp2lp check og") if not bad
+          else red(f"{bad} required item(s) missing — run ./pp2lp install (see README.md)"))
     return 1 if bad else 0
 
 
@@ -2447,6 +2679,35 @@ def build_parser() -> argparse.ArgumentParser:
                    description="delete stale lambdapi `.lpo` objects under lp/ and the "
                                "Stdlib lib_root; they recompile on the next check.  Use "
                                "after a lambdapi rebuild reports an incompatible .lpo.")
+    pa = sub.add_parser("paper", help="build the paper (tex/paper)",
+                        formatter_class=argparse.RawDescriptionHelpFormatter,
+                        description="build and inspect the paper under tex/paper "
+                                    "(LuaLaTeX + biber, via latexmk).\n\n"
+                                    "  build    build the PDF (default)\n"
+                                    "  watch    rebuild on every save, until interrupted\n"
+                                    "  pages    page counts of the last build (total, and body "
+                                    "without appendices)\n"
+                                    "  results  regenerate results-data.tex from "
+                                    "lp/bench/results/*.json\n"
+                                    "  open     open the PDF\n"
+                                    "  clean    remove the build products")
+    pa.add_argument("action", nargs="?", default="build",
+                    choices=["build", "watch", "pages", "results", "open", "clean"])
+    pa.add_argument("--results", action="store_true",
+                    help="build: regenerate the benchmark numbers first (see `results`)")
+    pa.add_argument("--limit", type=int, metavar="N",
+                    help="build/pages: fail if the body is longer than N pages")
+    pa.add_argument("--open", action="store_true", help="build: open the PDF afterwards")
+    pa.add_argument("--force", action="store_true", help="build: rebuild even if up to date")
+    pa.add_argument("-v", "--verbose", action="store_true", help="build: show the LaTeX output")
+    i = sub.add_parser("install", help="install the toolchain (OCaml, lambdapi, Stdlib) for this repository",
+                       description="create, or bring up to date, an opam switch local to this "
+                                   "repository (_opam/) with the versions pp2lp.opam pins — "
+                                   "lambdapi 4.0.0 and lambdapi-stdlib 2.0.0 — then run `doctor`.  "
+                                   "pp2lp uses that switch by itself; your other opam switches "
+                                   "are not touched.  Needs opam (and the GMP headers).")
+    i.add_argument("--ocaml", default=DEFAULT_OCAML, metavar="VERSION",
+                   help=f"OCaml compiler for a new switch (default {DEFAULT_OCAML}; >= 4.14)")
     sub.add_parser("doctor", help="check that this machine has what pp2lp needs",
                    description="report the OCaml toolchain, lambdapi + Stdlib, Atelier B "
                                "and LaTeX tools found on this machine, and what each "
@@ -2468,6 +2729,10 @@ def main(argv=None) -> int:
         return cmd_gen(args)
     if args.cmd == "clean":
         return cmd_clean(args)
+    if args.cmd == "paper":
+        return cmd_paper(args)
+    if args.cmd == "install":
+        return cmd_install(args)
     if args.cmd == "doctor":
         return cmd_doctor(args)
     parser.print_help(sys.stderr)

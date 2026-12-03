@@ -7,6 +7,7 @@ Run from the repo root:  python3 lp/bench/test_cli.py
 Exit status is non-zero if any check fails.
 """
 import importlib.machinery
+import importlib.util
 import os
 import re
 import subprocess
@@ -15,7 +16,10 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]   # lp/bench/test_cli.py → repo root
-pp = importlib.machinery.SourceFileLoader("pp2lp_cli", str(ROOT / "pp2lp")).load_module()
+_loader = importlib.machinery.SourceFileLoader("pp2lp_cli", str(ROOT / "pp2lp"))
+pp = importlib.util.module_from_spec(importlib.util.spec_from_loader("pp2lp_cli", _loader))
+sys.modules["pp2lp_cli"] = pp
+_loader.exec_module(pp)                   # (SourceFileLoader.load_module is gone in newer Pythons)
 pp.COLOR = False                          # deterministic output, no ANSI
 
 _fails = []

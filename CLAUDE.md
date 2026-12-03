@@ -72,7 +72,9 @@ pp2lp gen prv --only replays    # one stage (buts,traces,replays)
 pp2lp gen apero --only buts     # apero stage 1: pog2but + select (see Apero)
 
 pp2lp clean                     # drop stale .lpo caches (project lp/ + Stdlib)
+pp2lp install                   # create/update the repo-local opam switch (_opam) with the pinned lambdapi + Stdlib
 pp2lp doctor                    # check the toolchain (OCaml, lambdapi+Stdlib, Atelier B, LaTeX)
+pp2lp paper                     # build tex/paper (also: watch | pages [--limit N] | results | open | clean)
 ```
 
 `--filter`/`--exact`/`--code`/`--timeout` work on both `run` and `check`. `run`
