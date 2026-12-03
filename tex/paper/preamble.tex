@@ -7,7 +7,13 @@
 \usepackage{mathtools}
 \usepackage{unicode-math}
 \usepackage{newcomputermodern}
-\setmonofont{Ioskeley Mono}[Scale=0.85]
+% Ioskeley Mono is not a TeX Live font: use it when installed, else fall back to
+% DejaVu Sans Mono (shipped with TeX Live, loaded by file name), so the paper
+% builds on any machine.
+\IfFontExistsTF{Ioskeley Mono}
+  {\setmonofont{Ioskeley Mono}[Scale=0.85]}
+  {\setmonofont{DejaVuSansMono}[Extension=.ttf, UprightFont=*, BoldFont=*-Bold,
+     ItalicFont=*-Oblique, BoldItalicFont=*-BoldOblique, Scale=0.78]}
 \usepackage{microtype}
 
 % A few glyphs that we map explicitly to math mode.
